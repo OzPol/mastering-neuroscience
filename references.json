@@ -524,6 +524,41 @@
     "url": "https://openstax.org/books/introduction-behavioral-neuroscience/pages/1-1-building-a-nervous-system",
     "title": "Behavioral Neuroscience, sec. 1.1, “Building a Nervous System”"
   },
+  "openstax-nervous-system-organization": {
+    "author": "OpenStax",
+    "year": "2024",
+    "type": "Textbook section",
+    "url": "https://openstax.org/books/introduction-behavioral-neuroscience/pages/1-2-organization-of-the-nervous-system",
+    "title": "Behavioral Neuroscience, sec. 1.2, “Organization of the Nervous System”"
+  },
+  "openstax-cns-organization": {
+    "author": "OpenStax",
+    "year": "2024",
+    "type": "Textbook section",
+    "url": "https://openstax.org/books/introduction-behavioral-neuroscience/pages/1-3-the-central-nervous-system-cns",
+    "title": "Behavioral Neuroscience, sec. 1.3, “The Central Nervous System: CNS”"
+  },
+  "openstax-brain-organization": {
+    "author": "OpenStax",
+    "year": "2024",
+    "type": "Textbook section",
+    "url": "https://openstax.org/books/introduction-behavioral-neuroscience/pages/1-4-the-brain-structure-and-function",
+    "title": "Behavioral Neuroscience, sec. 1.4, “The Brain: Structure and Function”"
+  },
+  "openstax-pns-organization": {
+    "author": "OpenStax",
+    "year": "2024",
+    "type": "Textbook section",
+    "url": "https://openstax.org/books/introduction-behavioral-neuroscience/pages/1-5-the-peripheral-nervous-system-pns",
+    "title": "Behavioral Neuroscience, sec. 1.5, “The Peripheral Nervous System: PNS”"
+  },
+  "openstax-motor-responses": {
+    "author": "OpenStax",
+    "year": "2022",
+    "type": "Textbook section",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-3-motor-responses",
+    "title": "Anatomy and Physiology 2e, sec. 14.3, “Motor Responses”"
+  },
   "openstax-neural-communication": {
     "author": "OpenStax",
     "year": "2024",

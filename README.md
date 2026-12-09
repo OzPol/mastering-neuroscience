@@ -4,6 +4,8 @@
 
 An independent neuroscience curriculum that connects molecular and cellular mechanisms to circuits, cognition, disease, and current research. It starts with undergraduate prerequisites and builds toward graduate-level analysis and a portfolio capstone. UF course codes identify the curriculum's academic anchors. The linked syllabi are the study plan for this project.
 
+The curriculum is under development. Most chapter pages are brief reading guides or practice prompts. Fully developed lessons include explanations, diagrams where needed, worked examples, and answer keys.
+
 ## Reading paths
 
 | Path | Start and progression | Evidence of mastery |
@@ -16,12 +18,12 @@ An independent neuroscience curriculum that connects molecular and cellular mech
 
 ## How to study
 
-1. Open [Fundamentals of Neuroscience](courses/gms-6007-fundamentals-of-neuroscience/README.md) for the core sequence. Use the relevant prerequisite courses and assessments when you need to check your preparation. The [General Chemistry I course test](courses/chm-2045-general-chemistry-i/README.md#assessment) has questions and a separate answer key.
+1. Start with [CNS and PNS organization](courses/gms-6007-fundamentals-of-neuroscience/modules/embryology-and-nervous-system-organization.md), the first chapter in [Fundamentals of Neuroscience](courses/gms-6007-fundamentals-of-neuroscience/README.md). Use the prerequisite courses and assessments to check your preparation. The [General Chemistry I course test](courses/chm-2045-general-chemistry-i/README.md#assessment) has questions and a separate answer key.
 2. Work through the core chapters in order. Each course opens to a chapter list. The chapter pages include learning objectives, linked readings, and practice. Worked lessons also include examples and answer checks. Study guides identify the chapters still being expanded.
 3. Follow one or more depth paths. Analyze public or simulated data for computation and laboratory exercises, and keep assumptions, code, and interpretation with your results.
 4. Finish by reading across the eight research areas and assembling the capstone portfolio.
 
-Open the [topic graph](https://ozpol.github.io/mastering-neuroscience/graph/) to see topics and subtopics as nodes and open the chapters that cover them.
+Open the [full curriculum graph](https://ozpol.github.io/mastering-neuroscience/graph/) to see all topics and subtopics at once. Choose a node to find its chapters, switch to the course layer for the full prerequisite network, or open a focused topic map for a closer look.
 
 The course set includes both GMS 7795 topics, each with its own directory. The research survey links the eight research areas to eleven disease focus areas.
 
@@ -206,8 +208,13 @@ This index connects the curriculum to catalog records, OpenStax textbooks and se
 | [Anatomy and Physiology 2e](https://openstax.org/details/books/anatomy-and-physiology-2e) | OpenStax | Open textbook |
 | [Anatomy and Physiology 2e, sec. 1.7, “Medical Imaging”](https://openstax.org/books/anatomy-and-physiology-2e/pages/1-7-medical-imaging) | OpenStax | Textbook section |
 | [Anatomy and Physiology 2e, sec. 12.5, “Communication Between Neurons”](https://openstax.org/books/anatomy-and-physiology-2e/pages/12-5-communication-between-neurons) | OpenStax | Textbook section |
+| [Anatomy and Physiology 2e, sec. 14.3, “Motor Responses”](https://openstax.org/books/anatomy-and-physiology-2e/pages/14-3-motor-responses) | OpenStax | Textbook section |
 | [Behavioral Neuroscience, ch. 5, “Key Terms”](https://openstax.org/books/introduction-behavioral-neuroscience/pages/5-key-terms) | OpenStax | Textbook section |
 | [Behavioral Neuroscience, sec. 1.1, “Building a Nervous System”](https://openstax.org/books/introduction-behavioral-neuroscience/pages/1-1-building-a-nervous-system) | OpenStax | Textbook section |
+| [Behavioral Neuroscience, sec. 1.2, “Organization of the Nervous System”](https://openstax.org/books/introduction-behavioral-neuroscience/pages/1-2-organization-of-the-nervous-system) | OpenStax | Textbook section |
+| [Behavioral Neuroscience, sec. 1.3, “The Central Nervous System: CNS”](https://openstax.org/books/introduction-behavioral-neuroscience/pages/1-3-the-central-nervous-system-cns) | OpenStax | Textbook section |
+| [Behavioral Neuroscience, sec. 1.4, “The Brain: Structure and Function”](https://openstax.org/books/introduction-behavioral-neuroscience/pages/1-4-the-brain-structure-and-function) | OpenStax | Textbook section |
+| [Behavioral Neuroscience, sec. 1.5, “The Peripheral Nervous System: PNS”](https://openstax.org/books/introduction-behavioral-neuroscience/pages/1-5-the-peripheral-nervous-system-pns) | OpenStax | Textbook section |
 | [Behavioral Neuroscience, sec. 2.1, “Neural Communication”](https://openstax.org/books/introduction-behavioral-neuroscience/pages/2-1-neural-communication) | OpenStax | Textbook section |
 | [Behavioral Neuroscience, sec. 2.2, “Neural Circuits”](https://openstax.org/books/introduction-behavioral-neuroscience/pages/2-2-neural-circuits) | OpenStax | Textbook section |
 | [Behavioral Neuroscience, sec. 2.3, “Principles of Bioelectricity”](https://openstax.org/books/introduction-behavioral-neuroscience/pages/2-3-principles-of-bioelectricity) | OpenStax | Textbook section |

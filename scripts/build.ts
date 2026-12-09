@@ -1,4 +1,4 @@
-import { copyFileSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { copyFileSync, existsSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import ts from 'typescript';
 import { chapterPath, coursePath, loadContent, relations, root } from './content.ts';
@@ -14,6 +14,7 @@ const read = (path: string) => readFileSync(join(root, path), 'utf8');
 const courseUrl = (id: string) => pagePath(coursePath(id));
 const chapterUrl = (course: string, chapter: string) => pagePath(chapterPath(course, chapter));
 const courseLabel = (course: Course) => `${course.code} ${course.title}`;
+const firstCourse = courses.get('gms-6007-fundamentals-of-neuroscience')!;
 
 function write(file: string, content: string) {
   const path = join(dist, file);
@@ -103,7 +104,7 @@ function book() {
   return `<section class="hero" aria-labelledby="title">
   <div><h1 id="title">Mastering <em>Neuroscience</em></h1>
     <p>Study the nervous system from molecular mechanisms to circuits, behavior, disease, and current research.</p>
-    <div class="actions"><a class="button primary" href="${courseUrl('gms-6007-fundamentals-of-neuroscience')}">Start neuroscience</a><a class="button" href="#courses">Browse all courses</a></div>
+    <div class="actions"><a class="button primary" href="${chapterUrl(firstCourse.id, firstCourse.chapters[0].id)}">Start neuroscience</a><a class="button" href="#courses">Browse all courses</a></div>
   </div>
   <div class="map-panel"><div class="panel-heading"><h2>Curriculum pathways</h2><span class="mono">${courses.size} courses</span></div>
     <div class="pathways">${paths}</div>
@@ -143,6 +144,7 @@ function coursePage(course: Course, index: number) {
   return `<div class="course-heading">
     <a class="text-action" href="../../index.html#${course.stage.id}">← ${escape(course.stage.title)}</a>
     <p class="course-code">${escape(course.code)}</p><h1>${escape(course.title)}</h1>
+    <div class="actions"><a class="button primary" href="../../${chapterUrl(course.id, course.chapters[0].id)}">Open first chapter</a><a class="button" href="#modules">See all chapters</a></div>
   </div>
   <div class="course-layout">
     <aside class="course-nav"><nav aria-label="On this page">${headings}<a href="${graphPath}">Course graph →</a></nav></aside>
@@ -226,16 +228,35 @@ function graphData(): GraphData {
       }
     }
   }
-  return { nodes, edges, topics };
+  return { nodes, edges, topics, stages: curriculum.stages };
 }
 
 function graphPage() {
-  return `<div class="course-heading"><h1>Curriculum graph</h1><p>Browse topics and subtopics, then open the chapters that teach them.</p></div>
+  return `<div class="course-heading"><h1>Curriculum graph</h1><p>See the full subject map and trace prerequisite paths across the courses.</p></div>
   <nav class="actions graph-tabs" aria-label="Graph views">
-    <a class="button" id="show-topics" href="index.html">Topic map</a>
+    <a class="button" id="show-overview" href="index.html">Full map</a>
+    <a class="button" id="show-topics" href="index.html?view=topic">Topic map</a>
     <a class="button" id="show-connections" href="index.html?view=connections">Course connections</a>
   </nav>
-  <section class="map-panel" id="topic-panel" aria-label="Topic map">
+  <section class="map-panel" id="overview-panel" aria-label="Full curriculum map">
+    <div class="overview-controls">
+      <div class="overview-field"><label for="overview-layer">Show</label><select id="overview-layer">
+        <option value="topics">All topics and subtopics</option>
+        <option value="courses">All courses and prerequisites</option>
+      </select></div>
+      <div class="overview-field"><label for="overview-jump">Find a node</label><select id="overview-jump"></select></div>
+      <div class="map-zoom" role="group" aria-label="Map zoom">
+        <button type="button" class="button" id="overview-zoom-out" aria-label="Zoom out">−</button>
+        <button type="button" class="button" id="overview-reset">Fit map</button>
+        <button type="button" class="button" id="overview-zoom-in" aria-label="Zoom in">+</button>
+      </div>
+    </div>
+    <p class="overview-key" id="overview-key"></p>
+    <div class="overview-canvas" id="overview-canvas"><p>Loading the full map…</p></div>
+    <div class="topic-reading overview-reading" id="overview-reading" aria-live="polite"></div>
+    <noscript><p class="empty"><a href="../index.html#courses">Open the curriculum index</a></p></noscript>
+  </section>
+  <section class="map-panel" id="topic-panel" aria-label="Topic map" hidden>
     <div class="graph-controls"><label for="topic-selection">Topic<select id="topic-selection"></select></label></div>
     <div class="topic-canvas" id="topic-canvas"><p>Loading the topic map…</p></div>
     <div class="topic-reading" id="topic-reading" aria-live="polite"></div>
@@ -258,6 +279,14 @@ write('graph-data.json', JSON.stringify(graphData()));
 write('.nojekyll', '');
 ordered.forEach((course, index) => {
   write(courseUrl(course.id), layout(`${courseLabel(course)} | Mastering Neuroscience`, '../../', 'book', coursePage(course, index)));
+  const assets = `courses/${course.id}/assets`;
+  if (existsSync(join(root, assets))) {
+    for (const asset of readdirSync(join(root, assets), { withFileTypes: true })) {
+      if (!asset.isFile() || !/\.(svg|png|jpe?g|webp)$/i.test(asset.name)) continue;
+      const path = `${assets}/${asset.name}`;
+      copy(path, path);
+    }
+  }
   course.chapters.forEach((chapter, chapterIndex) => {
     write(chapterUrl(course.id, chapter.id), layout(
       `${chapter.title} | ${course.code} | Mastering Neuroscience`, '../../../../', 'book',
@@ -275,6 +304,6 @@ for (const [packageName, file] of fonts) {
   copy(`node_modules/${packageName}/files/${file}`, `assets/fonts/${file}`);
   copy(`node_modules/${packageName}/LICENSE`, `assets/fonts/${packageName.split('/').at(-1)}-LICENSE.txt`);
 }
-for (const name of ['theme', 'site', 'graph', 'topic-map']) assetScript(name);
+for (const name of ['theme', 'site', 'graph', 'topic-map', 'overview-map', 'graph-svg']) assetScript(name);
 const chapterCount = ordered.reduce((sum, course) => sum + course.chapters.length, 0);
 console.log(`Built ${ordered.length} courses, ${chapterCount} chapter pages, and the curriculum graph.`);

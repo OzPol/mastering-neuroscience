@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 366" width="540" height="366" role="img" aria-labelledby="title description">
+  <title id="title">Spinal withdrawal reflex</title>
+  <desc id="description">A sensory axon runs from skin through a dorsal root to the dorsal horn, with its cell body in the dorsal root ganglion. From the dorsal horn a relay ascends towards the brain while interneurons recruit a ventral horn motor neuron. That motor neuron sends an axon through the ventral root to skeletal muscle.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M0 0L10 5 0 10Z" fill="#284f80"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="538" height="364" rx="12" fill="#fff" stroke="#c3d0df"/>
+  <rect x="13" y="13" width="243" height="340" rx="10" fill="#edf2fb"/>
+  <rect x="284" y="13" width="243" height="340" rx="10" fill="#e7f0ee"/>
+  <g fill="#142032" font-family="system-ui, sans-serif" font-size="18" font-weight="650" text-anchor="middle">
+    <text x="134" y="42">Peripheral (PNS)</text>
+    <text x="405" y="42">Central (CNS)</text>
+  </g>
+  <g fill="#fff" stroke="#8199b7">
+    <rect x="28" y="67" width="160" height="48" rx="8"/>
+    <rect x="344" y="65" width="174" height="43" rx="8"/>
+    <rect x="344" y="130" width="174" height="52" rx="8"/>
+    <rect x="344" y="212" width="174" height="43" rx="8"/>
+    <rect x="344" y="285" width="174" height="56" rx="8"/>
+    <rect x="28" y="285" width="160" height="56" rx="8"/>
+  </g>
+  <g fill="none" stroke="#284f80" stroke-width="2.4" marker-end="url(#arrow)">
+    <path d="M108 115V156H344"/>
+    <path d="M431 130V108"/>
+    <path d="M431 182V212"/>
+    <path d="M431 255V285"/>
+    <path d="M344 313H188"/>
+  </g>
+  <path d="M146 156v20" stroke="#284f80" stroke-width="2"/>
+  <circle cx="146" cy="183" r="8" fill="#cbdcf1" stroke="#284f80" stroke-width="2"/>
+  <g fill="#142032" font-family="system-ui, sans-serif" font-size="16" font-weight="600" text-anchor="middle">
+    <text x="108" y="97">Skin receptor</text>
+    <text x="146" y="211">Dorsal root ganglion</text>
+    <text x="431" y="92">Relay toward brain</text>
+    <text x="431" y="162">Dorsal horn</text>
+    <text x="431" y="239">Interneuron(s)</text>
+    <text x="431" y="308">Ventral horn</text>
+    <text x="108" y="319">Skeletal muscle</text>
+  </g>
+  <g fill="#284f80" font-family="system-ui, sans-serif" font-size="14" text-anchor="middle">
+    <text x="267" y="146">Dorsal root</text>
+    <text x="146" y="231">Sensory cell body</text>
+    <text x="431" y="329">Motor neuron</text>
+    <text x="267" y="303">Ventral root</text>
+  </g>
+</svg>

@@ -37,3 +37,15 @@ markdown.renderer.rules.link_open = (tokens, index, options, env, renderer) => {
   }
   return renderer.renderToken(tokens, index, options);
 };
+
+const renderImage = markdown.renderer.rules.image!;
+markdown.renderer.rules.image = (tokens, index, options, env, renderer) => {
+  const token = tokens[index];
+  const context = env as RenderEnvironment | undefined;
+  const path = String(token.attrGet('src') ?? '');
+  if (context && path && !/^(?:[a-z][a-z0-9+.-]*:|[/#])/i.test(path)) {
+    const target = posix.normalize(posix.join(posix.dirname(context.source), path));
+    token.attrSet('src', posix.relative(posix.dirname(pagePath(context.source)), target));
+  }
+  return renderImage(tokens, index, options, env, renderer);
+};

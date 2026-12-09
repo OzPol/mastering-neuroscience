@@ -1,26 +1,5 @@
 import type { GraphData, TopicBranch } from './model.js';
-
-const svgNS = 'http://www.w3.org/2000/svg';
-
-function svgElement<K extends keyof SVGElementTagNameMap>(tag: K, attributes: Record<string, string | number>) {
-  const node = document.createElementNS(svgNS, tag);
-  for (const [name, value] of Object.entries(attributes)) node.setAttribute(name, String(value));
-  return node;
-}
-
-function labelLines(label: string, length: number) {
-  const lines: string[] = [];
-  let line = '';
-  for (const word of label.split(' ')) {
-    if (line.length + word.length + 1 > length && line) {
-      lines.push(line);
-      line = '';
-    }
-    line = line ? `${line} ${word}` : word;
-  }
-  if (line) lines.push(line);
-  return lines;
-}
+import { labelLines, svgElement } from './graph-svg.js';
 
 export function showTopics(data: GraphData) {
   const select = document.querySelector<HTMLSelectElement>('#topic-selection')!;

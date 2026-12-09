@@ -15,6 +15,7 @@ export interface GraphData {
   nodes: GraphNode[];
   edges: GraphEdge[];
   topics: TopicGroup[];
+  stages: { id: string; title: string; courses: string[] }[];
 }
 
 export interface TopicGroup {

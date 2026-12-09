@@ -115,6 +115,9 @@ for (const [file, body] of html) {
 const graph = JSON.parse(read('dist/graph-data.json')) as GraphData;
 const nodeIds = new Set(graph.nodes.map(({ id }) => id));
 assert(nodeIds.size === graph.nodes.length, 'Graph node IDs must be unique');
+const mapCourseIds = graph.stages.flatMap((stage) => stage.courses);
+assert(mapCourseIds.length === courses.size && new Set(mapCourseIds).size === courses.size &&
+  mapCourseIds.every((id) => courses.has(id)), 'The full map must include each course once');
 for (const { path } of graph.nodes) checkSiteLink('index.html', path);
 for (const { from, to } of graph.edges) assert(nodeIds.has(from) && nodeIds.has(to), `Missing graph node: ${from} → ${to}`);
 console.log(`Validated ${courses.size} courses, ${moduleCount} cited modules, ${usedReferences.size} cited sources, and ${markdownLinks} Markdown links.`);

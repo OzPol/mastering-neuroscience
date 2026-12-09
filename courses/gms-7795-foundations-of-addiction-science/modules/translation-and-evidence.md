@@ -1,7 +1,7 @@
 ---
 title: "Translational addiction research"
 status: "lesson"
-references: ["nida-addiction", "uf-neuroscience-handbook"]
+references: ["nida-addiction"]
 ---
 
 # Translational addiction research
@@ -12,7 +12,7 @@ Map exposure, measurement, circuit, behavior, and clinical evidence as separate 
 
 ## Lesson
 
-Map exposure, measurement, circuit, behavior, and clinical evidence as separate links. Animal and laboratory studies test mechanisms under specific conditions. [\[1\]](#ref-1)[\[2\]](#ref-2)
+Map exposure, measurement, circuit, behavior, and clinical evidence as separate links. Animal and laboratory studies test mechanisms under specific conditions. [\[1\]](#ref-1)
 
 ## Practice
 
@@ -31,8 +31,5 @@ The exposure, measured construct, environment, heterogeneity, and feasibility ca
 
 <a name="ref-1"></a>
 **[1]** National Institute on Drug Abuse, “[Drugs, Brains, and Behavior: Drugs and the Brain](https://nida.nih.gov/publications/drugs-brains-behavior-science-addiction/drugs-brain)”.
-
-<a name="ref-2"></a>
-**[2]** University of Florida Department of Neuroscience, “[Online Biomedical Neuroscience Handbook](https://neuroscience.ufl.edu/programs/online-biomedical-neuroscience-handbook/)”.
 
 <!-- references:end -->

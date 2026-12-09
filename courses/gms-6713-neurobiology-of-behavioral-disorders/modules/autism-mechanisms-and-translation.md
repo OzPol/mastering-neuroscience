@@ -1,7 +1,7 @@
 ---
 title: "Autism mechanisms and translation"
 status: "lesson"
-references: ["mit-human-brain", "uf-neuroscience-handbook"]
+references: ["mit-human-brain"]
 ---
 
 # Autism mechanisms and translation
@@ -12,7 +12,7 @@ Evaluate neural imaging, tissue, or neurochemical findings alongside the behavio
 
 ## Lesson
 
-Evaluate neural imaging, tissue, or neurochemical findings alongside the behaviors used in model systems. Distinguish a candidate cellular mechanism from claims about a heterogeneous clinical population. [\[1\]](#ref-1)[\[2\]](#ref-2)
+Evaluate neural imaging, tissue, or neurochemical findings alongside the behaviors used in model systems. Distinguish a candidate cellular mechanism from claims about a heterogeneous clinical population. [\[1\]](#ref-1)
 
 ## Practice
 
@@ -31,8 +31,5 @@ It establishes the model result under its conditions. Converging evidence in a s
 
 <a name="ref-1"></a>
 **[1]** MIT OpenCourseWare, “[9.13 The Human Brain](https://ocw.mit.edu/courses/9-13-the-human-brain-spring-2019/)”, 2019.
-
-<a name="ref-2"></a>
-**[2]** University of Florida Department of Neuroscience, “[Online Biomedical Neuroscience Handbook](https://neuroscience.ufl.edu/programs/online-biomedical-neuroscience-handbook/)”.
 
 <!-- references:end -->

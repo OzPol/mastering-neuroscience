@@ -1,7 +1,7 @@
 ---
 title: "Epidemiologic measures and sampling"
 status: "lesson"
-references: ["uf-biostatistics", "openstax-statistics"]
+references: ["cdc-morbidity-measures", "openstax-statistics"]
 ---
 
 # Epidemiologic measures and sampling
@@ -30,7 +30,7 @@ Person-time. The crude rate is three per 100 person-years.
 <!-- references:start -->
 
 <a name="ref-1"></a>
-**[1]** University of Florida, “[Biostatistics Courses](https://gradcatalog.ufl.edu/graduate/courses-az/biostatistics/)”.
+**[1]** Centers for Disease Control and Prevention, “[Principles of Epidemiology, lesson 3, “Morbidity Frequency Measures”](https://archive.cdc.gov/www_cdc_gov/csels/dsepd/ss1978/lesson3/section2.html)”, 2012.
 
 <a name="ref-2"></a>
 **[2]** OpenStax, “[Introductory Statistics 2e](https://openstax.org/details/books/introductory-statistics-2e)”.

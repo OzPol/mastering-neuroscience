@@ -6,7 +6,7 @@ areas: ["cognition"]
 prerequisites: ["gms-6726-functional-human-neuroanatomy-ii"]
 ufPrerequisites: ["gms-6726-functional-human-neuroanatomy-ii"]
 related: ["gms-6722-physiology-of-synaptic-plasticity"]
-references: ["uf-neuroscience-handbook", "mit-neuroscience", "mit-human-brain", "openstax-neuroscience"]
+references: ["mit-neuroscience", "mit-human-brain", "openstax-neuroscience"]
 modules: ["memory-systems-and-tasks", "medial-temporal-lobe-and-declarative-memory", "hippocampal-and-cortical-networks", "skill-and-habit-learning", "working-memory-networks", "emotional-learning", "systems-evidence-and-plasticity"]
 ---
 
@@ -16,14 +16,14 @@ modules: ["memory-systems-and-tasks", "medial-temporal-lobe-and-declarative-memo
 
 ## Course scope
 
-Study the systems-level basis of different kinds of memory by linking psychological tasks, the relevant brain regions, and the experiments used to identify their roles. Examine synaptic physiology, especially LTP, as one level of evidence relating plasticity to behavior, in preparation for the more molecular sequel. [\[1\]](#ref-1)[\[2\]](#ref-2)[\[3\]](#ref-3)[\[4\]](#ref-4)
+Study the systems-level basis of different kinds of memory by linking psychological tasks, the relevant brain regions, and the experiments used to identify their roles. Examine synaptic physiology, especially LTP, as one level of evidence relating plasticity to behavior, in preparation for the more molecular sequel. [\[1\]](#ref-1)[\[2\]](#ref-2)[\[3\]](#ref-3)
 
 **Basis** · Supplied course description and objectives, organized into lessons with linked readings and original practice.
 
 ## Connections
 
 - **Study first** · [GMS 6726 Functional Human Neuroanatomy II](../gms-6726-functional-human-neuroanatomy-ii/README.md)
-- **UF-listed prerequisites** · [GMS 6726 Functional Human Neuroanatomy II](../gms-6726-functional-human-neuroanatomy-ii/README.md)
+- **UF-listed prerequisites** · [GMS 6726 Functional Human Neuroanatomy II](../gms-6726-functional-human-neuroanatomy-ii/README.md) · [UF prerequisite table](https://neuroscience.ufl.edu/programs/online-biomedical-neuroscience-handbook/#tablepress-18-name)
 - **Related courses** · [GMS 6722 Physiology of Synaptic Plasticity](../gms-6722-physiology-of-synaptic-plasticity/README.md)
 - **Research areas** · [Cognition](../gms-6029-hot-topics-in-neuroscience/README.md#area-cognition)
 
@@ -51,15 +51,12 @@ Compare experiments on two kinds of memory. Map task, relevant regions, methods,
 <!-- references:start -->
 
 <a name="ref-1"></a>
-**[1]** University of Florida Department of Neuroscience, “[Online Biomedical Neuroscience Handbook](https://neuroscience.ufl.edu/programs/online-biomedical-neuroscience-handbook/)”.
+**[1]** MIT OpenCourseWare, “[9.01 Neuroscience Topics and Readings](https://ocw.mit.edu/courses/9-01-introduction-to-neuroscience-fall-2007/pages/readings/)”, 2007.
 
 <a name="ref-2"></a>
-**[2]** MIT OpenCourseWare, “[9.01 Neuroscience Topics and Readings](https://ocw.mit.edu/courses/9-01-introduction-to-neuroscience-fall-2007/pages/readings/)”, 2007.
+**[2]** MIT OpenCourseWare, “[9.13 The Human Brain](https://ocw.mit.edu/courses/9-13-the-human-brain-spring-2019/)”, 2019.
 
 <a name="ref-3"></a>
-**[3]** MIT OpenCourseWare, “[9.13 The Human Brain](https://ocw.mit.edu/courses/9-13-the-human-brain-spring-2019/)”, 2019.
-
-<a name="ref-4"></a>
-**[4]** OpenStax, “[Introduction to Behavioral Neuroscience](https://openstax.org/details/books/introduction-behavioral-neuroscience)”, 2024.
+**[3]** OpenStax, “[Introduction to Behavioral Neuroscience](https://openstax.org/details/books/introduction-behavioral-neuroscience)”, 2024.
 
 <!-- references:end -->

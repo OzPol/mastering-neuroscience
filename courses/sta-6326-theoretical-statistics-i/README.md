@@ -4,7 +4,7 @@ title: "Theoretical Statistics I"
 origin: "prerequisite"
 prerequisites: ["mac-2313-calculus-iii"]
 ufPrerequisites: ["mac-2313-calculus-iii"]
-references: ["uf-statistics", "mit-probability", "mit-statistics"]
+references: ["mit-probability", "mit-statistics"]
 modules: ["probability-and-distributions", "conditional-laws-and-expectation", "transforms-and-sampling", "joint-transformations-and-distributions", "convergence-and-limits", "convergence-and-asymptotic-approximations"]
 ---
 
@@ -14,14 +14,14 @@ modules: ["probability-and-distributions", "conditional-laws-and-expectation", "
 
 ## Course scope
 
-Build probability theory for inference through distributions, expectation, transformations, and limiting behavior. [\[1\]](#ref-1)[\[2\]](#ref-2)[\[3\]](#ref-3)
+Build probability theory for inference through distributions, expectation, transformations, and limiting behavior. [\[1\]](#ref-1)[\[2\]](#ref-2)
 
 **Basis** · UF-coded prerequisite with an independent syllabus
 
 ## Connections
 
 - **Study first** · [MAC 2313 Calculus III](../mac-2313-calculus-iii/README.md)
-- **UF-listed prerequisites** · [MAC 2313 Calculus III](../mac-2313-calculus-iii/README.md)
+- **UF-listed prerequisites** · [MAC 2313 Calculus III](../mac-2313-calculus-iii/README.md) · [UF course entry](https://stat.ufl.edu/academics/graduate/graduate-courses-2/#:~:text=STA%206326%20Introduction%20to%20Theoretical%20Statistics%20I)
 
 ## Learning objectives
 
@@ -46,12 +46,9 @@ Derive a sampling distribution or approximation and check it with Monte Carlo si
 <!-- references:start -->
 
 <a name="ref-1"></a>
-**[1]** University of Florida, “[Graduate Statistics Courses](https://gradcatalog.ufl.edu/graduate/courses-az/statistics/)”.
+**[1]** MIT OpenCourseWare, “[18.05 Introduction to Probability and Statistics](https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/)”, 2022.
 
 <a name="ref-2"></a>
-**[2]** MIT OpenCourseWare, “[18.05 Introduction to Probability and Statistics](https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/)”, 2022.
-
-<a name="ref-3"></a>
-**[3]** MIT OpenCourseWare, “[18.650 Statistics for Applications](https://ocw.mit.edu/courses/18-650-statistics-for-applications-fall-2016/)”, 2016.
+**[2]** MIT OpenCourseWare, “[18.650 Statistics for Applications](https://ocw.mit.edu/courses/18-650-statistics-for-applications-fall-2016/)”, 2016.
 
 <!-- references:end -->

@@ -5,7 +5,7 @@ origin: "original"
 areas: ["excitability-synapses-glia", "motivation-emotion"]
 diseases: ["addiction", "psychiatric-disorders"]
 prerequisites: ["gms-6022-principles-of-neurophysiology", "bch-4024-biochemistry-and-molecular-biology"]
-references: ["uf-medical-sciences", "mit-pharmacology", "mit-neuroscience"]
+references: ["mit-pharmacology", "mit-neuroscience"]
 modules: ["binding-and-receptor-signaling", "dose-occupancy-and-functional-response", "neurotransmitter-systems", "receptor-classes-and-synaptic-timing", "exposure-adaptation-and-translation", "concentration-state-and-inference"]
 ---
 
@@ -15,7 +15,7 @@ modules: ["binding-and-receptor-signaling", "dose-occupancy-and-functional-respo
 
 ## Course scope
 
-Explain how molecular targets and drug exposure shape synaptic signaling, circuit output, and measurable responses. [\[1\]](#ref-1)[\[2\]](#ref-2)[\[3\]](#ref-3)
+Explain how molecular targets and drug exposure shape synaptic signaling, circuit output, and measurable responses. [\[1\]](#ref-1)[\[2\]](#ref-2)
 
 **Basis** · Independent syllabus synthesized from the cited course materials
 
@@ -48,12 +48,9 @@ Interpret a supplied dose–response dataset and compare mechanisms consistent w
 <!-- references:start -->
 
 <a name="ref-1"></a>
-**[1]** University of Florida, “[Medical Sciences](https://gradcatalog.ufl.edu/graduate/colleges-departments/medicine/interdisciplinary-departments/medical/)”.
+**[1]** MIT OpenCourseWare, “[HST.151 Principles of Pharmacology](https://ocw.mit.edu/courses/hst-151-principles-of-pharmacology-spring-2005/)”, 2005.
 
 <a name="ref-2"></a>
-**[2]** MIT OpenCourseWare, “[HST.151 Principles of Pharmacology](https://ocw.mit.edu/courses/hst-151-principles-of-pharmacology-spring-2005/)”, 2005.
-
-<a name="ref-3"></a>
-**[3]** MIT OpenCourseWare, “[9.01 Neuroscience Topics and Readings](https://ocw.mit.edu/courses/9-01-introduction-to-neuroscience-fall-2007/pages/readings/)”, 2007.
+**[2]** MIT OpenCourseWare, “[9.01 Neuroscience Topics and Readings](https://ocw.mit.edu/courses/9-01-introduction-to-neuroscience-fall-2007/pages/readings/)”, 2007.
 
 <!-- references:end -->

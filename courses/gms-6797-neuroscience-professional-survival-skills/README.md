@@ -4,7 +4,7 @@ title: "Neuroscience Professional Survival Skills"
 origin: "attachment"
 prerequisites: ["hsc-3057-research-methods"]
 related: ["gms-6790-new-developments-in-neuroscience"]
-references: ["uf-neuroscience-handbook", "mit-communication"]
+references: ["mit-communication"]
 modules: ["reading-scientific-documents", "scientific-writing", "paragraph-structure-and-cohesion", "figures-and-poster-design", "publication-ready-figures", "poster-presentation", "slide-layout", "talk-structure-and-delivery"]
 ---
 
@@ -14,7 +14,7 @@ modules: ["reading-scientific-documents", "scientific-writing", "paragraph-struc
 
 ## Course scope
 
-Practice the written, visual, poster, and oral forms used to communicate neuroscience. The sequence addresses reader expectations, word choice, cohesion, technical figure preparation, slide layout, poster design, and delivery. [\[1\]](#ref-1)[\[2\]](#ref-2)
+Practice the written, visual, poster, and oral forms used to communicate neuroscience. The sequence addresses reader expectations, word choice, cohesion, technical figure preparation, slide layout, poster design, and delivery. [\[1\]](#ref-1)
 
 **Basis** · Supplied course description and objectives, organized into lessons with linked readings and original practice.
 
@@ -49,9 +49,6 @@ Use the same research result to submit a revised paragraph, an editable publicat
 <!-- references:start -->
 
 <a name="ref-1"></a>
-**[1]** University of Florida Department of Neuroscience, “[Online Biomedical Neuroscience Handbook](https://neuroscience.ufl.edu/programs/online-biomedical-neuroscience-handbook/)”.
-
-<a name="ref-2"></a>
-**[2]** MIT Biological Engineering Communication Lab, “[Biological Engineering Communication Kit](https://mitcommlab.mit.edu/be/commkit/)”.
+**[1]** MIT Biological Engineering Communication Lab, “[Biological Engineering Communication Kit](https://mitcommlab.mit.edu/be/commkit/)”.
 
 <!-- references:end -->

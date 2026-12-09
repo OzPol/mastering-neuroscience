@@ -1,7 +1,7 @@
 ---
 title: "Bayesian updating and decisions"
 status: "lesson"
-references: ["mit-probability", "uf-biostatistics"]
+references: ["mit-probability"]
 ---
 
 # Bayesian updating and decisions
@@ -12,7 +12,7 @@ Combine prior and likelihood and distinguish posterior inference from choosing a
 
 ## Lesson
 
-Combine prior and likelihood and distinguish posterior inference from choosing a decision under loss. [\[1\]](#ref-1)[\[2\]](#ref-2)
+Combine prior and likelihood and distinguish posterior inference from choosing a decision under loss. [\[1\]](#ref-1)
 
 ## Practice
 
@@ -31,8 +31,5 @@ Yes. Different losses or decision rules can lead to different choices even with 
 
 <a name="ref-1"></a>
 **[1]** MIT OpenCourseWare, “[18.05 Introduction to Probability and Statistics](https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/)”, 2022.
-
-<a name="ref-2"></a>
-**[2]** University of Florida, “[Biostatistics Courses](https://gradcatalog.ufl.edu/graduate/courses-az/biostatistics/)”.
 
 <!-- references:end -->

@@ -4,7 +4,7 @@ title: "Fundamentals of Neuroscience"
 origin: "attachment"
 areas: ["cognition", "development", "sensory-systems", "excitability-synapses-glia"]
 prerequisites: ["bsc-2010-integrated-principles-of-biology-i", "apk-2105c-applied-human-physiology-with-laboratory", "psy-2012-general-psychology"]
-references: ["uf-neuroscience-handbook", "mit-neuroscience", "openstax-neuroscience"]
+references: ["mit-neuroscience", "openstax-neuroscience", "uf-gms-6007-syllabus"]
 modules: ["embryology-and-nervous-system-organization", "neurons-glia-and-communication", "electrical-signals-and-synapses", "sensory-and-motor-systems", "sensory-transduction-and-perception", "motor-command-and-feedback", "language-cognition-and-memory", "brain-systems-for-memory", "nervous-system-development", "reading-current-neuroscience"]
 ---
 
@@ -14,9 +14,11 @@ modules: ["embryology-and-nervous-system-organization", "neurons-glia-and-commun
 
 ## Course scope
 
-This course surveys nervous-system organization, its constituent cells, development, and the primary sensory and motor pathways. It connects those foundations to language, cognition, and memory and gives readers practice appraising emerging findings for further study. Its scope spans biomedical research and applications in medicine, public health, public policy, sports medicine, and drug development. [\[1\]](#ref-1)[\[2\]](#ref-2)[\[3\]](#ref-3)
+This course surveys nervous-system organization, its constituent cells, development, and the primary sensory and motor pathways. It connects those foundations to language, cognition, and memory and gives readers practice appraising emerging findings for further study. Its scope spans biomedical research and applications in medicine, public health, public policy, sports medicine, and drug development. [\[1\]](#ref-1)[\[2\]](#ref-2)
 
 **Basis** · Supplied course description and objectives, organized into lessons with linked readings and original practice.
+
+The published UF syllabus lists weekly topics, readings, quizzes, and module assessments. [\[3\]](#ref-3)
 
 ## Connections
 
@@ -52,12 +54,12 @@ From an annotated diagram, trace a sensory or motor pathway and identify the cel
 <!-- references:start -->
 
 <a name="ref-1"></a>
-**[1]** University of Florida Department of Neuroscience, “[Online Biomedical Neuroscience Handbook](https://neuroscience.ufl.edu/programs/online-biomedical-neuroscience-handbook/)”.
+**[1]** MIT OpenCourseWare, “[9.01 Neuroscience Topics and Readings](https://ocw.mit.edu/courses/9-01-introduction-to-neuroscience-fall-2007/pages/readings/)”, 2007.
 
 <a name="ref-2"></a>
-**[2]** MIT OpenCourseWare, “[9.01 Neuroscience Topics and Readings](https://ocw.mit.edu/courses/9-01-introduction-to-neuroscience-fall-2007/pages/readings/)”, 2007.
+**[2]** OpenStax, “[Introduction to Behavioral Neuroscience](https://openstax.org/details/books/introduction-behavioral-neuroscience)”, 2024.
 
 <a name="ref-3"></a>
-**[3]** OpenStax, “[Introduction to Behavioral Neuroscience](https://openstax.org/details/books/introduction-behavioral-neuroscience)”, 2024.
+**[3]** University of Florida Department of Neuroscience, “[GMS 6007 Fundamentals of Neuroscience syllabus](https://neuroscience.ufl.edu/wordpress/files/2025/11/GMS-6007-Fundamentals-of-Neuroscience.pdf)”, 2025.
 
 <!-- references:end -->

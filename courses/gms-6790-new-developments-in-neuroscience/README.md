@@ -3,7 +3,7 @@ code: "GMS 6790"
 title: "New Developments in Neuroscience"
 origin: "attachment"
 prerequisites: ["gms-6007-fundamentals-of-neuroscience", "hsc-3057-research-methods"]
-references: ["uf-neuroscience-handbook", "mit-brain-statistics"]
+references: ["mit-brain-statistics"]
 modules: ["reading-across-the-paper", "figure-first-reading", "methods-and-reliability", "reliability-and-reproducibility", "searching-an-unfamiliar-literature", "synthesis-and-critique"]
 ---
 
@@ -13,7 +13,7 @@ modules: ["reading-across-the-paper", "figure-first-reading", "methods-and-relia
 
 ## Course scope
 
-Learn a repeatable method for reading and understanding peer-reviewed neuroscience papers. Work from the question and figure-level evidence to the experimental methods, reliability, field context, and synthesis of an unfamiliar topic. [\[1\]](#ref-1)[\[2\]](#ref-2)
+Learn a repeatable method for reading and understanding peer-reviewed neuroscience papers. Work from the question and figure-level evidence to the experimental methods, reliability, field context, and synthesis of an unfamiliar topic. [\[1\]](#ref-1)
 
 **Basis** · Supplied course description and objectives, organized into lessons with linked readings and original practice.
 
@@ -45,9 +45,6 @@ Select two primary papers on an unfamiliar neuroscience question. Annotate one f
 <!-- references:start -->
 
 <a name="ref-1"></a>
-**[1]** University of Florida Department of Neuroscience, “[Online Biomedical Neuroscience Handbook](https://neuroscience.ufl.edu/programs/online-biomedical-neuroscience-handbook/)”.
-
-<a name="ref-2"></a>
-**[2]** MIT OpenCourseWare, “[9.07 Statistics for Brain and Cognitive Science](https://ocw.mit.edu/courses/9-07-statistics-for-brain-and-cognitive-science-fall-2016/pages/syllabus/)”, 2016.
+**[1]** MIT OpenCourseWare, “[9.07 Statistics for Brain and Cognitive Science](https://ocw.mit.edu/courses/9-07-statistics-for-brain-and-cognitive-science-fall-2016/pages/syllabus/)”, 2016.
 
 <!-- references:end -->

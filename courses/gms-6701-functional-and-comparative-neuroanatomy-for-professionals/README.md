@@ -5,7 +5,7 @@ origin: "original"
 areas: ["sensory-systems", "development"]
 prerequisites: ["gms-6007-fundamentals-of-neuroscience"]
 related: ["gms-6705-functional-human-neuroanatomy-i", "gms-6726-functional-human-neuroanatomy-ii"]
-references: ["uf-medical-sciences", "uf-neuroscience-syllabi", "mit-brain-structure", "allen-atlas", "openstax-neuroscience"]
+references: ["mit-brain-structure", "allen-atlas", "openstax-neuroscience"]
 modules: ["comparative-orientation-and-homology", "atlases-coordinates-and-registration", "systems-and-comparative-circuits", "comparative-projections-and-connectivity", "anatomical-inference", "species-differences-and-lesion-inference"]
 ---
 
@@ -15,9 +15,9 @@ modules: ["comparative-orientation-and-homology", "atlases-coordinates-and-regis
 
 ## Course scope
 
-Compare mammalian neural organization across human and model-organism preparations, linking structure, connectivity, and functional interpretation. [\[1\]](#ref-1)[\[2\]](#ref-2)[\[3\]](#ref-3)[\[4\]](#ref-4)
+Compare mammalian neural organization across human and model-organism preparations, linking structure, connectivity, and functional interpretation. [\[1\]](#ref-1)[\[2\]](#ref-2)
 
-**Open textbook** · Introduction to Behavioral Neuroscience [\[5\]](#ref-5)
+**Open textbook** · Introduction to Behavioral Neuroscience [\[3\]](#ref-3)
 
 **Basis** · Independent syllabus synthesized from the cited course materials
 
@@ -50,18 +50,12 @@ Produce a human–mouse atlas comparison with landmarks, confidence, and implica
 <!-- references:start -->
 
 <a name="ref-1"></a>
-**[1]** University of Florida, “[Medical Sciences](https://gradcatalog.ufl.edu/graduate/colleges-departments/medicine/interdisciplinary-departments/medical/)”.
+**[1]** MIT OpenCourseWare, “[9.14 Brain Structure and Its Origins](https://ocw.mit.edu/courses/9-14-brain-structure-and-its-origins-spring-2014/)”, 2014.
 
 <a name="ref-2"></a>
-**[2]** University of Florida Department of Neuroscience, “[Neuroscience Courses & Syllabi](https://neuroscience.ufl.edu/current-students/courses-syllabi/)”.
+**[2]** Allen Institute for Brain Science, “[Adult Mouse Brain Reference Atlas](https://brain-map.org/support/documentation/adult-mouse-brain-reference-atlas)”.
 
 <a name="ref-3"></a>
-**[3]** MIT OpenCourseWare, “[9.14 Brain Structure and Its Origins](https://ocw.mit.edu/courses/9-14-brain-structure-and-its-origins-spring-2014/)”, 2014.
-
-<a name="ref-4"></a>
-**[4]** Allen Institute for Brain Science, “[Adult Mouse Brain Reference Atlas](https://brain-map.org/support/documentation/adult-mouse-brain-reference-atlas)”.
-
-<a name="ref-5"></a>
-**[5]** OpenStax, “[Introduction to Behavioral Neuroscience](https://openstax.org/details/books/introduction-behavioral-neuroscience)”, 2024.
+**[3]** OpenStax, “[Introduction to Behavioral Neuroscience](https://openstax.org/details/books/introduction-behavioral-neuroscience)”, 2024.
 
 <!-- references:end -->

@@ -7,7 +7,7 @@ diseases: ["psychiatric-disorders"]
 prerequisites: ["gms-6007-fundamentals-of-neuroscience", "clp-4420-neuropsychology"]
 ufPrerequisites: ["gms-6007-fundamentals-of-neuroscience"]
 ufSuggested: ["gms-6021-organization-and-development-of-the-nervous-system", "gms-6726-functional-human-neuroanatomy-ii"]
-references: ["uf-neuroscience-handbook", "mit-human-brain", "mit-psychology"]
+references: ["mit-human-brain", "mit-psychology"]
 modules: ["evidence-from-behavior-to-biology", "autism-spectrum-disorder", "autism-mechanisms-and-translation", "obsessive-compulsive-disorder", "ocd-mechanisms-and-translation", "attention-deficit-hyperactivity-disorder", "adhd-mechanisms-and-translation", "comparing-treatment-evidence"]
 ---
 
@@ -17,7 +17,7 @@ modules: ["evidence-from-behavior-to-biology", "autism-spectrum-disorder", "auti
 
 ## Course scope
 
-Compare autism spectrum disorder, obsessive-compulsive disorder, and attention deficit hyperactivity disorder using the five recurring dimensions in the supplied outline. For each, examine clinical presentation, genetic and environmental risk, clinical neuroscience including neuropathology, neuroimaging and neurochemistry, relevant animal models, and evidence on biomedical treatments. The course integrates preclinical and clinical literature from cellular mechanisms to reported behavior. [\[1\]](#ref-1)[\[2\]](#ref-2)[\[3\]](#ref-3)
+Compare autism spectrum disorder, obsessive-compulsive disorder, and attention deficit hyperactivity disorder using the five recurring dimensions in the supplied outline. For each, examine clinical presentation, genetic and environmental risk, clinical neuroscience including neuropathology, neuroimaging and neurochemistry, relevant animal models, and evidence on biomedical treatments. The course integrates preclinical and clinical literature from cellular mechanisms to reported behavior. [\[1\]](#ref-1)[\[2\]](#ref-2)
 
 **Basis** · Supplied course description and objectives, organized into lessons with linked readings and original practice.
 
@@ -25,7 +25,7 @@ Compare autism spectrum disorder, obsessive-compulsive disorder, and attention d
 
 - **Study first** · [GMS 6007 Fundamentals of Neuroscience](../gms-6007-fundamentals-of-neuroscience/README.md), [CLP 4420 Neuropsychology](../clp-4420-neuropsychology/README.md)
 - **UF-listed prerequisites** · [GMS 6007 Fundamentals of Neuroscience](../gms-6007-fundamentals-of-neuroscience/README.md)
-- **UF-suggested preparation** · [GMS 6021 Organization and Development of the Nervous System](../gms-6021-organization-and-development-of-the-nervous-system/README.md), [GMS 6726 Functional Human Neuroanatomy II](../gms-6726-functional-human-neuroanatomy-ii/README.md)
+- **UF-suggested preparation** · [GMS 6021 Organization and Development of the Nervous System](../gms-6021-organization-and-development-of-the-nervous-system/README.md), [GMS 6726 Functional Human Neuroanatomy II](../gms-6726-functional-human-neuroanatomy-ii/README.md) · [UF prerequisite table](https://neuroscience.ufl.edu/programs/online-biomedical-neuroscience-handbook/#tablepress-18-name)
 - **Research areas** · [Development](../gms-6029-hot-topics-in-neuroscience/README.md#area-development), [Cognition](../gms-6029-hot-topics-in-neuroscience/README.md#area-cognition), [Motivation and Emotion](../gms-6029-hot-topics-in-neuroscience/README.md#area-motivation-emotion)
 - **Disease focus** · [Psychiatric disorders](../gms-6029-hot-topics-in-neuroscience/README.md#disease-psychiatric-disorders)
 
@@ -55,12 +55,9 @@ Complete a five-column comparison for each of the three conditions. Use clinical
 <!-- references:start -->
 
 <a name="ref-1"></a>
-**[1]** University of Florida Department of Neuroscience, “[Online Biomedical Neuroscience Handbook](https://neuroscience.ufl.edu/programs/online-biomedical-neuroscience-handbook/)”.
+**[1]** MIT OpenCourseWare, “[9.13 The Human Brain](https://ocw.mit.edu/courses/9-13-the-human-brain-spring-2019/)”, 2019.
 
 <a name="ref-2"></a>
-**[2]** MIT OpenCourseWare, “[9.13 The Human Brain](https://ocw.mit.edu/courses/9-13-the-human-brain-spring-2019/)”, 2019.
-
-<a name="ref-3"></a>
-**[3]** MIT OpenCourseWare, “[9.00SC Introduction to Psychology](https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/)”, 2011.
+**[2]** MIT OpenCourseWare, “[9.00SC Introduction to Psychology](https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/)”, 2011.
 
 <!-- references:end -->

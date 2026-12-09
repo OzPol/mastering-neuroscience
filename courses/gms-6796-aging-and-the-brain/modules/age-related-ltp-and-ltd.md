@@ -1,7 +1,7 @@
 ---
 title: "Age-related LTP and LTD"
 status: "lesson"
-references: ["uf-neuroscience-handbook", "mit-neuroscience"]
+references: ["mit-neuroscience"]
 ---
 
 # Age-related LTP and LTD
@@ -12,7 +12,7 @@ Compare persistence and direction of response changes across age groups while co
 
 ## Lesson
 
-Compare persistence and direction of response changes across age groups while controlling conditions of recording and induction. Changes in one plasticity protocol can be specific to the tested state. [\[1\]](#ref-1)[\[2\]](#ref-2)
+Compare persistence and direction of response changes across age groups while controlling conditions of recording and induction. Changes in one plasticity protocol can be specific to the tested state. [\[1\]](#ref-1)
 
 ## Practice
 
@@ -30,9 +30,6 @@ The effect depends on induction conditions. It does not establish a generalized 
 <!-- references:start -->
 
 <a name="ref-1"></a>
-**[1]** University of Florida Department of Neuroscience, “[Online Biomedical Neuroscience Handbook](https://neuroscience.ufl.edu/programs/online-biomedical-neuroscience-handbook/)”.
-
-<a name="ref-2"></a>
-**[2]** MIT OpenCourseWare, “[9.01 Neuroscience Topics and Readings](https://ocw.mit.edu/courses/9-01-introduction-to-neuroscience-fall-2007/pages/readings/)”, 2007.
+**[1]** MIT OpenCourseWare, “[9.01 Neuroscience Topics and Readings](https://ocw.mit.edu/courses/9-01-introduction-to-neuroscience-fall-2007/pages/readings/)”, 2007.
 
 <!-- references:end -->

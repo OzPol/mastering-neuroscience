@@ -144,7 +144,7 @@ The course set includes both GMS 7795 topics, each with its own directory. The r
 
 ## Resources
 
-This index connects the curriculum to catalog records, OpenStax textbooks and sections, other open course materials, datasets, and research papers. The numbered citations link to the bibliography on their course or chapter page in the order sources first appear. Each bibliography entry links to the original resource.
+Use this index to find textbooks, open lessons, course syllabi, datasets, and research papers. Undergraduate catalog entries document UF course codes. Numbered citations link to the original resource through the bibliography on each course or chapter page.
 
 <!-- resources:start -->
 
@@ -156,6 +156,7 @@ This index connects the curriculum to catalog records, OpenStax textbooks and se
 | [Adult Mouse Brain Reference Atlas](https://brain-map.org/support/documentation/adult-mouse-brain-reference-atlas) | Allen Institute for Brain Science | Reference atlas |
 | [Aging Mouse Brain Taxonomy](https://brain-map.org/our-research/cell-type-taxonomies/aging-mouse-brain-taxonomy) | Allen Institute for Brain Science | Dataset |
 | [Binucleated human bone marrow-derived mesenchymal cells can be formed during neural-like differentiation with independence of any cell fusion events](https://doi.org/10.1038/s41598-022-24996-8) | C. Bueno et al. | Primary research |
+| [Principles of Epidemiology, lesson 3, “Morbidity Frequency Measures”](https://archive.cdc.gov/www_cdc_gov/csels/dsepd/ss1978/lesson3/section2.html) | Centers for Disease Control and Prevention | Textbook section |
 | [Stable fusion of bone marrow-derived cells with Purkinje neurons enables long-term nuclear integration](https://doi.org/10.1186/s10020-026-01685-0) | E. Meyer et al. | Primary research |
 | [An Introduction to Statistical Learning with Applications in Python](https://www.statlearning.com/) | G. James, D. Witten, T. Hastie, R. Tibshirani, and J. Taylor | Open textbook and labs |
 | [Lifespan single-cell transcriptomic atlas of the human prefrontal cortex](https://doi.org/10.1038/s41586-026-10271-7) | H. Yang et al. | Primary research |
@@ -229,30 +230,41 @@ This index connects the curriculum to catalog records, OpenStax textbooks and se
 | [Psychology 2e](https://openstax.org/details/books/psychology-2e) | OpenStax | Open textbook |
 | [Python Programming, sec. 1.1, “Background”](https://openstax.org/books/introduction-python-programming/pages/1-1-background) | OpenStax | Textbook section |
 | [Shared representations in brains and models reveal a two-route cortical organization during scene perception](https://doi.org/10.1038/s42003-026-10169-0) | P. Marcos-Manchón et al. | Primary research |
+| [STAT 509, lesson 10, “Late Phase Studies: Interim Analyses”](https://online.stat.psu.edu/stat509/Lesson10) | Penn State Department of Statistics | Open course lesson |
+| [STAT 509, lesson 3, “Overview of Clinical Trial Designs”](https://online.stat.psu.edu/stat509/Lesson03) | Penn State Department of Statistics | Open course lesson |
+| [STAT 509, lesson 4, “Bias, Allocation, and Randomization”](https://online.stat.psu.edu/stat509/Lesson04) | Penn State Department of Statistics | Open course lesson |
+| [STAT 509, lesson 6, “Objectives, Endpoints, and Estimation”](https://online.stat.psu.edu/stat509/Lesson06) | Penn State Department of Statistics | Open course lesson |
+| [STAT 509, lesson 8, “Sample Size and Power”](https://online.stat.psu.edu/stat509/Lesson08) | Penn State Department of Statistics | Open course lesson |
 | [A neuronal code for object representation and memory in the human amygdala and hippocampus](https://doi.org/10.1038/s41467-025-56793-y) | R. Cao et al. | Primary research |
 | [SARS-CoV-2 infection and viral fusogens cause neuronal and glial fusion that compromises neuronal activity](https://doi.org/10.1126/sciadv.adg2248) | R. Martínez-Mármol et al. | Primary research |
+| [Electrochemical and electrophysiological considerations for clinical high channel count neural interfaces](https://pmc.ncbi.nlm.nih.gov/articles/PMC10357958/) | R. Vatsyayan et al. | Review |
 | [The revised IASP definition of pain: concepts, challenges, and compromises](https://pmc.ncbi.nlm.nih.gov/articles/PMC7680716/) | S. N. Raja et al. | Open research article |
-| [STATS 331 Survival Analysis](https://bulletin.stanford.edu/courses/stats-331) | Stanford University | Course outline |
+| [STATS 331 Survival Analysis lecture notes and problem sets](https://web.stanford.edu/~lutian/stat331.HTML) | Stanford University | Lecture notes and exercises |
+| [STATS 331, “Competing Risks and Other Topics”](https://web.stanford.edu/~lutian/coursepdf/survweek11.pdf) | Stanford University | Lecture slides |
+| [STATS 331, unit 2, “Censoring and Likelihood”](https://web.stanford.edu/~lutian/coursepdf/unit2.pdf) | Stanford University | Lecture notes |
+| [STATS 331, unit 3, “Kaplan–Meier Estimator”](https://web.stanford.edu/~lutian/coursepdf/unit5.pdf) | Stanford University | Lecture notes |
+| [STATS 331, unit 5, “Cox Regression I”](https://web.stanford.edu/~lutian/coursepdf/unit7.pdf) | Stanford University | Lecture notes |
 | [Neuronal-Hematopoietic Cell Fusion in Diabetic Neuropathy](https://pmc.ncbi.nlm.nih.gov/articles/PMC10108719/) | T. Terashima, M. Katagi, and N. Ohashi | Review |
 | [Applied Physiology and Kinesiology](https://catalog.ufl.edu/UGRD/colleges-schools/UGHHU/APK_BSAP/) | University of Florida | Undergraduate catalog |
 | [Artificial Intelligence Courses](https://catalog.ufl.edu/UGRD/courses/AI/) | University of Florida | Undergraduate catalog |
 | [Biochemistry and Molecular Biology Courses](https://catalog.ufl.edu/UGRD/courses/biochemistry-and-molecular-biology/) | University of Florida | Undergraduate catalog |
 | [Biology UF Online](https://catalog.ufl.edu/UGRD/colleges-schools/UGLAS/BIO_BA_UFO/) | University of Florida | Undergraduate catalog |
-| [Biomedical Engineering Courses](https://gradcatalog.ufl.edu/graduate/courses-az/biomedical_engineering/) | University of Florida | Graduate catalog |
-| [Biostatistics Courses](https://gradcatalog.ufl.edu/graduate/courses-az/biostatistics/) | University of Florida | Graduate catalog |
 | [Chemistry Courses](https://catalog.ufl.edu/UGRD/courses/chemistry/) | University of Florida | Undergraduate catalog |
 | [Clinical and Health Psychology Courses](https://catalog.ufl.edu/UGRD/courses/clinical_and_health_psychology/) | University of Florida | Undergraduate catalog |
-| [Graduate Statistics Courses](https://gradcatalog.ufl.edu/graduate/courses-az/statistics/) | University of Florida | Graduate catalog |
 | [Mathematics Courses](https://catalog.ufl.edu/UGRD/courses/mathematics/) | University of Florida | Undergraduate catalog |
-| [Medical Sciences](https://gradcatalog.ufl.edu/graduate/colleges-departments/medicine/interdisciplinary-departments/medical/) | University of Florida | Graduate catalog |
 | [PHC 4796C Artificial Intelligence in Psychological and Brain Sciences](https://phhp.ufl.edu/wordpress/files/2025/01/PHC4796C_Syllabus_2025-edition-1.pdf) | University of Florida | Course syllabus |
 | [Physics Courses](https://catalog.ufl.edu/UGRD/courses/physics/) | University of Florida | Undergraduate catalog |
 | [Undergraduate Statistics Courses](https://catalog.ufl.edu/UGRD/courses/statistics/) | University of Florida | Undergraduate catalog |
+| [PHC 6020 Clinical Trial Methods syllabus, 2025](https://phhp.ufl.edu/wordpress/files/2025/01/PHC6020-syllabus_2025.pdf) | University of Florida College of Public Health and Health Professions | Course syllabus |
+| [PHC 6050C Biostatistical Methods I syllabus, Fall 2025](https://phhp.ufl.edu/wordpress/files/2025/08/Fall2025-PHC6050c-Syllabus.pdf) | University of Florida College of Public Health and Health Professions | Course syllabus |
+| [PHC 6092 Biostatistical Theory syllabus, Fall 2018](https://phhp-biostats.sites.medinfo.ufl.edu/files/2018/11/PHC6092-Yang.pdf) | University of Florida College of Public Health and Health Professions | Course syllabus |
+| [GMS 6007 Fundamentals of Neuroscience syllabus](https://neuroscience.ufl.edu/wordpress/files/2025/11/GMS-6007-Fundamentals-of-Neuroscience.pdf) | University of Florida Department of Neuroscience | Course syllabus |
 | [GMS 6022 Principles of Neurophysiology](https://neuroscience.ufl.edu/wordpress/files/2026/03/GMS-6022-Neurophys-Fall2025-AlvinaMarciante.pdf) | University of Florida Department of Neuroscience | Course syllabus |
 | [GMS 6029 Hot Topics in Neuroscience](https://neuroscience.ufl.edu/wordpress/files/2024/08/GMS-6029-Hot-Topics-in-Neuroscience-Fall-2024.pdf) | University of Florida Department of Neuroscience | Course syllabus |
+| [GMS 6705 Focus Case assignments, Fall 2023](https://neuroscience.ufl.edu/wordpress/files/2023/08/GMS-6705-Functional-Human-Neuroanatomy-Course-Handbook-Fall2023-MusselwhiteHeaton.pdf#page=7) | University of Florida Department of Neuroscience | Course handbook |
+| [GMS 6910 Capstone Portfolio formats and schedule, Fall 2025](https://neuroscience.ufl.edu/wordpress/files/2026/03/GMS-6910-Capstone-Course-Syllabus_Fall-2025-Flint.pdf#page=3) | University of Florida Department of Neuroscience | Course syllabus |
 | [Graduate Faculty Mentors and Research Areas](https://neuroscience.ufl.edu/research-faculty/graduate-faculty/) | University of Florida Department of Neuroscience | Research index |
-| [Neuroscience Courses & Syllabi](https://neuroscience.ufl.edu/current-students/courses-syllabi/) | University of Florida Department of Neuroscience | Course syllabi |
-| [Online Biomedical Neuroscience Handbook](https://neuroscience.ufl.edu/programs/online-biomedical-neuroscience-handbook/) | University of Florida Department of Neuroscience | Program handbook |
+| [STA 6327 Theoretical Statistics II syllabus, Spring 2026](https://stat.ufl.edu/wp-content/uploads/sites/120/Ghos_632726syl_Spring-2026-1.pdf) | University of Florida Department of Statistics | Course syllabus |
 
 <!-- resources:end -->
 
@@ -262,7 +274,7 @@ The same Markdown serves GitHub and the website. A course directory includes its
 
 The topic graph’s editable hierarchy and chapter connections live in `topics.json`. Each subtopic references one or more chapters by course ID and chapter ID.
 
-Add each source to `references.json` using a stable ID and its canonical publisher, institution, or DOI URL. List source IDs under `references` in each document’s front matter in citation order. Link in-text numbers to `#ref-N`, for example `[\[1\]](#ref-1)`. Place each citation beside the finding, worked example, or assigned reading it supports. End each chapter with practice and a way to check the answer when the material supports one.
+Add each source to `references.json` using a stable ID and its canonical publisher, institution, or DOI URL. List source IDs under `references` in each document’s front matter in citation order. Link in-text numbers to `#ref-N`, for example `[\[1\]](#ref-1)`. Place each citation beside the finding, worked example, or assigned reading it supports. Link official prerequisite records from the course’s Connections section. End each chapter with practice and a way to check the answer when the material supports one.
 
 ## Local build and publishing
 

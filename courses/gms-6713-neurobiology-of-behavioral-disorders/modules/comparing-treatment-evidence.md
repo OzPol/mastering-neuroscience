@@ -1,7 +1,7 @@
 ---
 title: "Comparing treatment evidence across disorders"
 status: "lesson"
-references: ["harvard-studies", "uf-neuroscience-handbook"]
+references: ["harvard-studies"]
 ---
 
 # Comparing treatment evidence across disorders
@@ -12,7 +12,7 @@ Assess biomedical intervention studies by sample, comparator, measured outcome, 
 
 ## Lesson
 
-Assess biomedical intervention studies by sample, comparator, measured outcome, duration, and adverse-effect reporting. Clinical outcome evidence and proposed biological mechanism are separate claims. [\[1\]](#ref-1)[\[2\]](#ref-2)
+Assess biomedical intervention studies by sample, comparator, measured outcome, duration, and adverse-effect reporting. Clinical outcome evidence and proposed biological mechanism are separate claims. [\[1\]](#ref-1)
 
 ## Practice
 
@@ -31,8 +31,5 @@ The between-group controlled outcome comparison supports clinical effect under t
 
 <a name="ref-1"></a>
 **[1]** Harvard Catalyst, “[How to Design a Clinical Study](https://catalyst.harvard.edu/courses/ctd/syllabus/)”.
-
-<a name="ref-2"></a>
-**[2]** University of Florida Department of Neuroscience, “[Online Biomedical Neuroscience Handbook](https://neuroscience.ufl.edu/programs/online-biomedical-neuroscience-handbook/)”.
 
 <!-- references:end -->

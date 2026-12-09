@@ -3,7 +3,7 @@ code: "PHC 6051"
 title: "Biostatistical Methods II"
 origin: "original"
 prerequisites: ["phc-6050c-biostatistical-methods-i", "phc-6092-biostatistical-theory"]
-references: ["uf-biostatistics", "mit-statistics", "stanford-learning"]
+references: ["mit-statistics", "stanford-learning"]
 modules: ["multiple-regression-and-anova", "interaction-terms-and-interpretation", "diagnostics-and-contrast-design", "contrasts-anova-and-model-coding", "extensions-and-interpretation", "influence-and-generalized-outcomes"]
 ---
 
@@ -13,7 +13,7 @@ modules: ["multiple-regression-and-anova", "interaction-terms-and-interpretation
 
 ## Course scope
 
-Develop regression and analysis of variance for health data and investigate when more flexible model structures are needed. [\[1\]](#ref-1)[\[2\]](#ref-2)[\[3\]](#ref-3)
+Develop regression and analysis of variance for health data and investigate when more flexible model structures are needed. [\[1\]](#ref-1)[\[2\]](#ref-2)
 
 **Basis** · Independent syllabus synthesized from the cited course materials
 
@@ -44,12 +44,9 @@ Fit an adjusted health-data model with planned contrasts and explain how the res
 <!-- references:start -->
 
 <a name="ref-1"></a>
-**[1]** University of Florida, “[Biostatistics Courses](https://gradcatalog.ufl.edu/graduate/courses-az/biostatistics/)”.
+**[1]** MIT OpenCourseWare, “[18.650 Statistics for Applications](https://ocw.mit.edu/courses/18-650-statistics-for-applications-fall-2016/)”, 2016.
 
 <a name="ref-2"></a>
-**[2]** MIT OpenCourseWare, “[18.650 Statistics for Applications](https://ocw.mit.edu/courses/18-650-statistics-for-applications-fall-2016/)”, 2016.
-
-<a name="ref-3"></a>
-**[3]** G. James, D. Witten, T. Hastie, R. Tibshirani, and J. Taylor, “[An Introduction to Statistical Learning with Applications in Python](https://www.statlearning.com/)”, 2023.
+**[2]** G. James, D. Witten, T. Hastie, R. Tibshirani, and J. Taylor, “[An Introduction to Statistical Learning with Applications in Python](https://www.statlearning.com/)”, 2023.
 
 <!-- references:end -->

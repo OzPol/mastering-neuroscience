@@ -1,7 +1,7 @@
 ---
 title: "Prior work and future research"
 status: "lesson"
-references: ["uf-neuroscience-handbook", "mit-communication"]
+references: ["uf-gms-6910-syllabus", "mit-communication"]
 ---
 
 # Prior work and future research
@@ -30,7 +30,7 @@ Name the earlier claim, the distinguishing evidence from the new paper, and an o
 <!-- references:start -->
 
 <a name="ref-1"></a>
-**[1]** University of Florida Department of Neuroscience, “[Online Biomedical Neuroscience Handbook](https://neuroscience.ufl.edu/programs/online-biomedical-neuroscience-handbook/)”.
+**[1]** University of Florida Department of Neuroscience, “[GMS 6910 Capstone Portfolio formats and schedule, Fall 2025](https://neuroscience.ufl.edu/wordpress/files/2026/03/GMS-6910-Capstone-Course-Syllabus_Fall-2025-Flint.pdf#page=3)”, 2025.
 
 <a name="ref-2"></a>
 **[2]** MIT Biological Engineering Communication Lab, “[Biological Engineering Communication Kit](https://mitcommlab.mit.edu/be/commkit/)”.

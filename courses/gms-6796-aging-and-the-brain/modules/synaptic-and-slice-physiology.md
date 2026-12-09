@@ -1,7 +1,7 @@
 ---
 title: "Hippocampal slice physiology"
 status: "lesson"
-references: ["uf-neuroscience-handbook", "mit-neuroscience"]
+references: ["mit-neuroscience"]
 ---
 
 # Hippocampal slice physiology
@@ -12,7 +12,7 @@ Interpret a field trace and distinguish pre-induction baseline, afferent recruit
 
 ## Lesson
 
-Interpret a field trace and distinguish pre-induction baseline, afferent recruitment, and change in synaptic responses when comparing age groups. [\[1\]](#ref-1)[\[2\]](#ref-2)
+Interpret a field trace and distinguish pre-induction baseline, afferent recruitment, and change in synaptic responses when comparing age groups. [\[1\]](#ref-1)
 
 ## Practice
 
@@ -30,9 +30,6 @@ Compare input recruitment against response and use matching or modeling to disti
 <!-- references:start -->
 
 <a name="ref-1"></a>
-**[1]** University of Florida Department of Neuroscience, “[Online Biomedical Neuroscience Handbook](https://neuroscience.ufl.edu/programs/online-biomedical-neuroscience-handbook/)”.
-
-<a name="ref-2"></a>
-**[2]** MIT OpenCourseWare, “[9.01 Neuroscience Topics and Readings](https://ocw.mit.edu/courses/9-01-introduction-to-neuroscience-fall-2007/pages/readings/)”, 2007.
+**[1]** MIT OpenCourseWare, “[9.01 Neuroscience Topics and Readings](https://ocw.mit.edu/courses/9-01-introduction-to-neuroscience-fall-2007/pages/readings/)”, 2007.
 
 <!-- references:end -->

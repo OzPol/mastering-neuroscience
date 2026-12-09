@@ -1,7 +1,7 @@
 ---
 title: "Design and extensions"
 status: "study-guide"
-references: ["stanford-survival", "uf-statistics"]
+references: ["stanford-survival"]
 ---
 
 # Design and extensions
@@ -12,8 +12,7 @@ Discuss restricted mean survival time, competing risks, and design implications 
 
 ## Assigned reading
 
-- STATS 331 Survival Analysis [\[1\]](#ref-1)
-- Graduate Statistics Courses [\[2\]](#ref-2)
+- STATS 331 Survival Analysis lecture notes and problem sets [\[1\]](#ref-1)
 
 ## Apply it
 
@@ -24,9 +23,6 @@ Apply the chapter’s learning objective to an example from the reading as part 
 <!-- references:start -->
 
 <a name="ref-1"></a>
-**[1]** Stanford University, “[STATS 331 Survival Analysis](https://bulletin.stanford.edu/courses/stats-331)”.
-
-<a name="ref-2"></a>
-**[2]** University of Florida, “[Graduate Statistics Courses](https://gradcatalog.ufl.edu/graduate/courses-az/statistics/)”.
+**[1]** Stanford University, “[STATS 331 Survival Analysis lecture notes and problem sets](https://web.stanford.edu/~lutian/stat331.HTML)”.
 
 <!-- references:end -->

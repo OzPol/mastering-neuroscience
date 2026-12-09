@@ -1,7 +1,7 @@
 ---
 title: "OCD mechanisms and translation"
 status: "lesson"
-references: ["mit-neuroscience", "uf-neuroscience-handbook"]
+references: ["mit-neuroscience"]
 ---
 
 # OCD mechanisms and translation
@@ -12,7 +12,7 @@ Compare circuit, imaging, and neurochemical hypotheses for compulsivity.
 
 ## Lesson
 
-Compare circuit, imaging, and neurochemical hypotheses for compulsivity. Use model studies to test a defined construct while keeping the human symptom dimensions in view. [\[1\]](#ref-1)[\[2\]](#ref-2)
+Compare circuit, imaging, and neurochemical hypotheses for compulsivity. Use model studies to test a defined construct while keeping the human symptom dimensions in view. [\[1\]](#ref-1)
 
 ## Practice
 
@@ -31,8 +31,5 @@ Measure locomotion or motor ability and a matched control behavior. Test the man
 
 <a name="ref-1"></a>
 **[1]** MIT OpenCourseWare, “[9.01 Neuroscience Topics and Readings](https://ocw.mit.edu/courses/9-01-introduction-to-neuroscience-fall-2007/pages/readings/)”, 2007.
-
-<a name="ref-2"></a>
-**[2]** University of Florida Department of Neuroscience, “[Online Biomedical Neuroscience Handbook](https://neuroscience.ufl.edu/programs/online-biomedical-neuroscience-handbook/)”.
 
 <!-- references:end -->

@@ -6,7 +6,7 @@ areas: ["sensory-systems"]
 prerequisites: ["gms-6007-fundamentals-of-neuroscience"]
 ufPrerequisites: ["gms-6007-fundamentals-of-neuroscience"]
 related: ["phy-2054-physics-ii"]
-references: ["uf-neuroscience-handbook", "mit-imaging", "allen-atlas"]
+references: ["mit-imaging", "allen-atlas"]
 modules: ["history-of-brain-and-spinal-cord-imaging", "histology-and-labeling", "dilution-calculations", "microscopy-and-signal-formation", "clinical-imaging-physics", "image-reconstruction", "sampling-and-resolution", "modality-choice"]
 ---
 
@@ -16,14 +16,14 @@ modules: ["history-of-brain-and-spinal-cord-imaging", "histology-and-labeling", 
 
 ## Course scope
 
-Follow the historical development of techniques for visualizing brain and spinal cord tissue, from microscopy and histology to research and clinical imaging. The roadmap covers microscope parts, basic staining and immunolabeling calculations, signal generation and collection, reconstruction, suitable specimens and molecular targets, and resolution limits. [\[1\]](#ref-1)[\[2\]](#ref-2)[\[3\]](#ref-3)
+Follow the historical development of techniques for visualizing brain and spinal cord tissue, from microscopy and histology to research and clinical imaging. The roadmap covers microscope parts, basic staining and immunolabeling calculations, signal generation and collection, reconstruction, suitable specimens and molecular targets, and resolution limits. [\[1\]](#ref-1)[\[2\]](#ref-2)
 
 **Basis** · Supplied course description and objectives, organized into lessons with linked readings and original practice.
 
 ## Connections
 
 - **Study first** · [GMS 6007 Fundamentals of Neuroscience](../gms-6007-fundamentals-of-neuroscience/README.md)
-- **UF-listed prerequisites** · [GMS 6007 Fundamentals of Neuroscience](../gms-6007-fundamentals-of-neuroscience/README.md)
+- **UF-listed prerequisites** · [GMS 6007 Fundamentals of Neuroscience](../gms-6007-fundamentals-of-neuroscience/README.md) · [UF prerequisite table](https://neuroscience.ufl.edu/programs/online-biomedical-neuroscience-handbook/#tablepress-18-name)
 - **Related courses** · [PHY 2054 Physics II](../phy-2054-physics-ii/README.md)
 - **Research areas** · [Sensory Systems](../gms-6029-hot-topics-in-neuroscience/README.md#area-sensory-systems)
 
@@ -53,12 +53,9 @@ Build a selection matrix for microscopy, histology, and clinical imaging. For ea
 <!-- references:start -->
 
 <a name="ref-1"></a>
-**[1]** University of Florida Department of Neuroscience, “[Online Biomedical Neuroscience Handbook](https://neuroscience.ufl.edu/programs/online-biomedical-neuroscience-handbook/)”.
+**[1]** MIT OpenCourseWare, “[HST.583 Functional Magnetic Resonance Imaging](https://ocw.mit.edu/courses/hst-583-functional-magnetic-resonance-imaging-data-acquisition-and-analysis-fall-2008/)”, 2008.
 
 <a name="ref-2"></a>
-**[2]** MIT OpenCourseWare, “[HST.583 Functional Magnetic Resonance Imaging](https://ocw.mit.edu/courses/hst-583-functional-magnetic-resonance-imaging-data-acquisition-and-analysis-fall-2008/)”, 2008.
-
-<a name="ref-3"></a>
-**[3]** Allen Institute for Brain Science, “[Adult Mouse Brain Reference Atlas](https://brain-map.org/support/documentation/adult-mouse-brain-reference-atlas)”.
+**[2]** Allen Institute for Brain Science, “[Adult Mouse Brain Reference Atlas](https://brain-map.org/support/documentation/adult-mouse-brain-reference-atlas)”.
 
 <!-- references:end -->

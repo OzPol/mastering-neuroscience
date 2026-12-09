@@ -1,7 +1,7 @@
 ---
 title: "Transforms and sampling"
 status: "study-guide"
-references: ["uf-statistics", "mit-statistics"]
+references: ["mit-statistics"]
 ---
 
 # Transforms and sampling
@@ -12,8 +12,7 @@ Use a change of variables and analyze sampling and order statistics.
 
 ## Assigned reading
 
-- Graduate Statistics Courses [\[1\]](#ref-1)
-- 18.650 Statistics for Applications [\[2\]](#ref-2)
+- 18.650 Statistics for Applications [\[1\]](#ref-1)
 
 ## Apply it
 
@@ -24,9 +23,6 @@ Apply the chapter’s learning objective to an example from the reading as part 
 <!-- references:start -->
 
 <a name="ref-1"></a>
-**[1]** University of Florida, “[Graduate Statistics Courses](https://gradcatalog.ufl.edu/graduate/courses-az/statistics/)”.
-
-<a name="ref-2"></a>
-**[2]** MIT OpenCourseWare, “[18.650 Statistics for Applications](https://ocw.mit.edu/courses/18-650-statistics-for-applications-fall-2016/)”, 2016.
+**[1]** MIT OpenCourseWare, “[18.650 Statistics for Applications](https://ocw.mit.edu/courses/18-650-statistics-for-applications-fall-2016/)”, 2016.
 
 <!-- references:end -->

@@ -6,7 +6,7 @@ areas: ["sensory-systems", "integrative-physiology"]
 diseases: ["stroke", "spinal-cord-injury"]
 prerequisites: ["gms-6007-fundamentals-of-neuroscience"]
 ufPrerequisites: ["gms-6007-fundamentals-of-neuroscience"]
-references: ["uf-neuroscience-handbook", "mit-brain-structure", "openstax-neuroscience"]
+references: ["mit-brain-structure", "openstax-neuroscience", "uf-gms-6705-focus-cases"]
 modules: ["orientation-and-sectional-anatomy", "spinal-cord-and-descending-motor-pathways", "somatic-sensation", "cranial-nerves-and-cranial-motor-systems", "brainstem-integration", "control-of-eye-movements", "integrated-brainstem-case"]
 ---
 
@@ -16,14 +16,16 @@ modules: ["orientation-and-sectional-anatomy", "spinal-cord-and-descending-motor
 
 ## Course scope
 
-Seven modules build working knowledge of functional human brainstem anatomy by connecting structures to movement, somatic sensation, cranial nerves, and eye movements. From Module 3 onward, each module includes a Focus Case with a pathway assignment, a localization argument, and a follow-up check against findings from the current and earlier modules. [\[1\]](#ref-1)[\[2\]](#ref-2)[\[3\]](#ref-3)
+Seven modules build working knowledge of functional human brainstem anatomy by connecting structures to movement, somatic sensation, cranial nerves, and eye movements. Modules 3–7 each include a short localization case for practice. [\[1\]](#ref-1)[\[2\]](#ref-2)
 
 **Basis** · Supplied course description and objectives, organized into lessons with linked readings and original practice.
+
+The Fall 2023 UF handbook describes what students submit at each stage of a Focus Case. [\[3\]](#ref-3)
 
 ## Connections
 
 - **Study first** · [GMS 6007 Fundamentals of Neuroscience](../gms-6007-fundamentals-of-neuroscience/README.md)
-- **UF-listed prerequisites** · [GMS 6007 Fundamentals of Neuroscience](../gms-6007-fundamentals-of-neuroscience/README.md)
+- **UF-listed prerequisites** · [GMS 6007 Fundamentals of Neuroscience](../gms-6007-fundamentals-of-neuroscience/README.md) · [UF prerequisite table](https://neuroscience.ufl.edu/programs/online-biomedical-neuroscience-handbook/#tablepress-18-name)
 - **Research areas** · [Sensory Systems](../gms-6029-hot-topics-in-neuroscience/README.md#area-sensory-systems), [Integrative Physiology and Behavior](../gms-6029-hot-topics-in-neuroscience/README.md#area-integrative-physiology)
 - **Disease focus** · [Stroke](../gms-6029-hot-topics-in-neuroscience/README.md#disease-stroke), [Spinal cord injury](../gms-6029-hot-topics-in-neuroscience/README.md#disease-spinal-cord-injury)
 
@@ -52,12 +54,12 @@ For each Focus Case in Modules 3–7, submit a pathway diagram, a candidate loca
 <!-- references:start -->
 
 <a name="ref-1"></a>
-**[1]** University of Florida Department of Neuroscience, “[Online Biomedical Neuroscience Handbook](https://neuroscience.ufl.edu/programs/online-biomedical-neuroscience-handbook/)”.
+**[1]** MIT OpenCourseWare, “[9.14 Brain Structure and Its Origins](https://ocw.mit.edu/courses/9-14-brain-structure-and-its-origins-spring-2014/)”, 2014.
 
 <a name="ref-2"></a>
-**[2]** MIT OpenCourseWare, “[9.14 Brain Structure and Its Origins](https://ocw.mit.edu/courses/9-14-brain-structure-and-its-origins-spring-2014/)”, 2014.
+**[2]** OpenStax, “[Introduction to Behavioral Neuroscience](https://openstax.org/details/books/introduction-behavioral-neuroscience)”, 2024.
 
 <a name="ref-3"></a>
-**[3]** OpenStax, “[Introduction to Behavioral Neuroscience](https://openstax.org/details/books/introduction-behavioral-neuroscience)”, 2024.
+**[3]** University of Florida Department of Neuroscience, “[GMS 6705 Focus Case assignments, Fall 2023](https://neuroscience.ufl.edu/wordpress/files/2023/08/GMS-6705-Functional-Human-Neuroanatomy-Course-Handbook-Fall2023-MusselwhiteHeaton.pdf#page=7)”, 2023.
 
 <!-- references:end -->

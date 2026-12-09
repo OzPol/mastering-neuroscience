@@ -4,7 +4,7 @@ title: "Biostatistical Theory"
 origin: "original"
 prerequisites: ["mac-2313-calculus-iii", "sta-2023-statistics"]
 ufPrerequisites: ["mac-2313-calculus-iii"]
-references: ["uf-biostatistics", "mit-statistics", "mit-probability"]
+references: ["mit-statistics", "mit-probability", "uf-phc-6092-syllabus"]
 modules: ["random-variables-and-sampling", "estimators-and-bias-variance-tradeoffs", "estimation-and-asymptotics", "hypothesis-tests-and-power", "testing-and-decisions", "bayesian-updating-and-decisions"]
 ---
 
@@ -14,14 +14,16 @@ modules: ["random-variables-and-sampling", "estimators-and-bias-variance-tradeof
 
 ## Course scope
 
-Study the theoretical principles behind estimation, testing, and decisions in biostatistical analysis. [\[1\]](#ref-1)[\[2\]](#ref-2)[\[3\]](#ref-3)
+Study the theoretical principles behind estimation, testing, and decisions in biostatistical analysis. [\[1\]](#ref-1)[\[2\]](#ref-2)
 
 **Basis** · Independent syllabus synthesized from the cited course materials
+
+The Fall 2018 UF syllabus gives the course objectives, assigned texts, and multivariable calculus prerequisite. [\[3\]](#ref-3)
 
 ## Connections
 
 - **Study first** · [MAC 2313 Calculus III](../mac-2313-calculus-iii/README.md), [STA 2023 Statistics](../sta-2023-statistics/README.md)
-- **UF-listed prerequisites** · [MAC 2313 Calculus III](../mac-2313-calculus-iii/README.md)
+- **UF-listed prerequisites** · [MAC 2313 Calculus III](../mac-2313-calculus-iii/README.md) [\[3\]](#ref-3)
 
 ## Learning objectives
 
@@ -46,12 +48,12 @@ Derive an estimation or test procedure and evaluate its operating characteristic
 <!-- references:start -->
 
 <a name="ref-1"></a>
-**[1]** University of Florida, “[Biostatistics Courses](https://gradcatalog.ufl.edu/graduate/courses-az/biostatistics/)”.
+**[1]** MIT OpenCourseWare, “[18.650 Statistics for Applications](https://ocw.mit.edu/courses/18-650-statistics-for-applications-fall-2016/)”, 2016.
 
 <a name="ref-2"></a>
-**[2]** MIT OpenCourseWare, “[18.650 Statistics for Applications](https://ocw.mit.edu/courses/18-650-statistics-for-applications-fall-2016/)”, 2016.
+**[2]** MIT OpenCourseWare, “[18.05 Introduction to Probability and Statistics](https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/)”, 2022.
 
 <a name="ref-3"></a>
-**[3]** MIT OpenCourseWare, “[18.05 Introduction to Probability and Statistics](https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/)”, 2022.
+**[3]** University of Florida College of Public Health and Health Professions, “[PHC 6092 Biostatistical Theory syllabus, Fall 2018](https://phhp-biostats.sites.medinfo.ufl.edu/files/2018/11/PHC6092-Yang.pdf)”, 2018.
 
 <!-- references:end -->

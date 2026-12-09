@@ -1,5 +1,6 @@
 import type { GraphData, GraphEdge, GraphNode } from './model.ts';
 import { showTopics } from './topic-map.js';
+import { showOverview } from './overview-map.js';
 
 const panel = document.querySelector<HTMLElement>('#graph-panel');
 if (panel?.dataset.graph) {
@@ -10,16 +11,25 @@ if (panel?.dataset.graph) {
     const graph = await response.json() as GraphData;
     const settings = new URL(location.href).searchParams;
     const connections = settings.has('node') || settings.get('view') === 'connections';
+    const topic = !connections && (settings.has('topic') || settings.get('view') === 'topic');
     panel.hidden = !connections;
-    document.querySelector<HTMLElement>('#topic-panel')!.hidden = connections;
-    document.querySelector(connections ? '#show-connections' : '#show-topics')?.setAttribute('aria-current', 'page');
-    showTopics(graph);
-    showGraph(panel, stage, graph);
+    document.querySelector<HTMLElement>('#topic-panel')!.hidden = !topic;
+    document.querySelector<HTMLElement>('#overview-panel')!.hidden = topic || connections;
+    if (connections) {
+      document.querySelector('#show-connections')?.setAttribute('aria-current', 'page');
+      showGraph(panel, stage, graph);
+    } else if (topic) {
+      document.querySelector('#show-topics')?.setAttribute('aria-current', 'page');
+      showTopics(graph);
+    } else {
+      document.querySelector('#show-overview')?.setAttribute('aria-current', 'page');
+      showOverview(graph);
+    }
   } catch (error) {
     const fallback = document.createElement('a');
     fallback.href = '../index.html#courses';
     fallback.textContent = 'Browse the curriculum';
-    const target = panel.hidden ? document.querySelector<HTMLElement>('#topic-canvas')! : stage;
+    const target = document.querySelector<HTMLElement>('section.map-panel:not([hidden]) div[id$="-canvas"]') ?? stage;
     target.replaceChildren('The graph could not load. ', fallback);
     console.error(error);
   }

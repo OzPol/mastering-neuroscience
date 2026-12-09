@@ -1,7 +1,7 @@
 ---
 title: "Competing risks and time horizons"
 status: "lesson"
-references: ["stanford-survival"]
+references: ["stanford-survival-competing"]
 ---
 
 # Competing risks and time horizons
@@ -30,6 +30,6 @@ The estimate can implicitly treat those people as still capable of the event of 
 <!-- references:start -->
 
 <a name="ref-1"></a>
-**[1]** Stanford University, “[STATS 331 Survival Analysis](https://bulletin.stanford.edu/courses/stats-331)”.
+**[1]** Stanford University, “[STATS 331, “Competing Risks and Other Topics”](https://web.stanford.edu/~lutian/coursepdf/survweek11.pdf)”.
 
 <!-- references:end -->

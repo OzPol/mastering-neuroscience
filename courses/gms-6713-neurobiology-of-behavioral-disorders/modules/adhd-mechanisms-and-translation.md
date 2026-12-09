@@ -1,7 +1,7 @@
 ---
 title: "ADHD mechanisms and translation"
 status: "lesson"
-references: ["mit-human-brain", "uf-neuroscience-handbook"]
+references: ["mit-human-brain"]
 ---
 
 # ADHD mechanisms and translation
@@ -12,7 +12,7 @@ Evaluate imaging, neurochemistry, developmental, and model-system findings as co
 
 ## Lesson
 
-Evaluate imaging, neurochemistry, developmental, and model-system findings as complementary lines of evidence. Define which attentional or executive outcome a study measures. [\[1\]](#ref-1)[\[2\]](#ref-2)
+Evaluate imaging, neurochemistry, developmental, and model-system findings as complementary lines of evidence. Define which attentional or executive outcome a study measures. [\[1\]](#ref-1)
 
 ## Practice
 
@@ -31,8 +31,5 @@ Ask whether the measures represent the same construct, setting, timescale, and p
 
 <a name="ref-1"></a>
 **[1]** MIT OpenCourseWare, “[9.13 The Human Brain](https://ocw.mit.edu/courses/9-13-the-human-brain-spring-2019/)”, 2019.
-
-<a name="ref-2"></a>
-**[2]** University of Florida Department of Neuroscience, “[Online Biomedical Neuroscience Handbook](https://neuroscience.ufl.edu/programs/online-biomedical-neuroscience-handbook/)”.
 
 <!-- references:end -->

@@ -4,7 +4,7 @@ title: "Neural Engineering"
 origin: "prerequisite"
 areas: ["excitability-synapses-glia", "sensory-systems"]
 prerequisites: ["gms-6022-principles-of-neurophysiology", "mas-3114-computational-linear-algebra", "map-2302-elementary-differential-equations", "phy-2054-physics-ii"]
-references: ["uf-biomedical-engineering", "mit-neural-computation", "mit-computational-neuroscience"]
+references: ["mit-neural-computation", "mit-computational-neuroscience"]
 modules: ["biophysical-and-dynamical-models", "state-and-observation-models", "neural-signals-and-inference", "sampling-filtering-and-noise", "interfaces-and-instrumentation", "neural-decoding-and-session-shift"]
 ---
 
@@ -14,7 +14,7 @@ modules: ["biophysical-and-dynamical-models", "state-and-observation-models", "n
 
 ## Course scope
 
-Apply engineering models to neural signals, interfaces, and measurement, with examples from single neurons through populations. [\[1\]](#ref-1)[\[2\]](#ref-2)[\[3\]](#ref-3)
+Apply engineering models to neural signals, interfaces, and measurement, with examples from single neurons through populations. [\[1\]](#ref-1)[\[2\]](#ref-2)
 
 **Basis** · UF-coded prerequisite with an independent syllabus
 
@@ -46,12 +46,9 @@ Model a sensing or decoding pipeline with public or simulated signals and report
 <!-- references:start -->
 
 <a name="ref-1"></a>
-**[1]** University of Florida, “[Biomedical Engineering Courses](https://gradcatalog.ufl.edu/graduate/courses-az/biomedical_engineering/)”.
+**[1]** MIT OpenCourseWare, “[9.40 Introduction to Neural Computation](https://ocw.mit.edu/courses/9-40-introduction-to-neural-computation-spring-2018/pages/syllabus/)”, 2018.
 
 <a name="ref-2"></a>
-**[2]** MIT OpenCourseWare, “[9.40 Introduction to Neural Computation](https://ocw.mit.edu/courses/9-40-introduction-to-neural-computation-spring-2018/pages/syllabus/)”, 2018.
-
-<a name="ref-3"></a>
-**[3]** MIT OpenCourseWare, “[9.29J Introduction to Computational Neuroscience](https://ocw.mit.edu/courses/9-29j-introduction-to-computational-neuroscience-spring-2004/pages/syllabus/)”, 2004.
+**[2]** MIT OpenCourseWare, “[9.29J Introduction to Computational Neuroscience](https://ocw.mit.edu/courses/9-29j-introduction-to-computational-neuroscience-spring-2004/pages/syllabus/)”, 2004.
 
 <!-- references:end -->

@@ -1,7 +1,7 @@
 ---
 title: "Portfolio formats and evidence map"
 status: "lesson"
-references: ["uf-neuroscience-handbook"]
+references: ["uf-gms-6910-syllabus"]
 ---
 
 # Portfolio formats and evidence map
@@ -12,7 +12,7 @@ Map each of the three items to learning outcomes, then identify the written narr
 
 ## Lesson
 
-Map each of the three items to learning outcomes, then identify the written narrative and required audiovisual component. The supplied outline also lists optional written, chapter, and poster contributions. [\[1\]](#ref-1)
+Map each of the three items to learning outcomes, then identify the written narrative and required audiovisual component. The Fall 2025 UF examples show ways to combine written and oral work in a portfolio. [\[1\]](#ref-1)
 
 ## Practice
 
@@ -30,6 +30,6 @@ The artifact, its purpose, associated learning outcome, evidence of the claimed 
 <!-- references:start -->
 
 <a name="ref-1"></a>
-**[1]** University of Florida Department of Neuroscience, “[Online Biomedical Neuroscience Handbook](https://neuroscience.ufl.edu/programs/online-biomedical-neuroscience-handbook/)”.
+**[1]** University of Florida Department of Neuroscience, “[GMS 6910 Capstone Portfolio formats and schedule, Fall 2025](https://neuroscience.ufl.edu/wordpress/files/2026/03/GMS-6910-Capstone-Course-Syllabus_Fall-2025-Flint.pdf#page=3)”, 2025.
 
 <!-- references:end -->

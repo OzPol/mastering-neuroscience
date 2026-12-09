@@ -1,7 +1,7 @@
 ---
 title: "Perinatal oxygen, perfusion, and cerebral palsy"
 status: "lesson"
-references: ["openstax-anatomy", "uf-neuroscience-handbook"]
+references: ["openstax-anatomy"]
 ---
 
 # Perinatal oxygen, perfusion, and cerebral palsy
@@ -12,7 +12,7 @@ Connect perinatal oxygen and perfusion changes to stage- and region-dependent ef
 
 ## Lesson
 
-Connect perinatal oxygen and perfusion changes to stage- and region-dependent effects on the developing nervous system. Cerebral palsy is a clinical description with diverse pathways rather than a single causal mechanism. [\[1\]](#ref-1)[\[2\]](#ref-2)
+Connect perinatal oxygen and perfusion changes to stage- and region-dependent effects on the developing nervous system. Cerebral palsy is a clinical description with diverse pathways rather than a single causal mechanism. [\[1\]](#ref-1)
 
 ## Practice
 
@@ -31,8 +31,5 @@ Timing, physiological records, and imaging can inform the first link. Standardiz
 
 <a name="ref-1"></a>
 **[1]** OpenStax, “[Anatomy and Physiology 2e](https://openstax.org/details/books/anatomy-and-physiology-2e)”.
-
-<a name="ref-2"></a>
-**[2]** University of Florida Department of Neuroscience, “[Online Biomedical Neuroscience Handbook](https://neuroscience.ufl.edu/programs/online-biomedical-neuroscience-handbook/)”.
 
 <!-- references:end -->

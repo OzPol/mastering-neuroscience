@@ -1,7 +1,7 @@
 ---
 title: "Extensions and interpretation"
 status: "study-guide"
-references: ["stanford-learning", "uf-biostatistics"]
+references: ["stanford-learning"]
 ---
 
 # Extensions and interpretation
@@ -13,7 +13,6 @@ Compare candidate health models and identify settings that call for generalized 
 ## Assigned reading
 
 - An Introduction to Statistical Learning with Applications in Python [\[1\]](#ref-1)
-- Biostatistics Courses [\[2\]](#ref-2)
 
 ## Apply it
 
@@ -25,8 +24,5 @@ Apply the chapter’s learning objective to an example from the reading as part 
 
 <a name="ref-1"></a>
 **[1]** G. James, D. Witten, T. Hastie, R. Tibshirani, and J. Taylor, “[An Introduction to Statistical Learning with Applications in Python](https://www.statlearning.com/)”, 2023.
-
-<a name="ref-2"></a>
-**[2]** University of Florida, “[Biostatistics Courses](https://gradcatalog.ufl.edu/graduate/courses-az/biostatistics/)”.
 
 <!-- references:end -->

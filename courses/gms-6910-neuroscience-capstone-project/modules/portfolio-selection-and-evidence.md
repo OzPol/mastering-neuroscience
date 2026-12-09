@@ -1,7 +1,7 @@
 ---
 title: "Selecting three portfolio pieces"
 status: "lesson"
-references: ["uf-neuroscience-handbook"]
+references: ["uf-gms-6910-syllabus"]
 ---
 
 # Selecting three portfolio pieces
@@ -12,7 +12,7 @@ Choose pieces that demonstrate distinct knowledge or evidence skills and identif
 
 ## Lesson
 
-Choose pieces that demonstrate distinct knowledge or evidence skills and identify a concrete revision to make each usable for the capstone audience. [\[1\]](#ref-1)
+Choose pieces that demonstrate distinct knowledge or evidence skills and identify a concrete revision to make each usable for the capstone audience. The Fall 2025 UF schedule puts selection before the first submission. [\[1\]](#ref-1)
 
 ## Practice
 
@@ -30,6 +30,6 @@ Select a piece emphasizing a different outcome such as anatomy, experimental des
 <!-- references:start -->
 
 <a name="ref-1"></a>
-**[1]** University of Florida Department of Neuroscience, “[Online Biomedical Neuroscience Handbook](https://neuroscience.ufl.edu/programs/online-biomedical-neuroscience-handbook/)”.
+**[1]** University of Florida Department of Neuroscience, “[GMS 6910 Capstone Portfolio formats and schedule, Fall 2025](https://neuroscience.ufl.edu/wordpress/files/2026/03/GMS-6910-Capstone-Course-Syllabus_Fall-2025-Flint.pdf#page=3)”, 2025.
 
 <!-- references:end -->

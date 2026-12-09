@@ -6,7 +6,7 @@ areas: ["integrative-physiology", "motivation-emotion"]
 prerequisites: ["gms-6705-functional-human-neuroanatomy-i", "apk-2105c-applied-human-physiology-with-laboratory"]
 ufPrerequisites: ["gms-6705-functional-human-neuroanatomy-i"]
 ufSuggested: ["gms-6726-functional-human-neuroanatomy-ii"]
-references: ["uf-neuroscience-handbook", "openstax-anatomy", "openstax-neuroscience"]
+references: ["openstax-anatomy", "openstax-neuroscience"]
 modules: ["feedback-and-anticipation", "thermoregulation", "fluid-balance-and-thirst", "energy-balance-and-feeding", "endocrine-neural-integration", "model-comparison", "homeostatic-disruption"]
 ---
 
@@ -16,7 +16,7 @@ modules: ["feedback-and-anticipation", "thermoregulation", "fluid-balance-and-th
 
 ## Course scope
 
-Explain the neural mechanisms behind thermoregulation, body-fluid regulation including drinking, and energy balance including feeding. For each system, connect brain circuits, endocrine signaling, physiological effectors, and behavior. Evaluate animal and human methods and apply the resulting models to health and disease research. [\[1\]](#ref-1)[\[2\]](#ref-2)[\[3\]](#ref-3)
+Explain the neural mechanisms behind thermoregulation, body-fluid regulation including drinking, and energy balance including feeding. For each system, connect brain circuits, endocrine signaling, physiological effectors, and behavior. Evaluate animal and human methods and apply the resulting models to health and disease research. [\[1\]](#ref-1)[\[2\]](#ref-2)
 
 **Basis** · Supplied course description and objectives, organized into lessons with linked readings and original practice.
 
@@ -24,7 +24,7 @@ Explain the neural mechanisms behind thermoregulation, body-fluid regulation inc
 
 - **Study first** · [GMS 6705 Functional Human Neuroanatomy I](../gms-6705-functional-human-neuroanatomy-i/README.md), [APK 2105C Applied Human Physiology with Laboratory](../apk-2105c-applied-human-physiology-with-laboratory/README.md)
 - **UF-listed prerequisites** · [GMS 6705 Functional Human Neuroanatomy I](../gms-6705-functional-human-neuroanatomy-i/README.md)
-- **UF-suggested preparation** · [GMS 6726 Functional Human Neuroanatomy II](../gms-6726-functional-human-neuroanatomy-ii/README.md)
+- **UF-suggested preparation** · [GMS 6726 Functional Human Neuroanatomy II](../gms-6726-functional-human-neuroanatomy-ii/README.md) · [UF prerequisite table](https://neuroscience.ufl.edu/programs/online-biomedical-neuroscience-handbook/#tablepress-18-name)
 - **Research areas** · [Integrative Physiology and Behavior](../gms-6029-hot-topics-in-neuroscience/README.md#area-integrative-physiology), [Motivation and Emotion](../gms-6029-hot-topics-in-neuroscience/README.md#area-motivation-emotion)
 
 ## Learning objectives
@@ -52,12 +52,9 @@ Draw and compare the temperature, fluid, and energy feedback systems. For one ex
 <!-- references:start -->
 
 <a name="ref-1"></a>
-**[1]** University of Florida Department of Neuroscience, “[Online Biomedical Neuroscience Handbook](https://neuroscience.ufl.edu/programs/online-biomedical-neuroscience-handbook/)”.
+**[1]** OpenStax, “[Anatomy and Physiology 2e](https://openstax.org/details/books/anatomy-and-physiology-2e)”.
 
 <a name="ref-2"></a>
-**[2]** OpenStax, “[Anatomy and Physiology 2e](https://openstax.org/details/books/anatomy-and-physiology-2e)”.
-
-<a name="ref-3"></a>
-**[3]** OpenStax, “[Introduction to Behavioral Neuroscience](https://openstax.org/details/books/introduction-behavioral-neuroscience)”, 2024.
+**[2]** OpenStax, “[Introduction to Behavioral Neuroscience](https://openstax.org/details/books/introduction-behavioral-neuroscience)”, 2024.
 
 <!-- references:end -->

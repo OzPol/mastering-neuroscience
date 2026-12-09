@@ -1,18 +1,4 @@
 {
-  "uf-neuroscience-handbook": {
-    "author": "University of Florida Department of Neuroscience",
-    "year": "",
-    "type": "Program handbook",
-    "url": "https://neuroscience.ufl.edu/programs/online-biomedical-neuroscience-handbook/",
-    "title": "Online Biomedical Neuroscience Handbook"
-  },
-  "uf-neuroscience-syllabi": {
-    "author": "University of Florida Department of Neuroscience",
-    "year": "",
-    "type": "Course syllabi",
-    "url": "https://neuroscience.ufl.edu/current-students/courses-syllabi/",
-    "title": "Neuroscience Courses & Syllabi"
-  },
   "uf-neurophysiology": {
     "author": "University of Florida Department of Neuroscience",
     "year": "2025",
@@ -103,34 +89,6 @@
     "type": "Course syllabus",
     "url": "https://phhp.ufl.edu/wordpress/files/2025/01/PHC4796C_Syllabus_2025-edition-1.pdf",
     "title": "PHC 4796C Artificial Intelligence in Psychological and Brain Sciences"
-  },
-  "uf-medical-sciences": {
-    "author": "University of Florida",
-    "year": "",
-    "type": "Graduate catalog",
-    "url": "https://gradcatalog.ufl.edu/graduate/colleges-departments/medicine/interdisciplinary-departments/medical/",
-    "title": "Medical Sciences"
-  },
-  "uf-biostatistics": {
-    "author": "University of Florida",
-    "year": "",
-    "type": "Graduate catalog",
-    "url": "https://gradcatalog.ufl.edu/graduate/courses-az/biostatistics/",
-    "title": "Biostatistics Courses"
-  },
-  "uf-statistics": {
-    "author": "University of Florida",
-    "year": "",
-    "type": "Graduate catalog",
-    "url": "https://gradcatalog.ufl.edu/graduate/courses-az/statistics/",
-    "title": "Graduate Statistics Courses"
-  },
-  "uf-biomedical-engineering": {
-    "author": "University of Florida",
-    "year": "",
-    "type": "Graduate catalog",
-    "url": "https://gradcatalog.ufl.edu/graduate/courses-az/biomedical_engineering/",
-    "title": "Biomedical Engineering Courses"
   },
   "mit-biology": {
     "author": "MIT OpenCourseWare",
@@ -275,9 +233,9 @@
   "stanford-survival": {
     "author": "Stanford University",
     "year": "",
-    "type": "Course outline",
-    "url": "https://bulletin.stanford.edu/courses/stats-331",
-    "title": "STATS 331 Survival Analysis"
+    "type": "Lecture notes and exercises",
+    "url": "https://web.stanford.edu/~lutian/stat331.HTML",
+    "title": "STATS 331 Survival Analysis lecture notes and problem sets"
   },
   "mit-mechanics": {
     "author": "MIT OpenCourseWare",
@@ -765,5 +723,134 @@
     "volume": "12",
     "type": "Review",
     "pages": "215–220"
+  },
+  "uf-gms-6007-syllabus": {
+    "author": "University of Florida Department of Neuroscience",
+    "year": "2025",
+    "type": "Course syllabus",
+    "url": "https://neuroscience.ufl.edu/wordpress/files/2025/11/GMS-6007-Fundamentals-of-Neuroscience.pdf",
+    "title": "GMS 6007 Fundamentals of Neuroscience syllabus"
+  },
+  "uf-gms-6705-focus-cases": {
+    "author": "University of Florida Department of Neuroscience",
+    "year": "2023",
+    "type": "Course handbook",
+    "url": "https://neuroscience.ufl.edu/wordpress/files/2023/08/GMS-6705-Functional-Human-Neuroanatomy-Course-Handbook-Fall2023-MusselwhiteHeaton.pdf#page=7",
+    "title": "GMS 6705 Focus Case assignments, Fall 2023"
+  },
+  "uf-gms-6910-syllabus": {
+    "author": "University of Florida Department of Neuroscience",
+    "year": "2025",
+    "type": "Course syllabus",
+    "url": "https://neuroscience.ufl.edu/wordpress/files/2026/03/GMS-6910-Capstone-Course-Syllabus_Fall-2025-Flint.pdf#page=3",
+    "title": "GMS 6910 Capstone Portfolio formats and schedule, Fall 2025"
+  },
+  "uf-phc-6020-syllabus": {
+    "author": "University of Florida College of Public Health and Health Professions",
+    "year": "2025",
+    "type": "Course syllabus",
+    "url": "https://phhp.ufl.edu/wordpress/files/2025/01/PHC6020-syllabus_2025.pdf",
+    "title": "PHC 6020 Clinical Trial Methods syllabus, 2025"
+  },
+  "uf-phc-6050c-syllabus": {
+    "author": "University of Florida College of Public Health and Health Professions",
+    "year": "2025",
+    "type": "Course syllabus",
+    "url": "https://phhp.ufl.edu/wordpress/files/2025/08/Fall2025-PHC6050c-Syllabus.pdf",
+    "title": "PHC 6050C Biostatistical Methods I syllabus, Fall 2025"
+  },
+  "uf-phc-6092-syllabus": {
+    "author": "University of Florida College of Public Health and Health Professions",
+    "year": "2018",
+    "type": "Course syllabus",
+    "url": "https://phhp-biostats.sites.medinfo.ufl.edu/files/2018/11/PHC6092-Yang.pdf",
+    "title": "PHC 6092 Biostatistical Theory syllabus, Fall 2018"
+  },
+  "uf-sta-6327-syllabus": {
+    "author": "University of Florida Department of Statistics",
+    "year": "2026",
+    "type": "Course syllabus",
+    "url": "https://stat.ufl.edu/wp-content/uploads/sites/120/Ghos_632726syl_Spring-2026-1.pdf",
+    "title": "STA 6327 Theoretical Statistics II syllabus, Spring 2026"
+  },
+  "psu-trial-design": {
+    "author": "Penn State Department of Statistics",
+    "year": "",
+    "type": "Open course lesson",
+    "url": "https://online.stat.psu.edu/stat509/Lesson03",
+    "title": "STAT 509, lesson 3, “Overview of Clinical Trial Designs”"
+  },
+  "psu-trial-randomization": {
+    "author": "Penn State Department of Statistics",
+    "year": "",
+    "type": "Open course lesson",
+    "url": "https://online.stat.psu.edu/stat509/Lesson04",
+    "title": "STAT 509, lesson 4, “Bias, Allocation, and Randomization”"
+  },
+  "psu-trial-endpoints": {
+    "author": "Penn State Department of Statistics",
+    "year": "",
+    "type": "Open course lesson",
+    "url": "https://online.stat.psu.edu/stat509/Lesson06",
+    "title": "STAT 509, lesson 6, “Objectives, Endpoints, and Estimation”"
+  },
+  "psu-trial-power": {
+    "author": "Penn State Department of Statistics",
+    "year": "",
+    "type": "Open course lesson",
+    "url": "https://online.stat.psu.edu/stat509/Lesson08",
+    "title": "STAT 509, lesson 8, “Sample Size and Power”"
+  },
+  "psu-interim-analysis": {
+    "author": "Penn State Department of Statistics",
+    "year": "",
+    "type": "Open course lesson",
+    "url": "https://online.stat.psu.edu/stat509/Lesson10",
+    "title": "STAT 509, lesson 10, “Late Phase Studies: Interim Analyses”"
+  },
+  "cdc-morbidity-measures": {
+    "author": "Centers for Disease Control and Prevention",
+    "year": "2012",
+    "type": "Textbook section",
+    "url": "https://archive.cdc.gov/www_cdc_gov/csels/dsepd/ss1978/lesson3/section2.html",
+    "title": "Principles of Epidemiology, lesson 3, “Morbidity Frequency Measures”"
+  },
+  "stanford-survival-censoring": {
+    "author": "Stanford University",
+    "year": "",
+    "type": "Lecture notes",
+    "url": "https://web.stanford.edu/~lutian/coursepdf/unit2.pdf",
+    "title": "STATS 331, unit 2, “Censoring and Likelihood”"
+  },
+  "stanford-survival-km": {
+    "author": "Stanford University",
+    "year": "",
+    "type": "Lecture notes",
+    "url": "https://web.stanford.edu/~lutian/coursepdf/unit5.pdf",
+    "title": "STATS 331, unit 3, “Kaplan–Meier Estimator”"
+  },
+  "stanford-survival-cox": {
+    "author": "Stanford University",
+    "year": "",
+    "type": "Lecture notes",
+    "url": "https://web.stanford.edu/~lutian/coursepdf/unit7.pdf",
+    "title": "STATS 331, unit 5, “Cox Regression I”"
+  },
+  "stanford-survival-competing": {
+    "author": "Stanford University",
+    "year": "",
+    "type": "Lecture slides",
+    "url": "https://web.stanford.edu/~lutian/coursepdf/survweek11.pdf",
+    "title": "STATS 331, “Competing Risks and Other Topics”"
+  },
+  "electrode-interfaces-review": {
+    "author": "R. Vatsyayan et al.",
+    "year": "2023",
+    "type": "Review",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10357958/",
+    "title": "Electrochemical and electrophysiological considerations for clinical high channel count neural interfaces",
+    "publication": "MRS Bulletin",
+    "volume": "48",
+    "pages": "531–546"
   }
 }

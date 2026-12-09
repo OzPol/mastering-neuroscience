@@ -1,7 +1,7 @@
 ---
 title: "Written narrative and reflection"
 status: "lesson"
-references: ["mit-communication", "uf-neuroscience-handbook"]
+references: ["mit-communication", "uf-gms-6910-syllabus"]
 ---
 
 # Written narrative and reflection
@@ -33,6 +33,6 @@ State the question the project addressed, a worked step or decision that demonst
 **[1]** MIT Biological Engineering Communication Lab, “[Biological Engineering Communication Kit](https://mitcommlab.mit.edu/be/commkit/)”.
 
 <a name="ref-2"></a>
-**[2]** University of Florida Department of Neuroscience, “[Online Biomedical Neuroscience Handbook](https://neuroscience.ufl.edu/programs/online-biomedical-neuroscience-handbook/)”.
+**[2]** University of Florida Department of Neuroscience, “[GMS 6910 Capstone Portfolio formats and schedule, Fall 2025](https://neuroscience.ufl.edu/wordpress/files/2026/03/GMS-6910-Capstone-Course-Syllabus_Fall-2025-Flint.pdf#page=3)”, 2025.
 
 <!-- references:end -->

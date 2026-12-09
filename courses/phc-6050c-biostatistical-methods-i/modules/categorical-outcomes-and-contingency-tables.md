@@ -1,7 +1,7 @@
 ---
 title: "Categorical outcomes and contingency tables"
 status: "lesson"
-references: ["openstax-statistics", "uf-biostatistics"]
+references: ["openstax-statistics"]
 ---
 
 # Categorical outcomes and contingency tables
@@ -12,7 +12,7 @@ Relate cross-tabulated outcomes to proportions and odds, with attention to spars
 
 ## Lesson
 
-Relate cross-tabulated outcomes to proportions and odds, with attention to sparse cells and design. [\[1\]](#ref-1)[\[2\]](#ref-2)
+Relate cross-tabulated outcomes to proportions and odds, with attention to sparse cells and design. [\[1\]](#ref-1)
 
 ## Practice
 
@@ -31,8 +31,5 @@ The asymptotic approximation may be inaccurate. Consider an exact or alternative
 
 <a name="ref-1"></a>
 **[1]** OpenStax, “[Introductory Statistics 2e](https://openstax.org/details/books/introductory-statistics-2e)”.
-
-<a name="ref-2"></a>
-**[2]** University of Florida, “[Biostatistics Courses](https://gradcatalog.ufl.edu/graduate/courses-az/biostatistics/)”.
 
 <!-- references:end -->

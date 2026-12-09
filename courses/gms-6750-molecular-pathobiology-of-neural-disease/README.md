@@ -6,7 +6,7 @@ areas: ["aging-degeneration", "neuroimmunity"]
 diseases: ["alzheimer-dementia", "parkinsons", "brain-cancer"]
 prerequisites: ["gms-6726-functional-human-neuroanatomy-ii", "bch-4024-biochemistry-and-molecular-biology"]
 ufPrerequisites: ["gms-6726-functional-human-neuroanatomy-ii"]
-references: ["uf-neuroscience-handbook", "mit-human-disease", "mit-biochemistry"]
+references: ["mit-human-disease", "mit-biochemistry"]
 modules: ["alzheimer-s-disease", "parkinson-s-disease", "huntington-s-disease", "lysosomal-storage-disorders", "glioma", "cross-disease-pathology-and-etiology", "evaluating-emerging-treatment-evidence"]
 ---
 
@@ -16,14 +16,14 @@ modules: ["alzheimer-s-disease", "parkinson-s-disease", "huntington-s-disease", 
 
 ## Course scope
 
-Compare Alzheimer’s disease, Parkinson’s disease, Huntington’s disease, lysosomal storage diseases, and glioma. For each, connect symptoms and population prevalence with neuropathology, etiology, known molecular mechanisms, and research on emerging treatment strategies. The emphasis is the evidence connecting molecular pathology to the observed phenotype. [\[1\]](#ref-1)[\[2\]](#ref-2)[\[3\]](#ref-3)
+Compare Alzheimer’s disease, Parkinson’s disease, Huntington’s disease, lysosomal storage diseases, and glioma. For each, connect symptoms and population prevalence with neuropathology, etiology, known molecular mechanisms, and research on emerging treatment strategies. The emphasis is the evidence connecting molecular pathology to the observed phenotype. [\[1\]](#ref-1)[\[2\]](#ref-2)
 
 **Basis** · Supplied course description and objectives, organized into lessons with linked readings and original practice.
 
 ## Connections
 
 - **Study first** · [GMS 6726 Functional Human Neuroanatomy II](../gms-6726-functional-human-neuroanatomy-ii/README.md), [BCH 4024 Biochemistry and Molecular Biology](../bch-4024-biochemistry-and-molecular-biology/README.md)
-- **UF-listed prerequisites** · [GMS 6726 Functional Human Neuroanatomy II](../gms-6726-functional-human-neuroanatomy-ii/README.md)
+- **UF-listed prerequisites** · [GMS 6726 Functional Human Neuroanatomy II](../gms-6726-functional-human-neuroanatomy-ii/README.md) · [UF prerequisite table](https://neuroscience.ufl.edu/programs/online-biomedical-neuroscience-handbook/#tablepress-18-name)
 - **Research areas** · [Neural Aging and Degeneration](../gms-6029-hot-topics-in-neuroscience/README.md#area-aging-degeneration), [Neuroimmunity](../gms-6029-hot-topics-in-neuroscience/README.md#area-neuroimmunity)
 - **Disease focus** · [Alzheimer’s disease and dementia](../gms-6029-hot-topics-in-neuroscience/README.md#disease-alzheimer-dementia), [Parkinson’s disease](../gms-6029-hot-topics-in-neuroscience/README.md#disease-parkinsons), [Brain cancer](../gms-6029-hot-topics-in-neuroscience/README.md#disease-brain-cancer)
 
@@ -52,12 +52,9 @@ For all five disease families, create an evidence table covering symptoms and pr
 <!-- references:start -->
 
 <a name="ref-1"></a>
-**[1]** University of Florida Department of Neuroscience, “[Online Biomedical Neuroscience Handbook](https://neuroscience.ufl.edu/programs/online-biomedical-neuroscience-handbook/)”.
+**[1]** MIT Course Catalog, “[Biology Subjects, Including 7.27 Principles of Human Disease and Aging](https://catalog.mit.edu/subjects/7/)”.
 
 <a name="ref-2"></a>
-**[2]** MIT Course Catalog, “[Biology Subjects, Including 7.27 Principles of Human Disease and Aging](https://catalog.mit.edu/subjects/7/)”.
-
-<a name="ref-3"></a>
-**[3]** MIT OpenCourseWare, “[7.05 General Biochemistry](https://ocw.mit.edu/courses/7-05-general-biochemistry-spring-2020/)”, 2020.
+**[2]** MIT OpenCourseWare, “[7.05 General Biochemistry](https://ocw.mit.edu/courses/7-05-general-biochemistry-spring-2020/)”, 2020.
 
 <!-- references:end -->

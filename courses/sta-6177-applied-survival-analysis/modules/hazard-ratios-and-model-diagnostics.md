@@ -1,7 +1,7 @@
 ---
 title: "Hazard ratios and model diagnostics"
 status: "lesson"
-references: ["stanford-survival"]
+references: ["stanford-survival-cox"]
 ---
 
 # Hazard ratios and model diagnostics
@@ -30,6 +30,6 @@ The relative hazard varies over time. Consider diagnostics and alternatives such
 <!-- references:start -->
 
 <a name="ref-1"></a>
-**[1]** Stanford University, “[STATS 331 Survival Analysis](https://bulletin.stanford.edu/courses/stats-331)”.
+**[1]** Stanford University, “[STATS 331, unit 5, “Cox Regression I”](https://web.stanford.edu/~lutian/coursepdf/unit7.pdf)”.
 
 <!-- references:end -->

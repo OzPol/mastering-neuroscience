@@ -5,7 +5,7 @@ origin: "attachment"
 areas: ["development", "excitability-synapses-glia"]
 prerequisites: ["gms-6007-fundamentals-of-neuroscience"]
 ufSuggested: ["gms-6007-fundamentals-of-neuroscience"]
-references: ["uf-neuroscience-handbook", "mit-brain-structure", "openstax-neuroscience"]
+references: ["mit-brain-structure", "openstax-neuroscience"]
 modules: ["patterning-and-neurulation", "progenitors-and-cell-identity", "progenitor-fate-specification", "migration-and-axon-guidance", "forming-and-refining-synapses", "synapse-formation-and-developmental-plasticity"]
 ---
 
@@ -15,14 +15,14 @@ modules: ["patterning-and-neurulation", "progenitors-and-cell-identity", "progen
 
 ## Course scope
 
-The course follows six questions from the supplied outline in sequence. It covers where the nervous system originates, how its cell types are generated and specified, how neural cells reach their positions, how they form synapses, and what limits plasticity. Its goal is readiness to interpret emerging developmental neuroscience research and to pursue more specialized topics. [\[1\]](#ref-1)[\[2\]](#ref-2)[\[3\]](#ref-3)
+The course follows six questions from the supplied outline in sequence. It covers where the nervous system originates, how its cell types are generated and specified, how neural cells reach their positions, how they form synapses, and what limits plasticity. Its goal is readiness to interpret emerging developmental neuroscience research and to pursue more specialized topics. [\[1\]](#ref-1)[\[2\]](#ref-2)
 
 **Basis** · Supplied course description and objectives, organized into lessons with linked readings and original practice.
 
 ## Connections
 
 - **Study first** · [GMS 6007 Fundamentals of Neuroscience](../gms-6007-fundamentals-of-neuroscience/README.md)
-- **UF-suggested preparation** · [GMS 6007 Fundamentals of Neuroscience](../gms-6007-fundamentals-of-neuroscience/README.md)
+- **UF-suggested preparation** · [GMS 6007 Fundamentals of Neuroscience](../gms-6007-fundamentals-of-neuroscience/README.md) · [UF prerequisite table](https://neuroscience.ufl.edu/programs/online-biomedical-neuroscience-handbook/#tablepress-18-name)
 - **Research areas** · [Development](../gms-6029-hot-topics-in-neuroscience/README.md#area-development), [Neural Excitability, Synapses and Glia](../gms-6029-hot-topics-in-neuroscience/README.md#area-excitability-synapses-glia)
 
 ## Learning objectives
@@ -49,12 +49,9 @@ Answer the six developmental questions in sequence with a diagram and one measur
 <!-- references:start -->
 
 <a name="ref-1"></a>
-**[1]** University of Florida Department of Neuroscience, “[Online Biomedical Neuroscience Handbook](https://neuroscience.ufl.edu/programs/online-biomedical-neuroscience-handbook/)”.
+**[1]** MIT OpenCourseWare, “[9.14 Brain Structure and Its Origins](https://ocw.mit.edu/courses/9-14-brain-structure-and-its-origins-spring-2014/)”, 2014.
 
 <a name="ref-2"></a>
-**[2]** MIT OpenCourseWare, “[9.14 Brain Structure and Its Origins](https://ocw.mit.edu/courses/9-14-brain-structure-and-its-origins-spring-2014/)”, 2014.
-
-<a name="ref-3"></a>
-**[3]** OpenStax, “[Introduction to Behavioral Neuroscience](https://openstax.org/details/books/introduction-behavioral-neuroscience)”, 2024.
+**[2]** OpenStax, “[Introduction to Behavioral Neuroscience](https://openstax.org/details/books/introduction-behavioral-neuroscience)”, 2024.
 
 <!-- references:end -->

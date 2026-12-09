@@ -6,7 +6,7 @@ areas: ["motivation-emotion", "cognition"]
 diseases: ["addiction"]
 prerequisites: ["gms-6007-fundamentals-of-neuroscience"]
 related: ["gms-6023-molecular-neuroscience-and-neuropharmacology"]
-references: ["uf-neuroscience-handbook", "nida-addiction"]
+references: ["nida-addiction"]
 modules: ["reward-and-reinforcement", "acute-neurotransmitter-effects", "drug-exposure-and-adaptation", "stress-and-relapse", "executive-control-and-decision-making", "translation-and-evidence", "evaluating-prevention-and-treatment"]
 ---
 
@@ -16,7 +16,7 @@ modules: ["reward-and-reinforcement", "acute-neurotransmitter-effects", "drug-ex
 
 ## Course scope
 
-Study how substance exposure alters neurotransmitter systems and how repeated exposure affects reward, stress, and executive-control circuits. The course treats addiction as a chronic relapsing condition and examines mechanistic, clinical, prevention, and policy evidence. Evaluate scientific literature and distinguish neurobiological findings from claims requiring direct evidence in people. [\[1\]](#ref-1)[\[2\]](#ref-2)
+Study how substance exposure alters neurotransmitter systems and how repeated exposure affects reward, stress, and executive-control circuits. The course treats addiction as a chronic relapsing condition and examines mechanistic, clinical, prevention, and policy evidence. Evaluate scientific literature and distinguish neurobiological findings from claims requiring direct evidence in people. [\[1\]](#ref-1)
 
 **Basis** · Supplied course description and objectives, organized into lessons with linked readings and original practice.
 
@@ -52,9 +52,6 @@ Trace one evidence chain from a transmitter or circuit observation through behav
 <!-- references:start -->
 
 <a name="ref-1"></a>
-**[1]** University of Florida Department of Neuroscience, “[Online Biomedical Neuroscience Handbook](https://neuroscience.ufl.edu/programs/online-biomedical-neuroscience-handbook/)”.
-
-<a name="ref-2"></a>
-**[2]** National Institute on Drug Abuse, “[Drugs, Brains, and Behavior: Drugs and the Brain](https://nida.nih.gov/publications/drugs-brains-behavior-science-addiction/drugs-brain)”.
+**[1]** National Institute on Drug Abuse, “[Drugs, Brains, and Behavior: Drugs and the Brain](https://nida.nih.gov/publications/drugs-brains-behavior-science-addiction/drugs-brain)”.
 
 <!-- references:end -->

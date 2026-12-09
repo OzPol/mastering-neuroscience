@@ -1,7 +1,7 @@
 ---
 title: "Interfaces and instrumentation"
 status: "study-guide"
-references: ["uf-biomedical-engineering"]
+references: ["electrode-interfaces-review"]
 ---
 
 # Interfaces and instrumentation
@@ -12,7 +12,7 @@ Compare recording, stimulation, and neural tissue engineering at a systems level
 
 ## Assigned reading
 
-- Biomedical Engineering Courses [\[1\]](#ref-1)
+- Read the review’s discussion of electrode size, recording quality, and stimulation. Compare the constraints for recording and stimulation at the electrode–tissue interface. [\[1\]](#ref-1)
 
 ## Apply it
 
@@ -23,6 +23,6 @@ Apply the chapter’s learning objective to an example from the reading as part 
 <!-- references:start -->
 
 <a name="ref-1"></a>
-**[1]** University of Florida, “[Biomedical Engineering Courses](https://gradcatalog.ufl.edu/graduate/courses-az/biomedical_engineering/)”.
+**[1]** R. Vatsyayan et al, “[Electrochemical and electrophysiological considerations for clinical high channel count neural interfaces](https://pmc.ncbi.nlm.nih.gov/articles/PMC10357958/)”, MRS Bulletin, vol. 48, pp. 531–546, 2023.
 
 <!-- references:end -->

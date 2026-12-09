@@ -3,7 +3,7 @@ code: "GMS 6910"
 title: "Neuroscience Capstone Project"
 origin: "attachment"
 prerequisites: ["gms-6029-hot-topics-in-neuroscience", "gms-6797-neuroscience-professional-survival-skills"]
-references: ["uf-neuroscience-handbook", "mit-communication"]
+references: ["mit-communication", "uf-gms-6910-syllabus"]
 modules: ["portfolio-selection-and-evidence", "portfolio-format-and-evidence-map", "written-synthesis-and-reflection", "interpreting-key-neuroscience-data", "prior-work-and-future-research", "av-presentation-and-future-directions", "final-portfolio-audit"]
 ---
 
@@ -13,9 +13,11 @@ modules: ["portfolio-selection-and-evidence", "portfolio-format-and-evidence-map
 
 ## Course scope
 
-Build a capstone portfolio from three pieces selected from completed coursework and a written narrative explaining why each was chosen and what it demonstrates. The required audiovisual presentation may be one chapter or one VT portfolio project. The supplied outline also lists two written essays, one project chapter, or two poster presentations as optional additional elements. Confirm the current program’s submission rules before treating these formats as enrollment requirements. [\[1\]](#ref-1)[\[2\]](#ref-2)
+Build a capstone portfolio from three pieces selected from completed coursework and a written narrative explaining why each was chosen and what it demonstrates. The required audiovisual presentation may be one chapter or one VT portfolio project. The supplied outline also lists two written essays, one project chapter, or two poster presentations as optional additional elements. Confirm the current program’s submission rules before treating these formats as enrollment requirements. [\[1\]](#ref-1)
 
 **Basis** · Supplied course description and objectives, organized into lessons with linked readings and original practice.
+
+The Fall 2025 UF syllabus gives example portfolio formats and submission milestones. [\[2\]](#ref-2)
 
 ## Connections
 
@@ -46,9 +48,9 @@ Submit the three coursework pieces, written narrative, and required audiovisual 
 <!-- references:start -->
 
 <a name="ref-1"></a>
-**[1]** University of Florida Department of Neuroscience, “[Online Biomedical Neuroscience Handbook](https://neuroscience.ufl.edu/programs/online-biomedical-neuroscience-handbook/)”.
+**[1]** MIT Biological Engineering Communication Lab, “[Biological Engineering Communication Kit](https://mitcommlab.mit.edu/be/commkit/)”.
 
 <a name="ref-2"></a>
-**[2]** MIT Biological Engineering Communication Lab, “[Biological Engineering Communication Kit](https://mitcommlab.mit.edu/be/commkit/)”.
+**[2]** University of Florida Department of Neuroscience, “[GMS 6910 Capstone Portfolio formats and schedule, Fall 2025](https://neuroscience.ufl.edu/wordpress/files/2026/03/GMS-6910-Capstone-Course-Syllabus_Fall-2025-Flint.pdf#page=3)”, 2025.
 
 <!-- references:end -->

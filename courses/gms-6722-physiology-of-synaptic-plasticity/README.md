@@ -5,7 +5,7 @@ origin: "attachment"
 areas: ["excitability-synapses-glia", "cognition"]
 prerequisites: ["gms-6007-fundamentals-of-neuroscience", "gms-6022-principles-of-neurophysiology"]
 ufPrerequisites: ["gms-6007-fundamentals-of-neuroscience"]
-references: ["uf-neuroscience-handbook", "mit-neuroscience", "harvard-networks", "openstax-synapses"]
+references: ["mit-neuroscience", "harvard-networks", "openstax-synapses"]
 modules: ["plasticity-and-memory", "short-and-long-term-plasticity", "hippocampal-measurements", "electrical-induction-of-ltp-and-ltd", "chemical-induction-and-controls", "induction-and-biochemical-mechanisms", "interpreting-plasticity-time-courses"]
 ---
 
@@ -15,14 +15,14 @@ modules: ["plasticity-and-memory", "short-and-long-term-plasticity", "hippocampa
 
 ## Course scope
 
-Study the molecular, cellular, and systems-level physiology of synaptic plasticity and its relation to memory formation and retrieval. The supplied outline specifies CA3–CA1 hippocampal field recordings, electrical and chemical induction, long-term potentiation and depression, and biochemical mechanisms. Exercises use recorded or published traces. [\[1\]](#ref-1)[\[2\]](#ref-2)[\[3\]](#ref-3)[\[4\]](#ref-4)
+Study the molecular, cellular, and systems-level physiology of synaptic plasticity and its relation to memory formation and retrieval. The supplied outline specifies CA3–CA1 hippocampal field recordings, electrical and chemical induction, long-term potentiation and depression, and biochemical mechanisms. Exercises use recorded or published traces. [\[1\]](#ref-1)[\[2\]](#ref-2)[\[3\]](#ref-3)
 
 **Basis** · Supplied course description and objectives, organized into lessons with linked readings and original practice.
 
 ## Connections
 
 - **Study first** · [GMS 6007 Fundamentals of Neuroscience](../gms-6007-fundamentals-of-neuroscience/README.md), [GMS 6022 Principles of Neurophysiology](../gms-6022-principles-of-neurophysiology/README.md)
-- **UF-listed prerequisites** · [GMS 6007 Fundamentals of Neuroscience](../gms-6007-fundamentals-of-neuroscience/README.md)
+- **UF-listed prerequisites** · [GMS 6007 Fundamentals of Neuroscience](../gms-6007-fundamentals-of-neuroscience/README.md) · [UF prerequisite table](https://neuroscience.ufl.edu/programs/online-biomedical-neuroscience-handbook/#tablepress-18-name)
 - **Research areas** · [Neural Excitability, Synapses and Glia](../gms-6029-hot-topics-in-neuroscience/README.md#area-excitability-synapses-glia), [Cognition](../gms-6029-hot-topics-in-neuroscience/README.md#area-cognition)
 
 ## Learning objectives
@@ -50,15 +50,12 @@ Interpret a paired set of CA3–CA1 traces, label the measured field response, i
 <!-- references:start -->
 
 <a name="ref-1"></a>
-**[1]** University of Florida Department of Neuroscience, “[Online Biomedical Neuroscience Handbook](https://neuroscience.ufl.edu/programs/online-biomedical-neuroscience-handbook/)”.
+**[1]** MIT OpenCourseWare, “[9.01 Neuroscience Topics and Readings](https://ocw.mit.edu/courses/9-01-introduction-to-neuroscience-fall-2007/pages/readings/)”, 2007.
 
 <a name="ref-2"></a>
-**[2]** MIT OpenCourseWare, “[9.01 Neuroscience Topics and Readings](https://ocw.mit.edu/courses/9-01-introduction-to-neuroscience-fall-2007/pages/readings/)”, 2007.
+**[2]** Harvard University, “[Fundamentals of Neuroscience, Part 2: Neurons and Networks](https://pll.harvard.edu/course/fundamentals-neuroscience-part-2-neurons-and-networks)”.
 
 <a name="ref-3"></a>
-**[3]** Harvard University, “[Fundamentals of Neuroscience, Part 2: Neurons and Networks](https://pll.harvard.edu/course/fundamentals-neuroscience-part-2-neurons-and-networks)”.
-
-<a name="ref-4"></a>
-**[4]** OpenStax, “[Anatomy and Physiology 2e, sec. 12.5, “Communication Between Neurons”](https://openstax.org/books/anatomy-and-physiology-2e/pages/12-5-communication-between-neurons)”, 2022.
+**[3]** OpenStax, “[Anatomy and Physiology 2e, sec. 12.5, “Communication Between Neurons”](https://openstax.org/books/anatomy-and-physiology-2e/pages/12-5-communication-between-neurons)”, 2022.
 
 <!-- references:end -->

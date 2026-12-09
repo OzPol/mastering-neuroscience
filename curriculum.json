@@ -1,0 +1,146 @@
+{
+  "stages": [
+    {
+      "id": "foundations",
+      "title": "Biological and chemical foundations",
+      "courses": [
+        "chm-2045-general-chemistry-i",
+        "chm-2045l-general-chemistry-laboratory-i",
+        "chm-2046-general-chemistry-ii",
+        "chm-2046l-general-chemistry-laboratory-ii",
+        "chm-2210-organic-chemistry-i",
+        "chm-2211-organic-chemistry-ii",
+        "chm-2211l-organic-chemistry-laboratory",
+        "bsc-2010-integrated-principles-of-biology-i",
+        "bsc-2010l-integrated-principles-of-biology-laboratory-i",
+        "bsc-2011-integrated-principles-of-biology-ii",
+        "bsc-2011l-integrated-principles-of-biology-laboratory-ii",
+        "pcb-3023-essential-cell-biology",
+        "pcb-3063-genetics",
+        "bch-4024-biochemistry-and-molecular-biology",
+        "pcb-4233-immunology"
+      ]
+    },
+    {
+      "id": "quantitative-foundations",
+      "title": "Quantitative foundations",
+      "courses": [
+        "mac-2311-calculus-i",
+        "mac-2312-calculus-ii",
+        "mac-2313-calculus-iii",
+        "mas-3114-computational-linear-algebra",
+        "map-2302-elementary-differential-equations",
+        "phy-2053-physics-i",
+        "phy-2054-physics-ii"
+      ]
+    },
+    {
+      "id": "brain-sciences",
+      "title": "Psychology, physiology, and clinical brain sciences",
+      "courses": [
+        "apk-2100c-applied-human-anatomy-with-laboratory",
+        "psy-2012-general-psychology",
+        "apk-2105c-applied-human-physiology-with-laboratory",
+        "sta-2023-statistics",
+        "hsc-3057-research-methods",
+        "oth-3416-pathophysiology",
+        "clp-4420-neuropsychology",
+        "clp-4421c-clinical-and-behavioral-neuroanatomy-laboratory"
+      ]
+    },
+    {
+      "id": "graduate-core",
+      "title": "Graduate neuroscience core",
+      "courses": [
+        "gms-6007-fundamentals-of-neuroscience",
+        "gms-6021-organization-and-development-of-the-nervous-system",
+        "gms-6022-principles-of-neurophysiology",
+        "gms-6705-functional-human-neuroanatomy-i",
+        "gms-6726-functional-human-neuroanatomy-ii",
+        "gms-6701-functional-and-comparative-neuroanatomy-for-professionals"
+      ]
+    },
+    {
+      "id": "mechanisms",
+      "title": "Synapses, systems, and behavior",
+      "courses": [
+        "gms-6023-molecular-neuroscience-and-neuropharmacology",
+        "gms-6722-physiology-of-synaptic-plasticity",
+        "gms-6720-neurobiology-of-learning-and-memory-i",
+        "gms-6721-neurobiology-of-learning-and-memory-ii",
+        "gms-6758-homeostasis-and-the-brain"
+      ]
+    },
+    {
+      "id": "neural-disease",
+      "title": "Neural disorders and aging",
+      "courses": [
+        "gms-6073-disorders-of-the-developing-nervous-system",
+        "gms-6713-neurobiology-of-behavioral-disorders",
+        "gms-6750-molecular-pathobiology-of-neural-disease",
+        "gms-6796-aging-and-the-brain",
+        "gms-7795-foundations-of-addiction-science",
+        "gms-7795-neuroscience-of-pain"
+      ]
+    },
+    {
+      "id": "measurement",
+      "title": "Neuroimaging, computation, and AI",
+      "courses": [
+        "phc-3793-ai-in-healthcare-and-public-health",
+        "bme-6360-neural-engineering",
+        "phc-4796c-artificial-intelligence-in-psychological-and-brain-sciences",
+        "gms-6793-neuroimaging-i",
+        "gms-6799-neuroimaging-ii"
+      ]
+    },
+    {
+      "id": "biostatistics",
+      "title": "Biostatistics and clinical research",
+      "courses": [
+        "sta-6326-theoretical-statistics-i",
+        "sta-6327-theoretical-statistics-ii",
+        "gms-6025c-statistics-for-neuroscientists",
+        "phc-6050c-biostatistical-methods-i",
+        "phc-6092-biostatistical-theory",
+        "phc-6051-biostatistical-methods-ii",
+        "sta-6177-applied-survival-analysis",
+        "phc-6020-clinical-trial-methods"
+      ]
+    },
+    {
+      "id": "research",
+      "title": "Research and capstone",
+      "courses": [
+        "gms-6790-new-developments-in-neuroscience",
+        "gms-6797-neuroscience-professional-survival-skills",
+        "gms-6029-hot-topics-in-neuroscience",
+        "gms-6910-neuroscience-capstone-project"
+      ]
+    }
+  ],
+  "areas": {
+    "cognition": "Cognition",
+    "development": "Development",
+    "integrative-physiology": "Integrative Physiology and Behavior",
+    "motivation-emotion": "Motivation and Emotion",
+    "aging-degeneration": "Neural Aging and Degeneration",
+    "excitability-synapses-glia": "Neural Excitability, Synapses and Glia",
+    "neuroimmunity": "Neuroimmunity",
+    "sensory-systems": "Sensory Systems"
+  },
+  "diseases": {
+    "alzheimer-dementia": "Alzheimer’s disease and dementia",
+    "brain-cancer": "Brain cancer",
+    "epilepsy": "Epilepsy",
+    "spinal-cord-injury": "Spinal cord injury",
+    "neuromuscular-disorders": "Neuromuscular disorders",
+    "parkinsons": "Parkinson’s disease",
+    "psychiatric-disorders": "Psychiatric disorders",
+    "stroke": "Stroke",
+    "addiction": "Addiction",
+    "traumatic-brain-injury": "Traumatic brain injury",
+    "ocular-visual-disorders": "Ocular and visual disorders"
+  },
+  "researchCourse": "gms-6029-hot-topics-in-neuroscience"
+}

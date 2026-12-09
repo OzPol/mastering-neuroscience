@@ -1,23 +1,29 @@
 ---
-title: "Modulation and sensitization"
-status: "study-guide"
+title: "Descending modulation and sensitization"
+status: "lesson"
 references: ["mit-neuroscience", "iasp-pain"]
 ---
 
-# Modulation and sensitization
+# Descending modulation and sensitization
 
 ## Learning objective
 
-Distinguish peripheral and central changes and relate descending control to context.
+Compare descending control, changes in peripheral responsiveness, and altered central responses.
 
-## Assigned reading
+## Lesson
 
-- 9.01 Neuroscience Topics and Readings [\[1\]](#ref-1)
-- The revised IASP definition of pain: concepts, challenges, and compromises [\[2\]](#ref-2)
+Compare descending control, changes in peripheral responsiveness, and altered central responses. Use competing hypotheses to explain why the same stimulus can evoke different outcomes. [\[1\]](#ref-1)[\[2\]](#ref-2)
 
-## Apply it
+## Practice
 
-Apply the chapter’s learning objective to an example from the reading as part of the [course assessment](../README.md#assessment). Record the evidence you used.
+A condition increases responses to stimuli outside the initially irritated area. Which class of explanation is worth testing?
+
+<details>
+<summary>Check your work</summary>
+
+Altered central responsiveness is plausible, but peripheral spread and contextual effects also need assessment. Compare stimulation locations and objective measurements under controls.
+
+</details>
 
 ## References
 

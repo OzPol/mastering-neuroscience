@@ -4,7 +4,7 @@ title: "Elementary Differential Equations"
 origin: "prerequisite"
 prerequisites: ["mac-2312-calculus-ii"]
 references: ["uf-mathematics", "mit-ode"]
-modules: ["first-order-models", "linear-systems-and-forcing", "stability-and-simulation"]
+modules: ["first-order-models", "time-constants-and-fixed-points", "linear-systems-and-forcing", "frequency-response-and-resonance", "stability-and-simulation", "phase-planes-and-numerical-stability"]
 ---
 
 # MAP 2302 — Elementary Differential Equations
@@ -29,8 +29,11 @@ Study continuous-time models, fixed points, and driven responses as preparation 
 ## Modules
 
 - [First-order models](modules/first-order-models.md)
+- [Time constants and fixed points](modules/time-constants-and-fixed-points.md)
 - [Linear systems and forcing](modules/linear-systems-and-forcing.md)
+- [Frequency response and resonance](modules/frequency-response-and-resonance.md)
 - [Stability and simulation](modules/stability-and-simulation.md)
+- [Phase planes and numerical stability](modules/phase-planes-and-numerical-stability.md)
 
 ## Assessment
 

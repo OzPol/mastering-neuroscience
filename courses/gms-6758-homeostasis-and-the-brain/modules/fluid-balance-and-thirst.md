@@ -1,23 +1,29 @@
 ---
 title: "Fluid balance and thirst"
-status: "study-guide"
-references: ["openstax-anatomy", "openstax-neuroscience"]
+status: "lesson"
+references: ["openstax-anatomy"]
 ---
 
 # Fluid balance and thirst
 
 ## Learning objective
 
-Explain osmotic and volume signals, renal–endocrine responses, and motivated drinking.
+Distinguish osmotic and volume-related challenges, then trace neural, renal, and endocrine responses including drinking.
 
-## Assigned reading
+## Lesson
 
-- Anatomy and Physiology 2e [\[1\]](#ref-1)
-- Introduction to Behavioral Neuroscience [\[2\]](#ref-2)
+Distinguish osmotic and volume-related challenges, then trace neural, renal, and endocrine responses including drinking. [\[1\]](#ref-1)
 
-## Apply it
+## Practice
 
-Apply the chapter’s learning objective to an example from the reading as part of the [course assessment](../README.md#assessment). Record the evidence you used.
+Why do an osmotic challenge and blood-volume loss require more than one measurement to tell apart?
+
+<details>
+<summary>Check your work</summary>
+
+They can recruit overlapping behaviors and effectors but affect different regulated variables and signals. Compare volume-associated measures with osmolality and the timing of responses.
+
+</details>
 
 ## References
 
@@ -25,8 +31,5 @@ Apply the chapter’s learning objective to an example from the reading as part 
 
 <a name="ref-1"></a>
 **[1]** OpenStax, “[Anatomy and Physiology 2e](https://openstax.org/details/books/anatomy-and-physiology-2e)”.
-
-<a name="ref-2"></a>
-**[2]** OpenStax, “[Introduction to Behavioral Neuroscience](https://openstax.org/details/books/introduction-behavioral-neuroscience)”, 2024.
 
 <!-- references:end -->

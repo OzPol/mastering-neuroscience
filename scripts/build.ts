@@ -4,7 +4,7 @@ import ts from 'typescript';
 import { chapterPath, coursePath, loadContent, relations, root } from './content.ts';
 import type { Chapter, Course } from './content.ts';
 import { anchor, escape, pagePath, render } from './markdown.ts';
-import type { GraphData, GraphNode } from '../src/model.ts';
+import type { GraphData, GraphNode, TopicGroup } from '../src/model.ts';
 
 const { curriculum, courses, references } = loadContent();
 const ordered = [...courses.values()];
@@ -103,7 +103,7 @@ function book() {
   return `<section class="hero" aria-labelledby="title">
   <div><h1 id="title">Mastering <em>Neuroscience</em></h1>
     <p>Study the nervous system from molecular mechanisms to circuits, behavior, disease, and current research.</p>
-    <div class="actions"><a class="button primary" href="#courses">Browse curriculum</a><a class="button" href="graph/index.html">Explore graph</a></div>
+    <div class="actions"><a class="button primary" href="${courseUrl('gms-6007-fundamentals-of-neuroscience')}">Start neuroscience</a><a class="button" href="#courses">Browse all courses</a></div>
   </div>
   <div class="map-panel"><div class="panel-heading"><h2>Curriculum pathways</h2><span class="mono">${courses.size} courses</span></div>
     <div class="pathways">${paths}</div>
@@ -204,18 +204,43 @@ function graphData(): GraphData {
       for (const ref of chapter.references) edge(key, `source-${ref}`, 'Cites');
       if (course.id === curriculum.researchCourse) {
         const area = Object.keys(curriculum.areas)[index];
-        edge(`area-${area}`, key, 'Research module');
+        if (area) edge(`area-${area}`, key, 'Research module');
       }
     });
   }
   const diseaseLinks = courses.get(curriculum.researchCourse)!.body.matchAll(/name="(disease-[a-z-]+)"[^|]+\| \[[^\]]+\]\(#(area-[a-z-]+)\)/g);
   for (const [, disease, area] of diseaseLinks) edge(area, disease, 'Disease focus');
-  return { nodes, edges };
+  const topics = JSON.parse(read('topics.json')) as TopicGroup[];
+  const knownNodes = new Set(nodes.map(({ id }) => id));
+  for (const topic of topics) {
+    const key = `topic-${topic.id}`;
+    nodes.push({ id: key, label: topic.label, type: 'Topic', path: `graph/index.html?topic=${topic.id}` });
+    for (const subtopic of topic.subtopics) {
+      const child = `subtopic-${subtopic.id}`;
+      nodes.push({ id: child, label: subtopic.label, type: 'Subtopic', path: `graph/index.html?topic=${topic.id}&subtopic=${subtopic.id}` });
+      edge(key, child, 'Subtopic');
+      for (const chapter of subtopic.chapters) {
+        const id = chapter.replace('/', '-');
+        if (!knownNodes.has(id)) throw new Error(`Topic ${subtopic.id} links to a missing chapter ${chapter}`);
+        edge(child, id, 'Chapter');
+      }
+    }
+  }
+  return { nodes, edges, topics };
 }
 
 function graphPage() {
-  return `<div class="course-heading"><h1>Curriculum graph</h1><p>Follow connections among prerequisites, modules, research areas, diseases, and sources.</p></div>
-  <section class="map-panel graph-panel" id="graph-panel" data-graph="../graph-data.json">
+  return `<div class="course-heading"><h1>Curriculum graph</h1><p>Browse topics and subtopics, then open the chapters that teach them.</p></div>
+  <nav class="actions graph-tabs" aria-label="Graph views">
+    <a class="button" id="show-topics" href="index.html">Topic map</a>
+    <a class="button" id="show-connections" href="index.html?view=connections">Course connections</a>
+  </nav>
+  <section class="map-panel" id="topic-panel" aria-label="Topic map">
+    <div class="graph-controls"><label for="topic-selection">Topic<select id="topic-selection"></select></label></div>
+    <div class="topic-canvas" id="topic-canvas"><p>Loading the topic map…</p></div>
+    <div class="topic-reading" id="topic-reading" aria-live="polite"></div>
+  </section>
+  <section class="map-panel graph-panel" id="graph-panel" data-graph="../graph-data.json" hidden>
     <div class="graph-controls">
       <label for="graph-search">Find a node<input type="search" id="graph-search" placeholder="Course code, topic, or source" autocomplete="off"></label>
       <label for="graph-kind">Connections<select id="graph-kind"><option value="">All connections</option></select></label>
@@ -250,6 +275,6 @@ for (const [packageName, file] of fonts) {
   copy(`node_modules/${packageName}/files/${file}`, `assets/fonts/${file}`);
   copy(`node_modules/${packageName}/LICENSE`, `assets/fonts/${packageName.split('/').at(-1)}-LICENSE.txt`);
 }
-for (const name of ['theme', 'site', 'graph']) assetScript(name);
+for (const name of ['theme', 'site', 'graph', 'topic-map']) assetScript(name);
 const chapterCount = ordered.reduce((sum, course) => sum + course.chapters.length, 0);
 console.log(`Built ${ordered.length} courses, ${chapterCount} chapter pages, and the curriculum graph.`);

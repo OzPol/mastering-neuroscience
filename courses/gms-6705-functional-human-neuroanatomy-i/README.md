@@ -16,11 +16,9 @@ modules: ["orientation-and-sectional-anatomy", "spinal-cord-and-descending-motor
 
 ## Course scope
 
-Master the organization of spinal and brainstem systems by linking sections, pathways, and characteristic deficits. [\[1\]](#ref-1)[\[2\]](#ref-2)
+Seven modules build working knowledge of functional human brainstem anatomy by connecting structures to movement, somatic sensation, cranial nerves, and eye movements. From Module 3 onward, each module includes a Focus Case with a pathway assignment, a localization argument, and a follow-up check against findings from the current and earlier modules. [\[1\]](#ref-1)[\[2\]](#ref-2)[\[3\]](#ref-3)
 
-**Open textbook** · Introduction to Behavioral Neuroscience [\[3\]](#ref-3)
-
-**Basis** · Course outline and objectives supplied for the curriculum
+**Basis** · Supplied course description and objectives, organized into lessons with linked readings and original practice.
 
 ## Connections
 
@@ -31,9 +29,9 @@ Master the organization of spinal and brainstem systems by linking sections, pat
 
 ## Learning objectives
 
-- Identify brainstem structures and describe their connectivity.
-- Trace motor, somatosensory, cranial-nerve, and eye-movement pathways.
-- Use case evidence to localize disruption of a functional system.
+- Identify brainstem and spinal structures on sections and connect them to their pathways. · [Orientation and sectional anatomy](modules/orientation-and-sectional-anatomy.md), [Spinal cord and descending motor pathways](modules/spinal-cord-and-descending-motor-pathways.md)
+- Describe the anatomy and function of somatosensory, cranial nerve, motor, and eye movement systems. · [Somatic sensation](modules/somatic-sensation.md), [Cranial nerves and cranial motor systems](modules/cranial-nerves-and-cranial-motor-systems.md), [Brainstem integration](modules/brainstem-integration.md), [Control of eye movements](modules/control-of-eye-movements.md)
+- Explain how a brainstem lesion produces the pattern of signs in a case and use additional findings to test its location. · [Integrated brainstem case](modules/integrated-brainstem-case.md)
 
 ## Modules
 
@@ -47,7 +45,7 @@ Master the organization of spinal and brainstem systems by linking sections, pat
 
 ## Assessment
 
-Annotate seven representative system views and defend a final brainstem localization using a case and pathway diagram.
+For each Focus Case in Modules 3–7, submit a pathway diagram, a candidate localization, and a prediction that distinguishes it from another possibility. In the final case, combine motor, sensory, and cranial findings from previous modules.
 
 ## References
 

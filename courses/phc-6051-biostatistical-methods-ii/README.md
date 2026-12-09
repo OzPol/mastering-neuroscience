@@ -4,7 +4,7 @@ title: "Biostatistical Methods II"
 origin: "original"
 prerequisites: ["phc-6050c-biostatistical-methods-i", "phc-6092-biostatistical-theory"]
 references: ["uf-biostatistics", "mit-statistics", "stanford-learning"]
-modules: ["multiple-regression-and-anova", "diagnostics-and-contrast-design", "extensions-and-interpretation"]
+modules: ["multiple-regression-and-anova", "interaction-terms-and-interpretation", "diagnostics-and-contrast-design", "contrasts-anova-and-model-coding", "extensions-and-interpretation", "influence-and-generalized-outcomes"]
 ---
 
 # PHC 6051 — Biostatistical Methods II
@@ -29,8 +29,11 @@ Develop regression and analysis of variance for health data and investigate when
 ## Modules
 
 - [Multiple regression and ANOVA](modules/multiple-regression-and-anova.md)
+- [Interaction terms and interpretation](modules/interaction-terms-and-interpretation.md)
 - [Diagnostics and contrast design](modules/diagnostics-and-contrast-design.md)
+- [Contrasts, ANOVA, and model coding](modules/contrasts-anova-and-model-coding.md)
 - [Extensions and interpretation](modules/extensions-and-interpretation.md)
+- [Influence and generalized outcomes](modules/influence-and-generalized-outcomes.md)
 
 ## Assessment
 

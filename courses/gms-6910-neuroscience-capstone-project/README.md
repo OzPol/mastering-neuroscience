@@ -4,7 +4,7 @@ title: "Neuroscience Capstone Project"
 origin: "attachment"
 prerequisites: ["gms-6029-hot-topics-in-neuroscience", "gms-6797-neuroscience-professional-survival-skills"]
 references: ["uf-neuroscience-handbook", "mit-communication"]
-modules: ["portfolio-selection-and-evidence", "written-synthesis-and-reflection", "av-presentation-and-future-directions"]
+modules: ["portfolio-selection-and-evidence", "portfolio-format-and-evidence-map", "written-synthesis-and-reflection", "interpreting-key-neuroscience-data", "prior-work-and-future-research", "av-presentation-and-future-directions", "final-portfolio-audit"]
 ---
 
 # GMS 6910 — Neuroscience Capstone Project
@@ -13,11 +13,9 @@ modules: ["portfolio-selection-and-evidence", "written-synthesis-and-reflection"
 
 ## Course scope
 
-Synthesize coursework in a portfolio of three selected pieces with a written rationale and a presentation for a non-specialist audience. [\[1\]](#ref-1)[\[2\]](#ref-2)
+Build a capstone portfolio from three pieces selected from completed coursework and a written narrative explaining why each was chosen and what it demonstrates. The required audiovisual presentation may be one chapter or one VT portfolio project. The supplied outline also lists two written essays, one project chapter, or two poster presentations as optional additional elements. Confirm the current program’s submission rules before treating these formats as enrollment requirements. [\[1\]](#ref-1)[\[2\]](#ref-2)
 
-**Basis** · Course outline and objectives supplied for the curriculum
-
-UF places its online biomedical neuroscience capstone in the final semester.
+**Basis** · Supplied course description and objectives, organized into lessons with linked readings and original practice.
 
 ## Connections
 
@@ -25,19 +23,23 @@ UF places its online biomedical neuroscience capstone in the final semester.
 
 ## Learning objectives
 
-- Interpret recent neuroscience findings and communicate their context and limitations.
-- Connect prior work, current evidence, and feasible directions for future research.
-- Document how each piece demonstrates a distinct learning outcome.
+- Select and contextualize three pieces of work and articulate the learning demonstrated by each. · [Selecting three portfolio pieces](modules/portfolio-selection-and-evidence.md), [Portfolio formats and evidence map](modules/portfolio-format-and-evidence-map.md), [Written narrative and reflection](modules/written-synthesis-and-reflection.md)
+- Read current neuroscience data, connect it to preceding research, and explain a bounded future research direction. · [Interpreting key neuroscience data](modules/interpreting-key-neuroscience-data.md), [Prior work and future research](modules/prior-work-and-future-research.md)
+- Communicate the result to a non-specialist audience using a required audiovisual presentation and document the complete portfolio. · [Audiovisual presentation for a non-specialist audience](modules/av-presentation-and-future-directions.md), [Final portfolio audit](modules/final-portfolio-audit.md)
 
 ## Modules
 
-- [Portfolio selection and evidence](modules/portfolio-selection-and-evidence.md)
-- [Written synthesis and reflection](modules/written-synthesis-and-reflection.md)
-- [AV presentation and future directions](modules/av-presentation-and-future-directions.md)
+- [Selecting three portfolio pieces](modules/portfolio-selection-and-evidence.md)
+- [Portfolio formats and evidence map](modules/portfolio-format-and-evidence-map.md)
+- [Written narrative and reflection](modules/written-synthesis-and-reflection.md)
+- [Interpreting key neuroscience data](modules/interpreting-key-neuroscience-data.md)
+- [Prior work and future research](modules/prior-work-and-future-research.md)
+- [Audiovisual presentation for a non-specialist audience](modules/av-presentation-and-future-directions.md)
+- [Final portfolio audit](modules/final-portfolio-audit.md)
 
 ## Assessment
 
-Deliver three pieces, a written synthesis, and an audiovisual presentation. Include source records and reproducible inputs for analytic work.
+Submit the three coursework pieces, written narrative, and required audiovisual presentation. Explain preceding research, current evidence, and an informed future direction for a non-specialist audience. The supplied outline lists two written essays, one project chapter, or two poster presentations as optional additions.
 
 ## References
 

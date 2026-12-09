@@ -6,7 +6,7 @@ areas: ["development"]
 prerequisites: ["gms-6021-organization-and-development-of-the-nervous-system"]
 ufPrerequisites: ["gms-6021-organization-and-development-of-the-nervous-system"]
 references: ["uf-neuroscience-handbook", "cortical-lineage", "openstax-neuroscience"]
-modules: ["neural-tube-development", "ventricles-and-cerebrospinal-fluid", "cortical-specification-and-migration", "genetic-and-perinatal-influences"]
+modules: ["neural-tube-development", "ventricles-and-cerebrospinal-fluid", "cortical-specification-and-migration", "genetic-and-perinatal-influences", "trisomy-21-and-brain-development", "perinatal-perfusion-and-cerebral-palsy", "evidence-for-developmental-mechanisms"]
 ---
 
 # GMS 6073 — Disorders of the Developing Nervous System
@@ -15,11 +15,9 @@ modules: ["neural-tube-development", "ventricles-and-cerebrospinal-fluid", "cort
 
 ## Course scope
 
-Investigate how molecular and cellular disruptions in development produce characteristic malformations and neurological outcomes. [\[1\]](#ref-1)[\[2\]](#ref-2)
+This sequel to GMS 6021 studies disturbances of neural development at the molecular and cellular levels. It covers tube closure, ventricular formation and cerebrospinal fluid, cortical neurogenesis and migration, chromosomal variation including trisomy 21, and effects of perinatal oxygen and perfusion changes. Primary papers connect disrupted biological processes to particular developmental phenotypes. [\[1\]](#ref-1)[\[2\]](#ref-2)[\[3\]](#ref-3)
 
-**Open textbook** · Introduction to Behavioral Neuroscience [\[3\]](#ref-3)
-
-**Basis** · Course outline and objectives supplied for the curriculum
+**Basis** · Supplied course description and objectives, organized into lessons with linked readings and original practice.
 
 ## Connections
 
@@ -29,19 +27,23 @@ Investigate how molecular and cellular disruptions in development produce charac
 
 ## Learning objectives
 
-- Connect changes in neurulation, ventricular development, and cortical specification to phenotypes.
-- Interpret developmental primary literature and discuss evidence for candidate mechanisms.
+- Explain neural tube closure, ventricular and CSF development, and mechanisms underlying cortical malformation. · [Neural tube folding and closure](modules/neural-tube-development.md), [Ventricular development, CSF flow, and hydrocephalus](modules/ventricles-and-cerebrospinal-fluid.md), [Cortical cell numbers, fate, and migration](modules/cortical-specification-and-migration.md)
+- Compare a chromosomal mechanism and perinatal physiological insult as disturbances to development. · [Genetic and environmental contributions](modules/genetic-and-perinatal-influences.md), [Trisomy 21 and brain development](modules/trisomy-21-and-brain-development.md), [Perinatal oxygen, perfusion, and cerebral palsy](modules/perinatal-perfusion-and-cerebral-palsy.md)
+- Interpret how discovering a gene or protein function can change a disease-mechanism explanation. · [Evidence for developmental mechanisms](modules/evidence-for-developmental-mechanisms.md)
 
 ## Modules
 
-- [Neural tube development](modules/neural-tube-development.md)
-- [Ventricles and cerebrospinal fluid](modules/ventricles-and-cerebrospinal-fluid.md)
-- [Cortical specification and migration](modules/cortical-specification-and-migration.md)
-- [Genetic and perinatal influences](modules/genetic-and-perinatal-influences.md)
+- [Neural tube folding and closure](modules/neural-tube-development.md)
+- [Ventricular development, CSF flow, and hydrocephalus](modules/ventricles-and-cerebrospinal-fluid.md)
+- [Cortical cell numbers, fate, and migration](modules/cortical-specification-and-migration.md)
+- [Genetic and environmental contributions](modules/genetic-and-perinatal-influences.md)
+- [Trisomy 21 and brain development](modules/trisomy-21-and-brain-development.md)
+- [Perinatal oxygen, perfusion, and cerebral palsy](modules/perinatal-perfusion-and-cerebral-palsy.md)
+- [Evidence for developmental mechanisms](modules/evidence-for-developmental-mechanisms.md)
 
 ## Assessment
 
-Explain a developmental phenotype by drawing the normal process, locating the disruption, and citing primary evidence.
+For each of the five supplied developmental questions, diagram the typical process, locate the proposed disruption, and identify evidence for the resulting phenotype. Use a primary figure to defend one mechanism and describe its limitations.
 
 ## References
 

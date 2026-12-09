@@ -1,36 +1,38 @@
 ---
 title: "Integrated brainstem case"
-status: "study-guide"
-references: ["uf-neuroscience-handbook", "mit-brain-structure", "openstax-neuroscience"]
+status: "lesson"
+references: ["mit-brain-structure", "openstax-neuroscience"]
 ---
 
 # Integrated brainstem case
 
 ## Learning objective
 
-Combine long-tract and cranial observations to distinguish two plausible lesion locations.
+Combine long-tract and cranial nerve findings using anatomy from all earlier modules.
 
-## Assigned reading
+## Lesson
 
-- Online Biomedical Neuroscience Handbook [\[1\]](#ref-1)
-- 9.14 Brain Structure and Its Origins [\[2\]](#ref-2)
-- Introduction to Behavioral Neuroscience [\[3\]](#ref-3)
+Combine long-tract and cranial nerve findings using anatomy from all earlier modules. The most informative added exam finding is one that differs between competing locations. [\[1\]](#ref-1)[\[2\]](#ref-2)
 
-## Apply it
+## Practice
 
-Apply the chapter’s learning objective to an example from the reading as part of the [course assessment](../README.md#assessment). Record the evidence you used.
+Focus Case 5. Left facial paralysis accompanies right limb weakness. Compare a left pontine lesion with a left cortical lesion and name one distinguishing observation.
+
+<details>
+<summary>Check your work</summary>
+
+A pontine lesion can combine an ipsilateral lower motor neuron facial deficit with contralateral corticospinal weakness before its crossing. Forehead involvement and associated gaze or abduction findings help separate the locations.
+
+</details>
 
 ## References
 
 <!-- references:start -->
 
 <a name="ref-1"></a>
-**[1]** University of Florida Department of Neuroscience, “[Online Biomedical Neuroscience Handbook](https://neuroscience.ufl.edu/programs/online-biomedical-neuroscience-handbook/)”.
+**[1]** MIT OpenCourseWare, “[9.14 Brain Structure and Its Origins](https://ocw.mit.edu/courses/9-14-brain-structure-and-its-origins-spring-2014/)”, 2014.
 
 <a name="ref-2"></a>
-**[2]** MIT OpenCourseWare, “[9.14 Brain Structure and Its Origins](https://ocw.mit.edu/courses/9-14-brain-structure-and-its-origins-spring-2014/)”, 2014.
-
-<a name="ref-3"></a>
-**[3]** OpenStax, “[Introduction to Behavioral Neuroscience](https://openstax.org/details/books/introduction-behavioral-neuroscience)”, 2024.
+**[2]** OpenStax, “[Introduction to Behavioral Neuroscience](https://openstax.org/details/books/introduction-behavioral-neuroscience)”, 2024.
 
 <!-- references:end -->

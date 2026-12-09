@@ -1,24 +1,29 @@
 ---
 title: "Mitochondria and neuroinflammation"
-status: "study-guide"
-references: ["allen-aging", "lifespan-pfc", "uf-neuroscience-handbook"]
+status: "lesson"
+references: ["allen-aging", "lifespan-pfc"]
 ---
 
 # Mitochondria and neuroinflammation
 
 ## Learning objective
 
-Relate mechanistic evidence, study species, and evidence limits for proposed interventions.
+Connect mitochondrial energy regulation and age-associated inflammatory signals to changes in cellular state.
 
-## Assigned reading
+## Lesson
 
-- Aging Mouse Brain Taxonomy [\[1\]](#ref-1)
-- Lifespan single-cell transcriptomic atlas of the human prefrontal cortex [\[2\]](#ref-2)
-- Online Biomedical Neuroscience Handbook [\[3\]](#ref-3)
+Connect mitochondrial energy regulation and age-associated inflammatory signals to changes in cellular state. Distinguish coincident biomarkers from evidence that a process causes dysfunction. [\[1\]](#ref-1)[\[2\]](#ref-2)
 
-## Apply it
+## Practice
 
-Apply the chapter’s learning objective to an example from the reading as part of the [course assessment](../README.md#assessment). Record the evidence you used.
+A study finds oxidative and inflammatory markers together. What evidence can distinguish whether one contributes to the other?
+
+<details>
+<summary>Check your work</summary>
+
+Time-resolved measurement and targeted perturbation of one candidate process with appropriate controls can test order and causality.
+
+</details>
 
 ## References
 
@@ -29,8 +34,5 @@ Apply the chapter’s learning objective to an example from the reading as part 
 
 <a name="ref-2"></a>
 **[2]** H. Yang et al, “[Lifespan single-cell transcriptomic atlas of the human prefrontal cortex](https://doi.org/10.1038/s41586-026-10271-7)”, Nature, vol. 657, pp. 1003–1015, 2026.
-
-<a name="ref-3"></a>
-**[3]** University of Florida Department of Neuroscience, “[Online Biomedical Neuroscience Handbook](https://neuroscience.ufl.edu/programs/online-biomedical-neuroscience-handbook/)”.
 
 <!-- references:end -->

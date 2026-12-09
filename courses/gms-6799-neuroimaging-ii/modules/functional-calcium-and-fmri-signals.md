@@ -1,23 +1,29 @@
 ---
-title: "Functional calcium and fMRI signals"
-status: "study-guide"
+title: "Calcium-based signals and functional imaging"
+status: "lesson"
 references: ["microns", "mit-imaging"]
 ---
 
-# Functional calcium and fMRI signals
+# Calcium-based signals and functional imaging
 
 ## Learning objective
 
-Compare physiological sources, time scales, analysis assumptions, and interpretation limits.
+Trace electrical activity to intracellular calcium and reporter fluorescence, then contrast with vascular effects that shape fMRI.
 
-## Assigned reading
+## Lesson
 
-- Functional connectomics spanning multiple areas of mouse visual cortex [\[1\]](#ref-1)
-- HST.583 Functional Magnetic Resonance Imaging [\[2\]](#ref-2)
+Trace electrical activity to intracellular calcium and reporter fluorescence, then contrast with vascular effects that shape fMRI. Both vary in time and are proxies for underlying processes. [\[1\]](#ref-1)[\[2\]](#ref-2)
 
-## Apply it
+## Practice
 
-Apply the chapter’s learning objective to an example from the reading as part of the [course assessment](../README.md#assessment). Record the evidence you used.
+Why can a calcium transient last longer than an action potential?
+
+<details>
+<summary>Check your work</summary>
+
+Calcium influx, buffering, clearance, and reporter kinetics all contribute. A spike changes voltage on a different timescale than the measured calcium-dependent fluorescence.
+
+</details>
 
 ## References
 

@@ -4,7 +4,7 @@ title: "General Psychology"
 origin: "original"
 areas: ["cognition", "development", "motivation-emotion"]
 references: ["uf-physiology", "mit-psychology", "openstax-psychology"]
-modules: ["methods-and-behavioral-measurement", "perception-learning-and-cognition", "development-motivation-and-social-behavior"]
+modules: ["methods-and-behavioral-measurement", "psychological-measurement-and-validity", "perception-learning-and-cognition", "conditioning-and-learning", "development-motivation-and-social-behavior", "social-judgment-and-development"]
 ---
 
 # PSY 2012 — General Psychology
@@ -31,8 +31,11 @@ Study how behavior is measured and explained across biological, cognitive, devel
 ## Modules
 
 - [Methods and behavioral measurement](modules/methods-and-behavioral-measurement.md)
+- [Psychological measurement and validity](modules/psychological-measurement-and-validity.md)
 - [Perception, learning, and cognition](modules/perception-learning-and-cognition.md)
+- [Conditioning and learning](modules/conditioning-and-learning.md)
 - [Development, motivation, and social behavior](modules/development-motivation-and-social-behavior.md)
+- [Social judgment and development](modules/social-judgment-and-development.md)
 
 ## Assessment
 

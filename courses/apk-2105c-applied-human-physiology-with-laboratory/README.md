@@ -5,7 +5,7 @@ origin: "original"
 areas: ["integrative-physiology"]
 prerequisites: ["bsc-2010-integrated-principles-of-biology-i", "apk-2100c-applied-human-anatomy-with-laboratory"]
 references: ["uf-physiology", "openstax-anatomy"]
-modules: ["cells-excitable-tissue-and-muscle", "cardiopulmonary-regulation", "renal-endocrine-and-metabolic-control", "physiological-data-laboratory"]
+modules: ["cells-excitable-tissue-and-muscle", "excitation-contraction-coupling", "cardiopulmonary-regulation", "cardiac-output-and-ventilation", "renal-endocrine-and-metabolic-control", "renal-and-endocrine-feedback", "physiological-data-laboratory"]
 ---
 
 # APK 2105C — Applied Human Physiology with Laboratory
@@ -31,8 +31,11 @@ Explain how human organ systems maintain function under perturbation, with labor
 ## Modules
 
 - [Cells, excitable tissue, and muscle](modules/cells-excitable-tissue-and-muscle.md)
+- [Excitation–contraction coupling](modules/excitation-contraction-coupling.md)
 - [Cardiopulmonary regulation](modules/cardiopulmonary-regulation.md)
+- [Cardiac output and ventilation](modules/cardiac-output-and-ventilation.md)
 - [Renal, endocrine, and metabolic control](modules/renal-endocrine-and-metabolic-control.md)
+- [Renal and endocrine feedback](modules/renal-and-endocrine-feedback.md)
 - [Physiological data laboratory](modules/physiological-data-laboratory.md)
 
 ## Assessment

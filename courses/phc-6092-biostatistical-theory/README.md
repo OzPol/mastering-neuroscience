@@ -5,7 +5,7 @@ origin: "original"
 prerequisites: ["mac-2313-calculus-iii", "sta-2023-statistics"]
 ufPrerequisites: ["mac-2313-calculus-iii"]
 references: ["uf-biostatistics", "mit-statistics", "mit-probability"]
-modules: ["random-variables-and-sampling", "estimation-and-asymptotics", "testing-and-decisions"]
+modules: ["random-variables-and-sampling", "estimators-and-bias-variance-tradeoffs", "estimation-and-asymptotics", "hypothesis-tests-and-power", "testing-and-decisions", "bayesian-updating-and-decisions"]
 ---
 
 # PHC 6092 — Biostatistical Theory
@@ -31,8 +31,11 @@ Study the theoretical principles behind estimation, testing, and decisions in bi
 ## Modules
 
 - [Random variables and sampling](modules/random-variables-and-sampling.md)
+- [Estimators and bias–variance tradeoffs](modules/estimators-and-bias-variance-tradeoffs.md)
 - [Estimation and asymptotics](modules/estimation-and-asymptotics.md)
+- [Hypothesis tests and power](modules/hypothesis-tests-and-power.md)
 - [Testing and decisions](modules/testing-and-decisions.md)
+- [Bayesian updating and decisions](modules/bayesian-updating-and-decisions.md)
 
 ## Assessment
 

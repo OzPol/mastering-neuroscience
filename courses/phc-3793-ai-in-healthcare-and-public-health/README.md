@@ -4,7 +4,7 @@ title: "AI in Healthcare and Public Health"
 origin: "prerequisite"
 prerequisites: ["sta-2023-statistics"]
 references: ["uf-ai", "stanford-learning"]
-modules: ["data-targets-and-model-families", "evaluation-and-generalization", "human-use-and-equity"]
+modules: ["data-targets-and-model-families", "measurement-and-label-construction", "evaluation-and-generalization", "calibration-and-threshold-decisions", "human-use-and-equity", "monitoring-after-deployment"]
 ---
 
 # PHC 3793 — AI in Healthcare and Public Health
@@ -29,8 +29,11 @@ Build vocabulary and evaluation skills for AI models used with health and public
 ## Modules
 
 - [Data, targets, and model families](modules/data-targets-and-model-families.md)
+- [Measurement and label construction](modules/measurement-and-label-construction.md)
 - [Evaluation and generalization](modules/evaluation-and-generalization.md)
+- [Calibration and threshold decisions](modules/calibration-and-threshold-decisions.md)
 - [Human use and equity](modules/human-use-and-equity.md)
+- [Monitoring after deployment](modules/monitoring-after-deployment.md)
 
 ## Assessment
 

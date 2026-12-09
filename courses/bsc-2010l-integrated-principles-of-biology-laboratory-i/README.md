@@ -4,7 +4,7 @@ title: "Integrated Principles of Biology Laboratory I"
 origin: "prerequisite"
 corequisites: ["bsc-2010-integrated-principles-of-biology-i"]
 references: ["uf-biology", "mit-biology-lab", "openstax-biology"]
-modules: ["microscopy-and-measurement", "enzymes-and-transport", "genetic-evidence"]
+modules: ["microscopy-and-measurement", "controls-and-indicator-measurements", "enzymes-and-transport", "transport-data-and-uncertainty", "genetic-evidence", "interpreting-molecular-assay-controls"]
 ---
 
 # BSC 2010L — Integrated Principles of Biology Laboratory I
@@ -31,8 +31,11 @@ Develop biological measurement, controls, and evidence interpretation using cour
 ## Modules
 
 - [Microscopy and measurement](modules/microscopy-and-measurement.md)
+- [Controls and indicator measurements](modules/controls-and-indicator-measurements.md)
 - [Enzymes and transport](modules/enzymes-and-transport.md)
+- [Transport data and uncertainty](modules/transport-data-and-uncertainty.md)
 - [Genetic evidence](modules/genetic-evidence.md)
+- [Interpreting molecular assay controls](modules/interpreting-molecular-assay-controls.md)
 
 ## Assessment
 

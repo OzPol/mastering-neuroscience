@@ -25,6 +25,8 @@ Distinguish where immune memory was measured from where any effect on circuit fu
 2. What could produce a similar result under a different explanation?
 3. Which observation could distinguish those explanations?
 
+Continue with [Neuronal Fusion](neuronal-fusion.md) for evidence on adult cells, inflammation, and neuronal function.
+
 ## References
 
 <!-- references:start -->

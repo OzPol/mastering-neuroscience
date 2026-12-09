@@ -6,7 +6,7 @@ areas: ["sensory-systems", "cognition"]
 diseases: ["stroke", "spinal-cord-injury"]
 prerequisites: ["clp-4420-neuropsychology", "apk-2100c-applied-human-anatomy-with-laboratory"]
 references: ["uf-clinical-psychology", "mit-brain-structure", "mit-human-brain", "openstax-neuroscience"]
-modules: ["orientation-and-brain-divisions", "sensory-and-movement-pathways", "clinical-localization-laboratory"]
+modules: ["orientation-and-brain-divisions", "sectional-reasoning-and-coordinates", "sensory-and-movement-pathways", "decussation-and-lesion-laterality", "clinical-localization-laboratory", "case-comparison-and-localization"]
 ---
 
 # CLP 4421C — Clinical and Behavioral Neuroanatomy Laboratory
@@ -35,8 +35,11 @@ Use anatomy and functional systems to reason from a behavioral or neurological s
 ## Modules
 
 - [Orientation and brain divisions](modules/orientation-and-brain-divisions.md)
+- [Sectional reasoning and coordinates](modules/sectional-reasoning-and-coordinates.md)
 - [Sensory and movement pathways](modules/sensory-and-movement-pathways.md)
+- [Decussation and lesion laterality](modules/decussation-and-lesion-laterality.md)
 - [Clinical localization laboratory](modules/clinical-localization-laboratory.md)
+- [Case comparison and localization](modules/case-comparison-and-localization.md)
 
 ## Assessment
 

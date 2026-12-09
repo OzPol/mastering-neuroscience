@@ -6,7 +6,7 @@ areas: ["excitability-synapses-glia"]
 prerequisites: ["gms-6007-fundamentals-of-neuroscience", "phy-2054-physics-ii"]
 related: ["map-2302-elementary-differential-equations"]
 references: ["uf-neurophysiology", "harvard-neuron", "mit-neuroscience"]
-modules: ["ion-gradients-and-passive-membranes", "active-conductances-and-spike-propagation", "synaptic-transmission-and-integration", "circuit-state-and-plasticity"]
+modules: ["ion-gradients-and-passive-membranes", "equilibrium-potentials-and-ion-selectivity", "active-conductances-and-spike-propagation", "voltage-clamp-and-current-separation", "synaptic-transmission-and-integration", "input-resistance-and-dendritic-integration", "circuit-state-and-plasticity"]
 ---
 
 # GMS 6022 — Principles of Neurophysiology
@@ -34,8 +34,11 @@ Develop a quantitative account of neuronal signaling, from ion gradients and cel
 ## Modules
 
 - [Ion gradients and passive membranes](modules/ion-gradients-and-passive-membranes.md)
+- [Equilibrium potentials and ion selectivity](modules/equilibrium-potentials-and-ion-selectivity.md)
 - [Active conductances and spike propagation](modules/active-conductances-and-spike-propagation.md)
+- [Voltage clamp and current separation](modules/voltage-clamp-and-current-separation.md)
 - [Synaptic transmission and integration](modules/synaptic-transmission-and-integration.md)
+- [Input resistance and dendritic integration](modules/input-resistance-and-dendritic-integration.md)
 - [Circuit state and plasticity](modules/circuit-state-and-plasticity.md)
 
 ## Assessment

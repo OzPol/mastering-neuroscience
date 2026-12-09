@@ -1,24 +1,29 @@
 ---
-title: "Language, cognition, and memory"
-status: "study-guide"
-references: ["mit-human-brain", "mit-neuroscience", "openstax-neuroscience"]
+title: "Language and cognition"
+status: "lesson"
+references: ["mit-human-brain"]
 ---
 
-# Language, cognition, and memory
+# Language and cognition
 
 ## Learning objective
 
-Compare higher-system functions and relate them to behavioral and anatomical evidence.
+Interpret language, attention, and executive performance as functions of distributed, interacting systems.
 
-## Assigned reading
+## Lesson
 
-- 9.13 The Human Brain [\[1\]](#ref-1)
-- 9.01 Neuroscience Topics and Readings [\[2\]](#ref-2)
-- Introduction to Behavioral Neuroscience [\[3\]](#ref-3)
+Interpret language, attention, and executive performance as functions of distributed, interacting systems. A behavioral dissociation can narrow a functional hypothesis when task demands and measurement validity are controlled. [\[1\]](#ref-1)
 
-## Apply it
+## Practice
 
-Apply the chapter’s learning objective to an example from the reading as part of the [course assessment](../README.md#assessment). Record the evidence you used.
+Design two behavioral tasks to distinguish impaired word retrieval from impaired comprehension.
+
+<details>
+<summary>Check your work</summary>
+
+Contrast a naming task with a task that requires selecting a picture in response to a spoken word. Match visual and motor demands where possible.
+
+</details>
 
 ## References
 
@@ -26,11 +31,5 @@ Apply the chapter’s learning objective to an example from the reading as part 
 
 <a name="ref-1"></a>
 **[1]** MIT OpenCourseWare, “[9.13 The Human Brain](https://ocw.mit.edu/courses/9-13-the-human-brain-spring-2019/)”, 2019.
-
-<a name="ref-2"></a>
-**[2]** MIT OpenCourseWare, “[9.01 Neuroscience Topics and Readings](https://ocw.mit.edu/courses/9-01-introduction-to-neuroscience-fall-2007/pages/readings/)”, 2007.
-
-<a name="ref-3"></a>
-**[3]** OpenStax, “[Introduction to Behavioral Neuroscience](https://openstax.org/details/books/introduction-behavioral-neuroscience)”, 2024.
 
 <!-- references:end -->

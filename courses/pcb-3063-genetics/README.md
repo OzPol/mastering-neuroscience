@@ -4,7 +4,7 @@ title: "Genetics"
 origin: "prerequisite"
 prerequisites: ["bsc-2011-integrated-principles-of-biology-ii", "bsc-2011l-integrated-principles-of-biology-laboratory-ii", "chm-2046-general-chemistry-ii"]
 references: ["uf-biology", "mit-genetics", "openstax-biology"]
-modules: ["transmission-and-linkage", "genomes-and-regulation", "complex-traits-and-populations"]
+modules: ["transmission-and-linkage", "recombination-and-linkage-mapping", "genomes-and-regulation", "gene-regulation-and-variant-interpretation", "complex-traits-and-populations", "penetrance-and-population-association"]
 ---
 
 # PCB 3063 — Genetics
@@ -31,8 +31,11 @@ Connect classical inheritance, chromosomal variation, and molecular mechanisms t
 ## Modules
 
 - [Transmission and linkage](modules/transmission-and-linkage.md)
+- [Recombination and linkage mapping](modules/recombination-and-linkage-mapping.md)
 - [Genomes and regulation](modules/genomes-and-regulation.md)
+- [Gene regulation and variant interpretation](modules/gene-regulation-and-variant-interpretation.md)
 - [Complex traits and populations](modules/complex-traits-and-populations.md)
+- [Penetrance and population association](modules/penetrance-and-population-association.md)
 
 ## Assessment
 

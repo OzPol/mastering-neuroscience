@@ -6,7 +6,7 @@ areas: ["cognition", "development", "integrative-physiology", "motivation-emotio
 diseases: ["alzheimer-dementia", "brain-cancer", "epilepsy", "spinal-cord-injury", "neuromuscular-disorders", "parkinsons", "psychiatric-disorders", "stroke", "addiction", "traumatic-brain-injury", "ocular-visual-disorders"]
 prerequisites: ["gms-6790-new-developments-in-neuroscience", "gms-6007-fundamentals-of-neuroscience"]
 references: ["uf-hot-topics", "uf-research"]
-modules: ["cognition", "development", "integrative-physiology-and-behavior", "motivation-and-emotion", "neural-aging-and-degeneration", "neural-excitability-synapses-and-glia", "neuroimmunity", "sensory-systems"]
+modules: ["cognition", "development", "integrative-physiology-and-behavior", "motivation-and-emotion", "neural-aging-and-degeneration", "neural-excitability-synapses-and-glia", "neuroimmunity", "sensory-systems", "neuronal-fusion"]
 ---
 
 # GMS 6029 — Hot Topics in Neuroscience
@@ -39,6 +39,7 @@ Survey eight research areas through one or more primary studies each. The module
 - <a name="area-excitability-synapses-glia"></a>[Neural Excitability, Synapses and Glia](modules/neural-excitability-synapses-and-glia.md)
 - <a name="area-neuroimmunity"></a>[Neuroimmunity](modules/neuroimmunity.md)
 - <a name="area-sensory-systems"></a>[Sensory Systems](modules/sensory-systems.md)
+- [Neuronal Fusion](modules/neuronal-fusion.md)
 
 **Literature reviewed** · December 8, 2026
 

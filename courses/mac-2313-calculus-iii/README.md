@@ -4,7 +4,7 @@ title: "Calculus III"
 origin: "prerequisite"
 prerequisites: ["mac-2312-calculus-ii"]
 references: ["uf-mathematics", "mit-calculus-multi"]
-modules: ["vectors-and-geometry", "partial-derivatives-and-optimization", "multiple-and-vector-integrals"]
+modules: ["vectors-and-geometry", "dot-products-and-directional-change", "partial-derivatives-and-optimization", "constrained-optimization", "multiple-and-vector-integrals", "jacobians-and-coordinate-change"]
 ---
 
 # MAC 2313 — Calculus III
@@ -29,8 +29,11 @@ Study differentiation and integration in several variables for statistical theor
 ## Modules
 
 - [Vectors and geometry](modules/vectors-and-geometry.md)
+- [Dot products and directional change](modules/dot-products-and-directional-change.md)
 - [Partial derivatives and optimization](modules/partial-derivatives-and-optimization.md)
+- [Constrained optimization](modules/constrained-optimization.md)
 - [Multiple and vector integrals](modules/multiple-and-vector-integrals.md)
+- [Jacobians and coordinate change](modules/jacobians-and-coordinate-change.md)
 
 ## Assessment
 

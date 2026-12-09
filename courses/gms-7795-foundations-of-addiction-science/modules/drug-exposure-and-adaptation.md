@@ -1,23 +1,29 @@
 ---
-title: "Drug exposure and adaptation"
-status: "study-guide"
+title: "Chronic exposure and adaptation"
+status: "lesson"
 references: ["nida-addiction", "mit-pharmacology"]
 ---
 
-# Drug exposure and adaptation
+# Chronic exposure and adaptation
 
 ## Learning objective
 
-Compare acute and chronic effects, tolerance, stress, and executive-control changes.
+Compare changes over repeated exposure and after cessation.
 
-## Assigned reading
+## Lesson
 
-- Drugs, Brains, and Behavior: Drugs and the Brain [\[1\]](#ref-1)
-- HST.151 Principles of Pharmacology [\[2\]](#ref-2)
+Compare changes over repeated exposure and after cessation. Tolerance, withdrawal, and sensitization refer to different observed patterns and may occur on different timescales. [\[1\]](#ref-1)[\[2\]](#ref-2)
 
-## Apply it
+## Practice
 
-Apply the chapter’s learning objective to an example from the reading as part of the [course assessment](../README.md#assessment). Record the evidence you used.
+What illustrates tolerance rather than sensitization for a specified response?
+
+<details>
+<summary>Check your work</summary>
+
+A smaller measured response to the same exposure after repetition supports tolerance for that response, provided exposure and baseline are comparable.
+
+</details>
 
 ## References
 

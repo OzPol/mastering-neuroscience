@@ -4,7 +4,7 @@ title: "Computational Linear Algebra"
 origin: "prerequisite"
 prerequisites: ["mac-2312-calculus-ii"]
 references: ["uf-mathematics", "mit-linear-algebra"]
-modules: ["linear-systems-and-subspaces", "orthogonality-and-least-squares", "eigenvalues-and-svd"]
+modules: ["linear-systems-and-subspaces", "rank-null-spaces-and-identifiability", "orthogonality-and-least-squares", "qr-residuals-and-conditioning", "eigenvalues-and-svd", "pca-and-low-rank-reconstruction"]
 ---
 
 # MAS 3114 — Computational Linear Algebra
@@ -31,8 +31,11 @@ UF also expects experience with a scientific programming language.
 ## Modules
 
 - [Linear systems and subspaces](modules/linear-systems-and-subspaces.md)
+- [Rank, null spaces, and identifiability](modules/rank-null-spaces-and-identifiability.md)
 - [Orthogonality and least squares](modules/orthogonality-and-least-squares.md)
+- [QR, residuals, and conditioning](modules/qr-residuals-and-conditioning.md)
 - [Eigenvalues and SVD](modules/eigenvalues-and-svd.md)
+- [PCA and low-rank reconstruction](modules/pca-and-low-rank-reconstruction.md)
 
 ## Assessment
 

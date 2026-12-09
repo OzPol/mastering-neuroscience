@@ -1,24 +1,29 @@
 ---
-title: "Molecular maintenance"
-status: "study-guide"
-references: ["mit-neuroscience", "mit-molecular", "openstax-neuroscience"]
+title: "Molecular maintenance of plasticity"
+status: "lesson"
+references: ["mit-neuroscience", "mit-molecular"]
 ---
 
-# Molecular maintenance
+# Molecular maintenance of plasticity
 
 ## Learning objective
 
-Compare receptor trafficking, signaling, gene expression, and protein synthesis hypotheses.
+Compare receptor trafficking, intracellular signaling, regulation of expression, and protein synthesis as possible contributors to persistence.
 
-## Assigned reading
+## Lesson
 
-- 9.01 Neuroscience Topics and Readings [\[1\]](#ref-1)
-- 7.28x Molecular Biology [\[2\]](#ref-2)
-- Introduction to Behavioral Neuroscience [\[3\]](#ref-3)
+Compare receptor trafficking, intracellular signaling, regulation of expression, and protein synthesis as possible contributors to persistence. Different measurements report different steps. [\[1\]](#ref-1)[\[2\]](#ref-2)
 
-## Apply it
+## Practice
 
-Apply the chapter’s learning objective to an example from the reading as part of the [course assessment](../README.md#assessment). Record the evidence you used.
+What evidence separates a receptor redistribution from a change in total receptor abundance?
+
+<details>
+<summary>Check your work</summary>
+
+Compare a surface-localization measure with total protein measurements and functional responses under matched conditions.
+
+</details>
 
 ## References
 
@@ -29,8 +34,5 @@ Apply the chapter’s learning objective to an example from the reading as part 
 
 <a name="ref-2"></a>
 **[2]** MIT OpenCourseWare, “[7.28x Molecular Biology](https://ocw.mit.edu/courses/res-7-008-7-28x-molecular-biology/)”.
-
-<a name="ref-3"></a>
-**[3]** OpenStax, “[Introduction to Behavioral Neuroscience](https://openstax.org/details/books/introduction-behavioral-neuroscience)”, 2024.
 
 <!-- references:end -->

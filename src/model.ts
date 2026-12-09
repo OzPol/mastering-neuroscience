@@ -1,7 +1,7 @@
 export interface GraphNode {
   id: string;
   label: string;
-  type: 'Course' | 'Module' | 'Research area' | 'Disease focus' | 'Resource';
+  type: 'Course' | 'Module' | 'Topic' | 'Subtopic' | 'Research area' | 'Disease focus' | 'Resource';
   path: string;
 }
 
@@ -14,4 +14,17 @@ export interface GraphEdge {
 export interface GraphData {
   nodes: GraphNode[];
   edges: GraphEdge[];
+  topics: TopicGroup[];
+}
+
+export interface TopicGroup {
+  id: string;
+  label: string;
+  subtopics: TopicBranch[];
+}
+
+export interface TopicBranch {
+  id: string;
+  label: string;
+  chapters: string[];
 }

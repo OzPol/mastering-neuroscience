@@ -1,32 +1,38 @@
 ---
 title: "Alzheimer’s disease"
-status: "study-guide"
-references: ["uf-neuroscience-handbook", "mit-human-disease"]
+status: "lesson"
+references: ["mit-human-disease", "lifespan-pfc"]
 ---
 
 # Alzheimer’s disease
 
 ## Learning objective
 
-Connect pathological findings and cognitive changes, and critique candidate causal interpretations.
+Relate abnormal amyloid and tau findings, change in neural systems, and clinical trajectory.
 
-## Assigned reading
+## Lesson
 
-- Online Biomedical Neuroscience Handbook [\[1\]](#ref-1)
-- Biology Subjects, Including 7.27 Principles of Human Disease and Aging [\[2\]](#ref-2)
+Relate abnormal amyloid and tau findings, change in neural systems, and clinical trajectory. Pathological findings and symptom expression can be assessed at different stages and may have different associations. [\[1\]](#ref-1)[\[2\]](#ref-2)
 
-## Apply it
+## Practice
 
-Apply the chapter’s learning objective to an example from the reading as part of the [course assessment](../README.md#assessment). Record the evidence you used.
+What evidence strengthens a link between a marker and later cognitive decline, beyond a one-time correlation?
+
+<details>
+<summary>Check your work</summary>
+
+Repeated longitudinal measurements with timing, covariate assessment, and clearly defined clinical outcomes. A causal conclusion can require additional experimental evidence.
+
+</details>
 
 ## References
 
 <!-- references:start -->
 
 <a name="ref-1"></a>
-**[1]** University of Florida Department of Neuroscience, “[Online Biomedical Neuroscience Handbook](https://neuroscience.ufl.edu/programs/online-biomedical-neuroscience-handbook/)”.
+**[1]** MIT Course Catalog, “[Biology Subjects, Including 7.27 Principles of Human Disease and Aging](https://catalog.mit.edu/subjects/7/)”.
 
 <a name="ref-2"></a>
-**[2]** MIT Course Catalog, “[Biology Subjects, Including 7.27 Principles of Human Disease and Aging](https://catalog.mit.edu/subjects/7/)”.
+**[2]** H. Yang et al, “[Lifespan single-cell transcriptomic atlas of the human prefrontal cortex](https://doi.org/10.1038/s41586-026-10271-7)”, Nature, vol. 657, pp. 1003–1015, 2026.
 
 <!-- references:end -->

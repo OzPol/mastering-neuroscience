@@ -6,7 +6,7 @@ areas: ["sensory-systems", "development"]
 prerequisites: ["gms-6007-fundamentals-of-neuroscience"]
 related: ["gms-6705-functional-human-neuroanatomy-i", "gms-6726-functional-human-neuroanatomy-ii"]
 references: ["uf-medical-sciences", "uf-neuroscience-syllabi", "mit-brain-structure", "allen-atlas", "openstax-neuroscience"]
-modules: ["comparative-orientation-and-homology", "systems-and-comparative-circuits", "anatomical-inference"]
+modules: ["comparative-orientation-and-homology", "atlases-coordinates-and-registration", "systems-and-comparative-circuits", "comparative-projections-and-connectivity", "anatomical-inference", "species-differences-and-lesion-inference"]
 ---
 
 # GMS 6701 — Functional and Comparative Neuroanatomy for Professionals
@@ -35,8 +35,11 @@ Compare mammalian neural organization across human and model-organism preparatio
 ## Modules
 
 - [Comparative orientation and homology](modules/comparative-orientation-and-homology.md)
+- [Atlases, coordinates, and registration](modules/atlases-coordinates-and-registration.md)
 - [Systems and comparative circuits](modules/systems-and-comparative-circuits.md)
+- [Comparative projections and connectivity](modules/comparative-projections-and-connectivity.md)
 - [Anatomical inference](modules/anatomical-inference.md)
+- [Species differences and lesion inference](modules/species-differences-and-lesion-inference.md)
 
 ## Assessment
 

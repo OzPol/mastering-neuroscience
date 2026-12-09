@@ -1,4 +1,5 @@
 import type { GraphData, GraphEdge, GraphNode } from './model.ts';
+import { showTopics } from './topic-map.js';
 
 const panel = document.querySelector<HTMLElement>('#graph-panel');
 if (panel?.dataset.graph) {
@@ -7,12 +8,19 @@ if (panel?.dataset.graph) {
     const response = await fetch(panel.dataset.graph);
     if (!response.ok) throw new Error(`Graph data returned ${response.status}`);
     const graph = await response.json() as GraphData;
+    const settings = new URL(location.href).searchParams;
+    const connections = settings.has('node') || settings.get('view') === 'connections';
+    panel.hidden = !connections;
+    document.querySelector<HTMLElement>('#topic-panel')!.hidden = connections;
+    document.querySelector(connections ? '#show-connections' : '#show-topics')?.setAttribute('aria-current', 'page');
+    showTopics(graph);
     showGraph(panel, stage, graph);
   } catch (error) {
     const fallback = document.createElement('a');
     fallback.href = '../index.html#courses';
     fallback.textContent = 'Browse the curriculum';
-    stage.replaceChildren('The graph could not load. ', fallback);
+    const target = panel.hidden ? document.querySelector<HTMLElement>('#topic-canvas')! : stage;
+    target.replaceChildren('The graph could not load. ', fallback);
     console.error(error);
   }
 }

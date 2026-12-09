@@ -5,7 +5,7 @@ origin: "prerequisite"
 areas: ["neuroimmunity"]
 prerequisites: ["pcb-3023-essential-cell-biology", "bch-4024-biochemistry-and-molecular-biology"]
 references: ["uf-biology", "mit-immunology", "openstax-biology"]
-modules: ["innate-recognition-and-effector-cells", "adaptive-immunity", "inflammation-and-brain-interfaces"]
+modules: ["innate-recognition-and-effector-cells", "antigen-presentation-and-recognition", "adaptive-immunity", "tolerance-memory-and-recall", "inflammation-and-brain-interfaces", "immune-compartments-of-the-nervous-system"]
 ---
 
 # PCB 4233 — Immunology
@@ -33,8 +33,11 @@ Study innate and adaptive immunity before applying immunological reasoning to br
 ## Modules
 
 - [Innate recognition and effector cells](modules/innate-recognition-and-effector-cells.md)
+- [Antigen presentation and recognition](modules/antigen-presentation-and-recognition.md)
 - [Adaptive immunity](modules/adaptive-immunity.md)
+- [Tolerance, memory, and recall](modules/tolerance-memory-and-recall.md)
 - [Inflammation and brain interfaces](modules/inflammation-and-brain-interfaces.md)
+- [Immune compartments of the nervous system](modules/immune-compartments-of-the-nervous-system.md)
 
 ## Assessment
 

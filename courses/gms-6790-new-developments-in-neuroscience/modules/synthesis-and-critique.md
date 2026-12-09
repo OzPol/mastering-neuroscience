@@ -1,30 +1,36 @@
 ---
 title: "Synthesis and critique"
-status: "study-guide"
-references: ["uf-neuroscience-handbook", "mit-communication"]
+status: "lesson"
+references: ["mit-brain-statistics", "mit-communication"]
 ---
 
 # Synthesis and critique
 
 ## Learning objective
 
-Compare papers on a shared problem and propose a discriminating follow-up question.
+Describe where papers agree and whether disagreements concern mechanism, organism, or outcome.
 
-## Assigned reading
+## Lesson
 
-- Online Biomedical Neuroscience Handbook [\[1\]](#ref-1)
-- Biological Engineering Communication Kit [\[2\]](#ref-2)
+Describe where papers agree and whether disagreements concern mechanism, organism, or outcome. Connect a current result to what preceded it and a testable question. [\[1\]](#ref-1)[\[2\]](#ref-2)
 
-## Apply it
+## Practice
 
-Apply the chapter’s learning objective to an example from the reading as part of the [course assessment](../README.md#assessment). Record the evidence you used.
+Two papers report different effect sizes using different preparations. What should be compared before combining them?
+
+<details>
+<summary>Check your work</summary>
+
+Align sample, measurement, intervention, and uncertainty. Preparations may answer different questions and differences may be expected.
+
+</details>
 
 ## References
 
 <!-- references:start -->
 
 <a name="ref-1"></a>
-**[1]** University of Florida Department of Neuroscience, “[Online Biomedical Neuroscience Handbook](https://neuroscience.ufl.edu/programs/online-biomedical-neuroscience-handbook/)”.
+**[1]** MIT OpenCourseWare, “[9.07 Statistics for Brain and Cognitive Science](https://ocw.mit.edu/courses/9-07-statistics-for-brain-and-cognitive-science-fall-2016/pages/syllabus/)”, 2016.
 
 <a name="ref-2"></a>
 **[2]** MIT Biological Engineering Communication Lab, “[Biological Engineering Communication Kit](https://mitcommlab.mit.edu/be/commkit/)”.

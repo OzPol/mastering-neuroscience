@@ -1,32 +1,38 @@
 ---
-title: "Histology and fluorescence"
-status: "study-guide"
-references: ["uf-neuroscience-handbook", "allen-atlas"]
+title: "Histological identification of neural tissue"
+status: "lesson"
+references: ["allen-atlas", "nikon-fluorescence"]
 ---
 
-# Histology and fluorescence
+# Histological identification of neural tissue
 
 ## Learning objective
 
-Select stains or reporters by target, specimen context, and excitation/emission properties.
+Interpret soma, nucleus, and fiber appearances with knowledge of the stain, sample, and localization.
 
-## Assigned reading
+## Lesson
 
-- Online Biomedical Neuroscience Handbook [\[1\]](#ref-1)
-- Adult Mouse Brain Reference Atlas [\[2\]](#ref-2)
+Interpret soma, nucleus, and fiber appearances with knowledge of the stain, sample, and localization. Distinguish morphology and molecular specificity. [\[1\]](#ref-1)[\[2\]](#ref-2)
 
-## Apply it
+## Practice
 
-Apply the chapter’s learning objective to an example from the reading as part of the [course assessment](../README.md#assessment). Record the evidence you used.
+Two preparations show cells of similar shape but different staining patterns. What establishes that they label the same molecular target?
+
+<details>
+<summary>Check your work</summary>
+
+Compare target-specific controls, known positive tissue, and concordance with an independent label. Similar morphology alone is insufficient.
+
+</details>
 
 ## References
 
 <!-- references:start -->
 
 <a name="ref-1"></a>
-**[1]** University of Florida Department of Neuroscience, “[Online Biomedical Neuroscience Handbook](https://neuroscience.ufl.edu/programs/online-biomedical-neuroscience-handbook/)”.
+**[1]** Allen Institute for Brain Science, “[Adult Mouse Brain Reference Atlas](https://brain-map.org/support/documentation/adult-mouse-brain-reference-atlas)”.
 
 <a name="ref-2"></a>
-**[2]** Allen Institute for Brain Science, “[Adult Mouse Brain Reference Atlas](https://brain-map.org/support/documentation/adult-mouse-brain-reference-atlas)”.
+**[2]** Nikon MicroscopyU, “[Introduction to Fluorescence Microscopy](https://www.microscopyu.com/techniques/fluorescence/introduction-to-fluorescence-microscopy)”.
 
 <!-- references:end -->

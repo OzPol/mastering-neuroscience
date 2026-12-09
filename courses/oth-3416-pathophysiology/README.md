@@ -5,7 +5,7 @@ origin: "original"
 diseases: ["stroke", "traumatic-brain-injury"]
 prerequisites: ["apk-2105c-applied-human-physiology-with-laboratory"]
 references: ["mit-human-disease", "openstax-anatomy"]
-modules: ["cell-stress-and-tissue-response", "organ-systems-and-loss-of-regulation", "neurological-case-mechanisms"]
+modules: ["cell-stress-and-tissue-response", "injury-inflammation-and-repair", "organ-systems-and-loss-of-regulation", "compensation-and-decompensation", "neurological-case-mechanisms", "neurological-localization-and-systemic-context"]
 ---
 
 # OTH 3416 — Pathophysiology
@@ -31,8 +31,11 @@ Trace how disrupted cellular and organ regulation produces clinical signs, funct
 ## Modules
 
 - [Cell stress and tissue response](modules/cell-stress-and-tissue-response.md)
+- [Injury, inflammation, and repair](modules/injury-inflammation-and-repair.md)
 - [Organ systems and loss of regulation](modules/organ-systems-and-loss-of-regulation.md)
+- [Compensation and decompensation](modules/compensation-and-decompensation.md)
 - [Neurological case mechanisms](modules/neurological-case-mechanisms.md)
+- [Neurological localization and systemic context](modules/neurological-localization-and-systemic-context.md)
 
 ## Assessment
 

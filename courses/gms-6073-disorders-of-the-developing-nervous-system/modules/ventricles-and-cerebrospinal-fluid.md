@@ -1,36 +1,38 @@
 ---
-title: "Ventricles and cerebrospinal fluid"
-status: "study-guide"
-references: ["uf-neuroscience-handbook", "mit-brain-structure", "openstax-development"]
+title: "Ventricular development, CSF flow, and hydrocephalus"
+status: "lesson"
+references: ["openstax-neuroscience", "mit-brain-structure"]
 ---
 
-# Ventricles and cerebrospinal fluid
+# Ventricular development, CSF flow, and hydrocephalus
 
 ## Learning objective
 
-Explain how altered ventricular development or fluid dynamics can contribute to hydrocephalus.
+Trace ventricular formation and normal CSF circulation.
 
-## Assigned reading
+## Lesson
 
-- Online Biomedical Neuroscience Handbook [\[1\]](#ref-1)
-- 9.14 Brain Structure and Its Origins [\[2\]](#ref-2)
-- Behavioral Neuroscience, ch. 5, “Key Terms” [\[3\]](#ref-3)
+Trace ventricular formation and normal CSF circulation. Different disruptions of production, flow, or clearance can produce ventricular enlargement. [\[1\]](#ref-1)[\[2\]](#ref-2)
 
-## Apply it
+## Practice
 
-Apply the chapter’s learning objective to an example from the reading as part of the [course assessment](../README.md#assessment). Record the evidence you used.
+What distribution of enlargement would support an obstruction between the third and fourth ventricles?
+
+<details>
+<summary>Check your work</summary>
+
+Enlargement upstream in the lateral and third ventricles with relative sparing downstream supports a flow obstruction near that level in a teaching example.
+
+</details>
 
 ## References
 
 <!-- references:start -->
 
 <a name="ref-1"></a>
-**[1]** University of Florida Department of Neuroscience, “[Online Biomedical Neuroscience Handbook](https://neuroscience.ufl.edu/programs/online-biomedical-neuroscience-handbook/)”.
+**[1]** OpenStax, “[Introduction to Behavioral Neuroscience](https://openstax.org/details/books/introduction-behavioral-neuroscience)”, 2024.
 
 <a name="ref-2"></a>
 **[2]** MIT OpenCourseWare, “[9.14 Brain Structure and Its Origins](https://ocw.mit.edu/courses/9-14-brain-structure-and-its-origins-spring-2014/)”, 2014.
-
-<a name="ref-3"></a>
-**[3]** OpenStax, “[Behavioral Neuroscience, ch. 5, “Key Terms”](https://openstax.org/books/introduction-behavioral-neuroscience/pages/5-key-terms)”, 2024.
 
 <!-- references:end -->

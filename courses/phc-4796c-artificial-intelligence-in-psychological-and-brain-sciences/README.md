@@ -5,7 +5,7 @@ origin: "original"
 areas: ["cognition", "sensory-systems"]
 prerequisites: ["phc-3793-ai-in-healthcare-and-public-health", "clp-4420-neuropsychology"]
 references: ["uf-ai-neuroscience", "mit-neural-computation", "stanford-learning"]
-modules: ["behavioral-and-neural-data", "modeling-and-evaluation", "interpretation-and-responsible-use"]
+modules: ["behavioral-and-neural-data", "representations-and-feature-leakage", "modeling-and-evaluation", "cross-validation-by-participant", "interpretation-and-responsible-use", "interpreting-predictors-and-modality-limits"]
 ---
 
 # PHC 4796C — Artificial Intelligence in Psychological and Brain Sciences
@@ -33,8 +33,11 @@ UF lists an AI foundations course or an eligible CLP 4420 pathway. Both are incl
 ## Modules
 
 - [Behavioral and neural data](modules/behavioral-and-neural-data.md)
+- [Representations and feature leakage](modules/representations-and-feature-leakage.md)
 - [Modeling and evaluation](modules/modeling-and-evaluation.md)
+- [Cross-validation by participant](modules/cross-validation-by-participant.md)
 - [Interpretation and responsible use](modules/interpretation-and-responsible-use.md)
+- [Interpreting predictors and modality limits](modules/interpreting-predictors-and-modality-limits.md)
 
 ## Assessment
 

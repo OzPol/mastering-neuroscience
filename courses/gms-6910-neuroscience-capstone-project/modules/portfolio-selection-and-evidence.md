@@ -1,22 +1,29 @@
 ---
-title: "Portfolio selection and evidence"
-status: "study-guide"
+title: "Selecting three portfolio pieces"
+status: "lesson"
 references: ["uf-neuroscience-handbook"]
 ---
 
-# Portfolio selection and evidence
+# Selecting three portfolio pieces
 
 ## Learning objective
 
-Choose three pieces that demonstrate different outcomes and identify where revisions add clarity or rigor.
+Choose pieces that demonstrate distinct knowledge or evidence skills and identify a concrete revision to make each usable for the capstone audience.
 
-## Assigned reading
+## Lesson
 
-- Online Biomedical Neuroscience Handbook [\[1\]](#ref-1)
+Choose pieces that demonstrate distinct knowledge or evidence skills and identify a concrete revision to make each usable for the capstone audience. [\[1\]](#ref-1)
 
-## Apply it
+## Practice
 
-Apply the chapter’s learning objective to an example from the reading as part of the [course assessment](../README.md#assessment). Record the evidence you used.
+Two pieces demonstrate the same analysis skill. How can a third piece broaden the evidence of learning?
+
+<details>
+<summary>Check your work</summary>
+
+Select a piece emphasizing a different outcome such as anatomy, experimental design, or evidence appraisal, and explain the link explicitly.
+
+</details>
 
 ## References
 

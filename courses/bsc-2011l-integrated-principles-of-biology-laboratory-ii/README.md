@@ -5,7 +5,7 @@ origin: "prerequisite"
 prerequisites: ["bsc-2010l-integrated-principles-of-biology-laboratory-i"]
 corequisites: ["bsc-2011-integrated-principles-of-biology-ii"]
 references: ["uf-biology", "mit-biology-lab", "openstax-biology"]
-modules: ["sampling-and-classification", "segregation-and-variation", "population-and-evolutionary-models"]
+modules: ["sampling-and-classification", "sampling-design-and-detectability", "segregation-and-variation", "observed-and-expected-segregation", "population-and-evolutionary-models", "evolutionary-simulation-and-replication"]
 ---
 
 # BSC 2011L — Integrated Principles of Biology Laboratory II
@@ -33,8 +33,11 @@ Apply sampling and comparison principles to organismal, genetic, and population-
 ## Modules
 
 - [Sampling and classification](modules/sampling-and-classification.md)
+- [Sampling design and detectability](modules/sampling-design-and-detectability.md)
 - [Segregation and variation](modules/segregation-and-variation.md)
+- [Observed and expected segregation](modules/observed-and-expected-segregation.md)
 - [Population and evolutionary models](modules/population-and-evolutionary-models.md)
+- [Evolutionary simulation and replication](modules/evolutionary-simulation-and-replication.md)
 
 ## Assessment
 

@@ -1,24 +1,29 @@
 ---
 title: "Brainstem integration"
-status: "study-guide"
-references: ["mit-brain-structure", "openstax-anatomy", "openstax-neuroscience"]
+status: "lesson"
+references: ["mit-brain-structure", "openstax-neuroscience"]
 ---
 
 # Brainstem integration
 
 ## Learning objective
 
-Use reticular, autonomic, and reflex circuits to explain selected case findings.
+Use a section-level view to relate cranial nuclei, brainstem tracts, and autonomic networks.
 
-## Assigned reading
+## Lesson
 
-- 9.14 Brain Structure and Its Origins [\[1\]](#ref-1)
-- Anatomy and Physiology 2e [\[2\]](#ref-2)
-- Introduction to Behavioral Neuroscience [\[3\]](#ref-3)
+Use a section-level view to relate cranial nuclei, brainstem tracts, and autonomic networks. Localization improves when signs from more than one system point to the same cross-section. [\[1\]](#ref-1)[\[2\]](#ref-2)
 
-## Apply it
+## Practice
 
-Apply the chapter’s learning objective to an example from the reading as part of the [course assessment](../README.md#assessment). Record the evidence you used.
+Focus Case 3. A vignette pairs hoarseness and ipsilateral facial pain-temperature loss with contralateral body pain-temperature loss. Identify a candidate level and explain each laterality.
+
+<details>
+<summary>Check your work</summary>
+
+A lateral medullary pattern is plausible. Nucleus ambiguus dysfunction contributes to hoarseness, spinal trigeminal involvement affects the ipsilateral face, and the anterolateral tract carries contralateral body input.
+
+</details>
 
 ## References
 
@@ -28,9 +33,6 @@ Apply the chapter’s learning objective to an example from the reading as part 
 **[1]** MIT OpenCourseWare, “[9.14 Brain Structure and Its Origins](https://ocw.mit.edu/courses/9-14-brain-structure-and-its-origins-spring-2014/)”, 2014.
 
 <a name="ref-2"></a>
-**[2]** OpenStax, “[Anatomy and Physiology 2e](https://openstax.org/details/books/anatomy-and-physiology-2e)”.
-
-<a name="ref-3"></a>
-**[3]** OpenStax, “[Introduction to Behavioral Neuroscience](https://openstax.org/details/books/introduction-behavioral-neuroscience)”, 2024.
+**[2]** OpenStax, “[Introduction to Behavioral Neuroscience](https://openstax.org/details/books/introduction-behavioral-neuroscience)”, 2024.
 
 <!-- references:end -->

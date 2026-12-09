@@ -5,7 +5,7 @@ origin: "prerequisite"
 areas: ["excitability-synapses-glia", "sensory-systems"]
 prerequisites: ["gms-6022-principles-of-neurophysiology", "mas-3114-computational-linear-algebra", "map-2302-elementary-differential-equations", "phy-2054-physics-ii"]
 references: ["uf-biomedical-engineering", "mit-neural-computation", "mit-computational-neuroscience"]
-modules: ["biophysical-and-dynamical-models", "neural-signals-and-inference", "interfaces-and-instrumentation"]
+modules: ["biophysical-and-dynamical-models", "state-and-observation-models", "neural-signals-and-inference", "sampling-filtering-and-noise", "interfaces-and-instrumentation", "neural-decoding-and-session-shift"]
 ---
 
 # BME 6360 — Neural Engineering
@@ -31,8 +31,11 @@ Apply engineering models to neural signals, interfaces, and measurement, with ex
 ## Modules
 
 - [Biophysical and dynamical models](modules/biophysical-and-dynamical-models.md)
+- [State and observation models](modules/state-and-observation-models.md)
 - [Neural signals and inference](modules/neural-signals-and-inference.md)
+- [Sampling, filtering, and noise](modules/sampling-filtering-and-noise.md)
 - [Interfaces and instrumentation](modules/interfaces-and-instrumentation.md)
+- [Neural decoding and session shift](modules/neural-decoding-and-session-shift.md)
 
 ## Assessment
 

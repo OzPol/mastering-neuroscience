@@ -1,36 +1,38 @@
 ---
-title: "Neural tube development"
-status: "study-guide"
-references: ["uf-neuroscience-handbook", "mit-brain-structure", "openstax-development"]
+title: "Neural tube folding and closure"
+status: "lesson"
+references: ["mit-brain-structure", "openstax-development"]
 ---
 
-# Neural tube development
+# Neural tube folding and closure
 
 ## Learning objective
 
-Compare normal folding and closure with routes to neural tube defects.
+Relate cellular shape change, tissue movement, and morphogen signaling to closure.
 
-## Assigned reading
+## Lesson
 
-- Online Biomedical Neuroscience Handbook [\[1\]](#ref-1)
-- 9.14 Brain Structure and Its Origins [\[2\]](#ref-2)
-- Behavioral Neuroscience, ch. 5, “Key Terms” [\[3\]](#ref-3)
+Relate cellular shape change, tissue movement, and morphogen signaling to closure. Failure at different locations or times produces distinct anatomical outcomes. [\[1\]](#ref-1)[\[2\]](#ref-2)
 
-## Apply it
+## Practice
 
-Apply the chapter’s learning objective to an example from the reading as part of the [course assessment](../README.md#assessment). Record the evidence you used.
+An image shows a specified neural plate whose folds fail to meet. What evidence would locate the developmental defect more specifically?
+
+<details>
+<summary>Check your work</summary>
+
+Compare identity markers, fold geometry, movement over time, and tissue morphology with stage-matched controls. A closure deficit can occur even with successful specification.
+
+</details>
 
 ## References
 
 <!-- references:start -->
 
 <a name="ref-1"></a>
-**[1]** University of Florida Department of Neuroscience, “[Online Biomedical Neuroscience Handbook](https://neuroscience.ufl.edu/programs/online-biomedical-neuroscience-handbook/)”.
+**[1]** MIT OpenCourseWare, “[9.14 Brain Structure and Its Origins](https://ocw.mit.edu/courses/9-14-brain-structure-and-its-origins-spring-2014/)”, 2014.
 
 <a name="ref-2"></a>
-**[2]** MIT OpenCourseWare, “[9.14 Brain Structure and Its Origins](https://ocw.mit.edu/courses/9-14-brain-structure-and-its-origins-spring-2014/)”, 2014.
-
-<a name="ref-3"></a>
-**[3]** OpenStax, “[Behavioral Neuroscience, ch. 5, “Key Terms”](https://openstax.org/books/introduction-behavioral-neuroscience/pages/5-key-terms)”, 2024.
+**[2]** OpenStax, “[Behavioral Neuroscience, ch. 5, “Key Terms”](https://openstax.org/books/introduction-behavioral-neuroscience/pages/5-key-terms)”, 2024.
 
 <!-- references:end -->

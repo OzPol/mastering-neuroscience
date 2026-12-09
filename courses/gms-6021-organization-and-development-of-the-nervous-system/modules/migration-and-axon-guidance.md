@@ -1,23 +1,29 @@
 ---
-title: "Migration and axon guidance"
-status: "study-guide"
+title: "Migration, positioning, and axon guidance"
+status: "lesson"
 references: ["mit-brain-structure", "openstax-development"]
 ---
 
-# Migration and axon guidance
+# Migration, positioning, and axon guidance
 
 ## Learning objective
 
-Compare modes of neuronal migration and how axons reach appropriate targets.
+Separate the movement of a neuronal soma from growth-cone navigation.
 
-## Assigned reading
+## Lesson
 
-- 9.14 Brain Structure and Its Origins [\[1\]](#ref-1)
-- Behavioral Neuroscience, ch. 5, “Key Terms” [\[2\]](#ref-2)
+Separate the movement of a neuronal soma from growth-cone navigation. Radial and tangential migration can position cells by different routes, and axons subsequently interpret guidance cues to reach targets. [\[1\]](#ref-1)[\[2\]](#ref-2)
 
-## Apply it
+## Practice
 
-Apply the chapter’s learning objective to an example from the reading as part of the [course assessment](../README.md#assessment). Record the evidence you used.
+A cell body is in the expected layer but its projection terminates in the wrong target. Which process is most directly implicated?
+
+<details>
+<summary>Check your work</summary>
+
+Axon targeting. The soma position supports successful positioning but cannot establish that the axon interpreted its guidance cues normally.
+
+</details>
 
 ## References
 

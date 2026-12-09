@@ -1,23 +1,29 @@
 ---
-title: "Translation and evidence"
-status: "study-guide"
+title: "Translational addiction research"
+status: "lesson"
 references: ["nida-addiction", "uf-neuroscience-handbook"]
 ---
 
-# Translation and evidence
+# Translational addiction research
 
 ## Learning objective
 
-Evaluate how preclinical and human findings inform clinical and policy questions.
+Map exposure, measurement, circuit, behavior, and clinical evidence as separate links.
 
-## Assigned reading
+## Lesson
 
-- Drugs, Brains, and Behavior: Drugs and the Brain [\[1\]](#ref-1)
-- Online Biomedical Neuroscience Handbook [\[2\]](#ref-2)
+Map exposure, measurement, circuit, behavior, and clinical evidence as separate links. Animal and laboratory studies test mechanisms under specific conditions. [\[1\]](#ref-1)[\[2\]](#ref-2)
 
-## Apply it
+## Practice
 
-Apply the chapter’s learning objective to an example from the reading as part of the [course assessment](../README.md#assessment). Record the evidence you used.
+Why might a robust model effect fail to predict treatment outcomes in a clinical cohort?
+
+<details>
+<summary>Check your work</summary>
+
+The exposure, measured construct, environment, heterogeneity, and feasibility can differ. Inspect alignment across model and clinical task before treating it as a contradiction.
+
+</details>
 
 ## References
 

@@ -1,23 +1,29 @@
 ---
-title: "Figures and poster design"
-status: "study-guide"
-references: ["mit-communication", "uf-neuroscience-handbook"]
+title: "Figures and visual argument"
+status: "lesson"
+references: ["mit-communication", "mit-brain-statistics"]
 ---
 
-# Figures and poster design
+# Figures and visual argument
 
 ## Learning objective
 
-Create publication-ready digital graphics with legibility, traceability, and appropriate scale.
+Choose the display that communicates the comparison and use legible legends, units, and relevant control data.
 
-## Assigned reading
+## Lesson
 
-- Biological Engineering Communication Kit [\[1\]](#ref-1)
-- Online Biomedical Neuroscience Handbook [\[2\]](#ref-2)
+Choose the display that communicates the comparison and use legible legends, units, and relevant control data. Use layout to direct attention to the evidence. [\[1\]](#ref-1)[\[2\]](#ref-2)
 
-## Apply it
+## Practice
 
-Apply the chapter’s learning objective to an example from the reading as part of the [course assessment](../README.md#assessment). Record the evidence you used.
+If group variability or outliers affect a conclusion, which display would you favor over single bars?
+
+<details>
+<summary>Check your work</summary>
+
+Plot individual observations with an appropriate summary and interval, using a display that preserves grouping or pairing as needed.
+
+</details>
 
 ## References
 
@@ -27,6 +33,6 @@ Apply the chapter’s learning objective to an example from the reading as part 
 **[1]** MIT Biological Engineering Communication Lab, “[Biological Engineering Communication Kit](https://mitcommlab.mit.edu/be/commkit/)”.
 
 <a name="ref-2"></a>
-**[2]** University of Florida Department of Neuroscience, “[Online Biomedical Neuroscience Handbook](https://neuroscience.ufl.edu/programs/online-biomedical-neuroscience-handbook/)”.
+**[2]** MIT OpenCourseWare, “[9.07 Statistics for Brain and Cognitive Science](https://ocw.mit.edu/courses/9-07-statistics-for-brain-and-cognitive-science-fall-2016/pages/syllabus/)”, 2016.
 
 <!-- references:end -->

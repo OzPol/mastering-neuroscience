@@ -5,7 +5,7 @@ origin: "attachment"
 areas: ["cognition", "development", "sensory-systems", "excitability-synapses-glia"]
 prerequisites: ["bsc-2010-integrated-principles-of-biology-i", "apk-2105c-applied-human-physiology-with-laboratory", "psy-2012-general-psychology"]
 references: ["uf-neuroscience-handbook", "mit-neuroscience", "openstax-neuroscience"]
-modules: ["embryology-and-nervous-system-organization", "neurons-glia-and-communication", "sensory-and-motor-systems", "language-cognition-and-memory", "reading-current-neuroscience"]
+modules: ["embryology-and-nervous-system-organization", "neurons-glia-and-communication", "electrical-signals-and-synapses", "sensory-and-motor-systems", "sensory-transduction-and-perception", "motor-command-and-feedback", "language-cognition-and-memory", "brain-systems-for-memory", "nervous-system-development", "reading-current-neuroscience"]
 ---
 
 # GMS 6007 — Fundamentals of Neuroscience
@@ -14,11 +14,9 @@ modules: ["embryology-and-nervous-system-organization", "neurons-glia-and-commun
 
 ## Course scope
 
-Build a working account of the nervous system, from cell types and central organization to sensory and motor systems, development, and higher functions. [\[1\]](#ref-1)[\[2\]](#ref-2)
+This course surveys nervous-system organization, its constituent cells, development, and the primary sensory and motor pathways. It connects those foundations to language, cognition, and memory and gives readers practice appraising emerging findings for further study. Its scope spans biomedical research and applications in medicine, public health, public policy, sports medicine, and drug development. [\[1\]](#ref-1)[\[2\]](#ref-2)[\[3\]](#ref-3)
 
-**Open textbook** · Introduction to Behavioral Neuroscience [\[3\]](#ref-3)
-
-**Basis** · Course outline and objectives supplied for the curriculum
+**Basis** · Supplied course description and objectives, organized into lessons with linked readings and original practice.
 
 ## Connections
 
@@ -27,21 +25,27 @@ Build a working account of the nervous system, from cell types and central organ
 
 ## Learning objectives
 
-- Describe central nervous system organization and the roles of major cell classes.
-- Trace information through representative sensory and motor pathways.
-- Interpret the significance and limitations of a current neuroscience finding.
+- Identify the parts and basic organization of the central nervous system and describe the main neural cell classes. · [CNS and PNS organization](modules/embryology-and-nervous-system-organization.md), [Neurons, glia, and communication](modules/neurons-glia-and-communication.md)
+- Trace sensory signals and describe how spinal and brain systems coordinate movement. · [Primary sensory and motor pathways](modules/sensory-and-motor-systems.md), [Sensory transduction and perception](modules/sensory-transduction-and-perception.md), [Motor command and feedback](modules/motor-command-and-feedback.md)
+- Distinguish the mechanisms and evidence used to study language, cognition, and memory. · [Language and cognition](modules/language-cognition-and-memory.md), [Brain systems for memory](modules/brain-systems-for-memory.md)
+- Explain the main steps in nervous-system development and evaluate an emerging neuroscience finding. · [Nervous system development](modules/nervous-system-development.md), [Interpreting emerging findings](modules/reading-current-neuroscience.md)
 
 ## Modules
 
-- [Embryology and nervous system organization](modules/embryology-and-nervous-system-organization.md)
+- [CNS and PNS organization](modules/embryology-and-nervous-system-organization.md)
 - [Neurons, glia, and communication](modules/neurons-glia-and-communication.md)
-- [Sensory and motor systems](modules/sensory-and-motor-systems.md)
-- [Language, cognition, and memory](modules/language-cognition-and-memory.md)
-- [Reading current neuroscience](modules/reading-current-neuroscience.md)
+- [Electrical signals and synapses](modules/electrical-signals-and-synapses.md)
+- [Primary sensory and motor pathways](modules/sensory-and-motor-systems.md)
+- [Sensory transduction and perception](modules/sensory-transduction-and-perception.md)
+- [Motor command and feedback](modules/motor-command-and-feedback.md)
+- [Language and cognition](modules/language-cognition-and-memory.md)
+- [Brain systems for memory](modules/brain-systems-for-memory.md)
+- [Nervous system development](modules/nervous-system-development.md)
+- [Interpreting emerging findings](modules/reading-current-neuroscience.md)
 
 ## Assessment
 
-Draw an evidence-linked map spanning cells, circuits, behavior, and development, then critique a recent result.
+From an annotated diagram, trace a sensory or motor pathway and identify the cells participating in it. Then explain a separately chosen finding in cognition, memory, or development and state the strongest claim the measurements support.
 
 ## References
 

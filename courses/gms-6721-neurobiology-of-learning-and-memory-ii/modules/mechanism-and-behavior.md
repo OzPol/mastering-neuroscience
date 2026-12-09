@@ -1,36 +1,38 @@
 ---
 title: "Mechanism and behavior"
-status: "study-guide"
-references: ["uf-neuroscience-handbook", "astrocyte-plasticity", "openstax-neuroscience"]
+status: "lesson"
+references: ["mit-neuroscience", "astrocyte-plasticity"]
 ---
 
 # Mechanism and behavior
 
 ## Learning objective
 
-Critique studies connecting a cellular intervention to memory formation, consolidation, or retrieval.
+Track claims from a molecular alteration through the neural measurement to learning outcomes.
 
-## Assigned reading
+## Lesson
 
-- Online Biomedical Neuroscience Handbook [\[1\]](#ref-1)
-- Astrocytic PI3Kα controls synaptic plasticity and cognitive function via serine metabolism [\[2\]](#ref-2)
-- Introduction to Behavioral Neuroscience [\[3\]](#ref-3)
+Track claims from a molecular alteration through the neural measurement to learning outcomes. Necessity and sufficiency require different interventions and controls. [\[1\]](#ref-1)[\[2\]](#ref-2)
 
-## Apply it
+## Practice
 
-Apply the chapter’s learning objective to an example from the reading as part of the [course assessment](../README.md#assessment). Record the evidence you used.
+What two experiments would most directly support necessity and sufficiency for a molecular mechanism in a stated condition?
+
+<details>
+<summary>Check your work</summary>
+
+Loss of function with matched baseline and a rescue supports necessity. Targeted activation when the usual trigger is absent with an appropriate control can support sufficiency for a specified outcome.
+
+</details>
 
 ## References
 
 <!-- references:start -->
 
 <a name="ref-1"></a>
-**[1]** University of Florida Department of Neuroscience, “[Online Biomedical Neuroscience Handbook](https://neuroscience.ufl.edu/programs/online-biomedical-neuroscience-handbook/)”.
+**[1]** MIT OpenCourseWare, “[9.01 Neuroscience Topics and Readings](https://ocw.mit.edu/courses/9-01-introduction-to-neuroscience-fall-2007/pages/readings/)”, 2007.
 
 <a name="ref-2"></a>
 **[2]** A. Fernández-Rodrigo et al, “[Astrocytic PI3Kα controls synaptic plasticity and cognitive function via serine metabolism](https://doi.org/10.1038/s41467-026-77319-0)”, Nature communications, vol. 17, 2026.
-
-<a name="ref-3"></a>
-**[3]** OpenStax, “[Introduction to Behavioral Neuroscience](https://openstax.org/details/books/introduction-behavioral-neuroscience)”, 2024.
 
 <!-- references:end -->

@@ -6,7 +6,7 @@ areas: ["development", "excitability-synapses-glia"]
 prerequisites: ["gms-6007-fundamentals-of-neuroscience"]
 ufSuggested: ["gms-6007-fundamentals-of-neuroscience"]
 references: ["uf-neuroscience-handbook", "mit-brain-structure", "openstax-neuroscience"]
-modules: ["patterning-and-neurulation", "progenitors-and-cell-identity", "migration-and-axon-guidance", "synapse-formation-and-developmental-plasticity"]
+modules: ["patterning-and-neurulation", "progenitors-and-cell-identity", "progenitor-fate-specification", "migration-and-axon-guidance", "forming-and-refining-synapses", "synapse-formation-and-developmental-plasticity"]
 ---
 
 # GMS 6021 — Organization and Development of the Nervous System
@@ -15,11 +15,9 @@ modules: ["patterning-and-neurulation", "progenitors-and-cell-identity", "migrat
 
 ## Course scope
 
-Follow the emergence of the nervous system from early patterning through specification, migration, connectivity, and developmental plasticity. [\[1\]](#ref-1)[\[2\]](#ref-2)
+The course follows six questions from the supplied outline in sequence. It covers where the nervous system originates, how its cell types are generated and specified, how neural cells reach their positions, how they form synapses, and what limits plasticity. Its goal is readiness to interpret emerging developmental neuroscience research and to pursue more specialized topics. [\[1\]](#ref-1)[\[2\]](#ref-2)[\[3\]](#ref-3)
 
-**Open textbook** · Introduction to Behavioral Neuroscience [\[3\]](#ref-3)
-
-**Basis** · Course outline and objectives supplied for the curriculum
+**Basis** · Supplied course description and objectives, organized into lessons with linked readings and original practice.
 
 ## Connections
 
@@ -29,20 +27,22 @@ Follow the emergence of the nervous system from early patterning through specifi
 
 ## Learning objectives
 
-- Explain the origin and organization of the nervous system.
-- Analyze how cell fate, migration, axon targeting, and activity shape circuits.
-- Appraise lineage and developmental evidence in a primary paper.
+- Explain the origin of the nervous system and distinguish cell generation from fate specification. · [Origin and patterning of the nervous system](modules/patterning-and-neurulation.md), [Generation of neuronal and glial cell types](modules/progenitors-and-cell-identity.md), [Progenitor fate specification](modules/progenitor-fate-specification.md)
+- Trace cell migration and the processes that form and refine the first connections. · [Migration, positioning, and axon guidance](modules/migration-and-axon-guidance.md), [Synapse formation and circuit refinement](modules/forming-and-refining-synapses.md)
+- Compare the limits of developmental plasticity, including the evidence for a sensitive or critical period. · [Limits of developmental plasticity](modules/synapse-formation-and-developmental-plasticity.md)
 
 ## Modules
 
-- [Patterning and neurulation](modules/patterning-and-neurulation.md)
-- [Progenitors and cell identity](modules/progenitors-and-cell-identity.md)
-- [Migration and axon guidance](modules/migration-and-axon-guidance.md)
-- [Synapse formation and developmental plasticity](modules/synapse-formation-and-developmental-plasticity.md)
+- [Origin and patterning of the nervous system](modules/patterning-and-neurulation.md)
+- [Generation of neuronal and glial cell types](modules/progenitors-and-cell-identity.md)
+- [Progenitor fate specification](modules/progenitor-fate-specification.md)
+- [Migration, positioning, and axon guidance](modules/migration-and-axon-guidance.md)
+- [Synapse formation and circuit refinement](modules/forming-and-refining-synapses.md)
+- [Limits of developmental plasticity](modules/synapse-formation-and-developmental-plasticity.md)
 
 ## Assessment
 
-Explain the evidence for a developmental mechanism from a lineage or imaging figure and propose a competing explanation.
+Answer the six developmental questions in sequence with a diagram and one measurement that tests each proposed step. Use a lineage or circuit-assembly figure to identify the developmental transitions the paper actually measures.
 
 ## References
 

@@ -1,36 +1,38 @@
 ---
 title: "Hippocampal and cortical networks"
-status: "study-guide"
-references: ["mit-human-brain", "human-object-memory", "openstax-neuroscience"]
+status: "lesson"
+references: ["mit-neuroscience", "human-object-memory"]
 ---
 
 # Hippocampal and cortical networks
 
 ## Learning objective
 
-Relate lesion, imaging, and neural recording evidence to encoding and retrieval.
+Connect spatial and contextual recordings with encoding and retrieval hypotheses.
 
-## Assigned reading
+## Lesson
 
-- 9.13 The Human Brain [\[1\]](#ref-1)
-- A neuronal code for object representation and memory in the human amygdala and hippocampus [\[2\]](#ref-2)
-- Introduction to Behavioral Neuroscience [\[3\]](#ref-3)
+Connect spatial and contextual recordings with encoding and retrieval hypotheses. Compare where an association is observed and where a manipulation tests necessity. [\[1\]](#ref-1)[\[2\]](#ref-2)
 
-## Apply it
+## Practice
 
-Apply the chapter’s learning objective to an example from the reading as part of the [course assessment](../README.md#assessment). Record the evidence you used.
+A neuron fires during one location in a maze. Does that establish that its firing is necessary for navigation?
+
+<details>
+<summary>Check your work</summary>
+
+No. Compare controlled perturbation and behavior with suitable controls. Recording identifies an association with location, not necessity by itself.
+
+</details>
 
 ## References
 
 <!-- references:start -->
 
 <a name="ref-1"></a>
-**[1]** MIT OpenCourseWare, “[9.13 The Human Brain](https://ocw.mit.edu/courses/9-13-the-human-brain-spring-2019/)”, 2019.
+**[1]** MIT OpenCourseWare, “[9.01 Neuroscience Topics and Readings](https://ocw.mit.edu/courses/9-01-introduction-to-neuroscience-fall-2007/pages/readings/)”, 2007.
 
 <a name="ref-2"></a>
 **[2]** R. Cao et al, “[A neuronal code for object representation and memory in the human amygdala and hippocampus](https://doi.org/10.1038/s41467-025-56793-y)”, Nature communications, vol. 16, art. 1510, 2025.
-
-<a name="ref-3"></a>
-**[3]** OpenStax, “[Introduction to Behavioral Neuroscience](https://openstax.org/details/books/introduction-behavioral-neuroscience)”, 2024.
 
 <!-- references:end -->

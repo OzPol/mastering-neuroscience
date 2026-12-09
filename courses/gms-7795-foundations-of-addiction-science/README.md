@@ -7,7 +7,7 @@ diseases: ["addiction"]
 prerequisites: ["gms-6007-fundamentals-of-neuroscience"]
 related: ["gms-6023-molecular-neuroscience-and-neuropharmacology"]
 references: ["uf-neuroscience-handbook", "nida-addiction"]
-modules: ["reward-and-reinforcement", "drug-exposure-and-adaptation", "translation-and-evidence"]
+modules: ["reward-and-reinforcement", "acute-neurotransmitter-effects", "drug-exposure-and-adaptation", "stress-and-relapse", "executive-control-and-decision-making", "translation-and-evidence", "evaluating-prevention-and-treatment"]
 ---
 
 # GMS 7795 — Foundations of Addiction Science
@@ -16,9 +16,9 @@ modules: ["reward-and-reinforcement", "drug-exposure-and-adaptation", "translati
 
 ## Course scope
 
-Analyze the neurobiology of substance use and addiction through reward, stress, executive-control circuits, and translational evidence. [\[1\]](#ref-1)[\[2\]](#ref-2)
+Study how substance exposure alters neurotransmitter systems and how repeated exposure affects reward, stress, and executive-control circuits. The course treats addiction as a chronic relapsing condition and examines mechanistic, clinical, prevention, and policy evidence. Evaluate scientific literature and distinguish neurobiological findings from claims requiring direct evidence in people. [\[1\]](#ref-1)[\[2\]](#ref-2)
 
-**Basis** · Course outline and objectives supplied for the curriculum
+**Basis** · Supplied course description and objectives, organized into lessons with linked readings and original practice.
 
 ## Connections
 
@@ -29,18 +29,23 @@ Analyze the neurobiology of substance use and addiction through reward, stress, 
 
 ## Learning objectives
 
-- Explain interactions among drugs, transmitter systems, adaptation, and behavior.
-- Critique how mechanistic findings inform prevention, treatment research, and policy.
+- Explain acute drug effects, transmitter-system responses, and consequences of chronic exposure. · [Chronic exposure and adaptation](modules/drug-exposure-and-adaptation.md), [Acute neurotransmitter effects](modules/acute-neurotransmitter-effects.md)
+- Relate reward, stress, and executive control to motivated behavior and relapse in experimental and clinical contexts. · [Reward, reinforcement, and salience](modules/reward-and-reinforcement.md), [Stress and relapse](modules/stress-and-relapse.md), [Executive control and decision-making](modules/executive-control-and-decision-making.md)
+- Evaluate how findings inform prevention, treatment research, and policy. · [Translational addiction research](modules/translation-and-evidence.md), [Prevention, treatment, and policy evidence](modules/evaluating-prevention-and-treatment.md)
 
 ## Modules
 
-- [Reward and reinforcement](modules/reward-and-reinforcement.md)
-- [Drug exposure and adaptation](modules/drug-exposure-and-adaptation.md)
-- [Translation and evidence](modules/translation-and-evidence.md)
+- [Reward, reinforcement, and salience](modules/reward-and-reinforcement.md)
+- [Acute neurotransmitter effects](modules/acute-neurotransmitter-effects.md)
+- [Chronic exposure and adaptation](modules/drug-exposure-and-adaptation.md)
+- [Stress and relapse](modules/stress-and-relapse.md)
+- [Executive control and decision-making](modules/executive-control-and-decision-making.md)
+- [Translational addiction research](modules/translation-and-evidence.md)
+- [Prevention, treatment, and policy evidence](modules/evaluating-prevention-and-treatment.md)
 
 ## Assessment
 
-Trace one mechanistic hypothesis from neural evidence to a translational claim and identify missing evidence along the path.
+Trace one evidence chain from a transmitter or circuit observation through behavior to a prevention, clinical, or policy claim. Identify where a translation directly tests the claim and where additional evidence is needed.
 
 ## References
 

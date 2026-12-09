@@ -1,28 +1,35 @@
 ---
-title: "X-ray, CT, PET, SPECT, and ultrasound"
-status: "study-guide"
-references: ["uf-neuroscience-handbook"]
+title: "X-ray and CT attenuation metrics"
+status: "lesson"
+references: ["openstax-medical-imaging"]
 ---
 
-# X-ray, CT, PET, SPECT, and ultrasound
+# X-ray and CT attenuation metrics
 
 ## Learning objective
 
-Compare density, tracer, and acoustic signals and their suitability for a question.
+Relate projection intensities and reconstructed CT values to attenuation.
 
-## Assigned reading
+## Lesson
 
-- Online Biomedical Neuroscience Handbook [\[1\]](#ref-1)
+Relate projection intensities and reconstructed CT values to attenuation. CT numbers express attenuation relative to reference materials rather than a direct measurement of anatomical identity. [\[1\]](#ref-1)
 
-## Apply it
+## Practice
 
-Apply the chapter’s learning objective to an example from the reading as part of the [course assessment](../README.md#assessment). Record the evidence you used.
+Water is assigned about 0 HU and air about −1000 HU. What property is represented by this scale?
+
+<details>
+<summary>Check your work</summary>
+
+Attenuation relative to water, with air as a reference point. Local CT values depend on tissue composition and acquisition and can be altered by artifacts.
+
+</details>
 
 ## References
 
 <!-- references:start -->
 
 <a name="ref-1"></a>
-**[1]** University of Florida Department of Neuroscience, “[Online Biomedical Neuroscience Handbook](https://neuroscience.ufl.edu/programs/online-biomedical-neuroscience-handbook/)”.
+**[1]** OpenStax, “[Anatomy and Physiology 2e, sec. 1.7, “Medical Imaging”](https://openstax.org/books/anatomy-and-physiology-2e/pages/1-7-medical-imaging)”, 2022.
 
 <!-- references:end -->

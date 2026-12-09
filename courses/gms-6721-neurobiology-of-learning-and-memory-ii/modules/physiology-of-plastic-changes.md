@@ -1,24 +1,29 @@
 ---
 title: "Physiology of plastic changes"
-status: "study-guide"
-references: ["mit-neuroscience", "harvard-networks", "openstax-neuroscience"]
+status: "lesson"
+references: ["mit-neuroscience", "harvard-networks"]
 ---
 
 # Physiology of plastic changes
 
 ## Learning objective
 
-Relate LTP, LTD, and synaptic integration to conditions under which learning occurs.
+Differentiate changes in synaptic strength lasting milliseconds from persistent forms.
 
-## Assigned reading
+## Lesson
 
-- 9.01 Neuroscience Topics and Readings [\[1\]](#ref-1)
-- Fundamentals of Neuroscience, Part 2: Neurons and Networks [\[2\]](#ref-2)
-- Introduction to Behavioral Neuroscience [\[3\]](#ref-3)
+Differentiate changes in synaptic strength lasting milliseconds from persistent forms. Select response measures and baselines that make comparisons over time meaningful. [\[1\]](#ref-1)[\[2\]](#ref-2)
 
-## Apply it
+## Practice
 
-Apply the chapter’s learning objective to an example from the reading as part of the [course assessment](../README.md#assessment). Record the evidence you used.
+Two postsynaptic responses are larger after training, but baseline drifting is similar in a control pathway. What does the control imply?
+
+<details>
+<summary>Check your work</summary>
+
+Part of the apparent change may be drift shared across pathways. Compare baseline stability, control response, and the time course of the trained pathway.
+
+</details>
 
 ## References
 
@@ -29,8 +34,5 @@ Apply the chapter’s learning objective to an example from the reading as part 
 
 <a name="ref-2"></a>
 **[2]** Harvard University, “[Fundamentals of Neuroscience, Part 2: Neurons and Networks](https://pll.harvard.edu/course/fundamentals-neuroscience-part-2-neurons-and-networks)”.
-
-<a name="ref-3"></a>
-**[3]** OpenStax, “[Introduction to Behavioral Neuroscience](https://openstax.org/details/books/introduction-behavioral-neuroscience)”, 2024.
 
 <!-- references:end -->

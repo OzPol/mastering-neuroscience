@@ -5,7 +5,7 @@ origin: "original"
 prerequisites: ["sta-6327-theoretical-statistics-ii", "phc-6051-biostatistical-methods-ii"]
 ufPrerequisites: ["sta-6327-theoretical-statistics-ii"]
 references: ["uf-statistics", "stanford-survival", "stanford-learning"]
-modules: ["censoring-and-nonparametric-estimation", "regression-and-proportional-hazards", "design-and-extensions"]
+modules: ["censoring-and-nonparametric-estimation", "risk-sets-and-kaplan-meier-steps", "regression-and-proportional-hazards", "hazard-ratios-and-model-diagnostics", "design-and-extensions", "competing-risks-and-time-horizons"]
 ---
 
 # STA 6177 — Applied Survival Analysis
@@ -31,8 +31,11 @@ Analyze time-to-event outcomes with censoring, then assess how model assumptions
 ## Modules
 
 - [Censoring and nonparametric estimation](modules/censoring-and-nonparametric-estimation.md)
+- [Risk sets and Kaplan–Meier steps](modules/risk-sets-and-kaplan-meier-steps.md)
 - [Regression and proportional hazards](modules/regression-and-proportional-hazards.md)
+- [Hazard ratios and model diagnostics](modules/hazard-ratios-and-model-diagnostics.md)
 - [Design and extensions](modules/design-and-extensions.md)
+- [Competing risks and time horizons](modules/competing-risks-and-time-horizons.md)
 
 ## Assessment
 

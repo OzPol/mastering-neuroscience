@@ -7,7 +7,7 @@ prerequisites: ["gms-6720-neurobiology-of-learning-and-memory-i"]
 ufPrerequisites: ["gms-6720-neurobiology-of-learning-and-memory-i"]
 related: ["gms-6722-physiology-of-synaptic-plasticity"]
 references: ["uf-neuroscience-handbook", "mit-neuroscience", "harvard-networks", "openstax-neuroscience"]
-modules: ["physiology-of-plastic-changes", "molecular-maintenance", "mechanism-and-behavior"]
+modules: ["physiology-of-plastic-changes", "ltp-induction-and-expression", "molecular-maintenance", "early-and-late-plasticity", "memory-consolidation-and-retrieval", "mechanism-and-behavior", "evaluating-plasticity-experiments"]
 ---
 
 # GMS 6721 — Neurobiology of Learning and Memory II
@@ -16,11 +16,9 @@ modules: ["physiology-of-plastic-changes", "molecular-maintenance", "mechanism-a
 
 ## Course scope
 
-Extend memory systems to physiological and molecular mechanisms that support induction, maintenance, and behavioral expression. [\[1\]](#ref-1)[\[2\]](#ref-2)[\[3\]](#ref-3)
+Continue GMS 6720 from systems-level memory to the physiology and molecular processes that support learning and memory. The supplied outline emphasizes LTP and experiments leading to hypotheses about initiation, persistence, and behavioral consequences of plasticity. [\[1\]](#ref-1)[\[2\]](#ref-2)[\[3\]](#ref-3)[\[4\]](#ref-4)
 
-**Open textbook** · Introduction to Behavioral Neuroscience [\[4\]](#ref-4)
-
-**Basis** · Course outline and objectives supplied for the curriculum
+**Basis** · Supplied course description and objectives, organized into lessons with linked readings and original practice.
 
 ## Connections
 
@@ -31,18 +29,22 @@ Extend memory systems to physiological and molecular mechanisms that support ind
 
 ## Learning objectives
 
-- Explain candidate synaptic and molecular mechanisms for learning and memory.
-- Appraise experimental necessity, sufficiency, and alternative mechanisms.
+- Explain physiological and molecular mechanisms of learning and memory, emphasizing LTP. · [Physiology of plastic changes](modules/physiology-of-plastic-changes.md), [LTP induction and expression](modules/ltp-induction-and-expression.md), [Molecular maintenance of plasticity](modules/molecular-maintenance.md)
+- Distinguish initiation, maintenance, and memory phases and appraise experiments supporting proposed mechanisms. · [Early and late phases of plasticity](modules/early-and-late-plasticity.md), [Consolidation and retrieval](modules/memory-consolidation-and-retrieval.md), [Mechanism and behavior](modules/mechanism-and-behavior.md), [Evaluating plasticity experiments](modules/evaluating-plasticity-experiments.md)
 
 ## Modules
 
 - [Physiology of plastic changes](modules/physiology-of-plastic-changes.md)
-- [Molecular maintenance](modules/molecular-maintenance.md)
+- [LTP induction and expression](modules/ltp-induction-and-expression.md)
+- [Molecular maintenance of plasticity](modules/molecular-maintenance.md)
+- [Early and late phases of plasticity](modules/early-and-late-plasticity.md)
+- [Consolidation and retrieval](modules/memory-consolidation-and-retrieval.md)
 - [Mechanism and behavior](modules/mechanism-and-behavior.md)
+- [Evaluating plasticity experiments](modules/evaluating-plasticity-experiments.md)
 
 ## Assessment
 
-Annotate a primary figure and write a falsifiable distinction between competing cellular explanations of a memory result.
+Annotate one experiment for the induction of plasticity and one for persistence. For each, connect molecular intervention, physiological readout, and behavioral relevance and identify a control that distinguishes an alternative explanation.
 
 ## References
 

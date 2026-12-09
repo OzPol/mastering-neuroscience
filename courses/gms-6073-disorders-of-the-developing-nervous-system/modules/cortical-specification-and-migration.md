@@ -1,23 +1,29 @@
 ---
-title: "Cortical specification and migration"
-status: "study-guide"
+title: "Cortical cell numbers, fate, and migration"
+status: "lesson"
 references: ["cortical-lineage", "openstax-development"]
 ---
 
-# Cortical specification and migration
+# Cortical cell numbers, fate, and migration
 
 ## Learning objective
 
-Relate progenitor identity and migration to cortical organization and malformations.
+Distinguish changes in progenitor expansion and type specification from incorrect cortical positioning.
 
-## Assigned reading
+## Lesson
 
-- Lineage-resolved atlas of the developing human cortex [\[1\]](#ref-1)
-- Behavioral Neuroscience, ch. 5, “Key Terms” [\[2\]](#ref-2)
+Distinguish changes in progenitor expansion and type specification from incorrect cortical positioning. These mechanisms can produce overlapping abnormalities in a single anatomical image. [\[1\]](#ref-1)[\[2\]](#ref-2)
 
-## Apply it
+## Practice
 
-Apply the chapter’s learning objective to an example from the reading as part of the [course assessment](../README.md#assessment). Record the evidence you used.
+What combination of markers and time points helps distinguish reduced proliferation from failed migration?
+
+<details>
+<summary>Check your work</summary>
+
+Compare progenitor division and total cell production earlier with identity and final position later. Lineage tracing and positional measurements provide complementary evidence.
+
+</details>
 
 ## References
 

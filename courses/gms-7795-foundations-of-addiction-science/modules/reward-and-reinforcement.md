@@ -1,23 +1,29 @@
 ---
-title: "Reward and reinforcement"
-status: "study-guide"
-references: ["nida-addiction", "mit-neuroscience"]
+title: "Reward, reinforcement, and salience"
+status: "lesson"
+references: ["nida-addiction", "dopamine-timing"]
 ---
 
-# Reward and reinforcement
+# Reward, reinforcement, and salience
 
 ## Learning objective
 
-Describe reward, learning, salience, and reinforcement in relevant neural circuits.
+Distinguish learned action–outcome relationships, cue salience, and the subjective experience of reward.
 
-## Assigned reading
+## Lesson
 
-- Drugs, Brains, and Behavior: Drugs and the Brain [\[1\]](#ref-1)
-- 9.01 Neuroscience Topics and Readings [\[2\]](#ref-2)
+Distinguish learned action–outcome relationships, cue salience, and the subjective experience of reward. Measurements of one may not establish the others. [\[1\]](#ref-1)[\[2\]](#ref-2)
 
-## Apply it
+## Practice
 
-Apply the chapter’s learning objective to an example from the reading as part of the [course assessment](../README.md#assessment). Record the evidence you used.
+A learned cue increases responding even when participants report no increase in pleasure. Which constructs should be separated?
+
+<details>
+<summary>Check your work</summary>
+
+Cue incentive salience, learned responding, and subjective liking are distinguishable. Compare behavioral and reported outcomes separately.
+
+</details>
 
 ## References
 
@@ -27,6 +33,6 @@ Apply the chapter’s learning objective to an example from the reading as part 
 **[1]** National Institute on Drug Abuse, “[Drugs, Brains, and Behavior: Drugs and the Brain](https://nida.nih.gov/publications/drugs-brains-behavior-science-addiction/drugs-brain)”.
 
 <a name="ref-2"></a>
-**[2]** MIT OpenCourseWare, “[9.01 Neuroscience Topics and Readings](https://ocw.mit.edu/courses/9-01-introduction-to-neuroscience-fall-2007/pages/readings/)”, 2007.
+**[2]** A. E. Hamilos et al, “[Dopamine reward transients calibrate movement timing via next-trial updates](https://doi.org/10.1038/s41586-026-11286-w)”, Nature, 2026.
 
 <!-- references:end -->

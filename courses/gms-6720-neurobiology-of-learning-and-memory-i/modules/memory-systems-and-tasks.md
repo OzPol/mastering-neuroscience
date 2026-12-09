@@ -1,24 +1,29 @@
 ---
-title: "Memory systems and tasks"
-status: "study-guide"
-references: ["mit-neuroscience", "mit-human-brain", "openstax-neuroscience"]
+title: "Memory systems and behavioral tasks"
+status: "lesson"
+references: ["mit-neuroscience", "mit-human-brain"]
 ---
 
-# Memory systems and tasks
+# Memory systems and behavioral tasks
 
 ## Learning objective
 
-Distinguish declarative, procedural, and working memory using experimental paradigms.
+Distinguish the information retained, retention interval, and behavioral measure.
 
-## Assigned reading
+## Lesson
 
-- 9.01 Neuroscience Topics and Readings [\[1\]](#ref-1)
-- 9.13 The Human Brain [\[2\]](#ref-2)
-- Introduction to Behavioral Neuroscience [\[3\]](#ref-3)
+Distinguish the information retained, retention interval, and behavioral measure. A task that tests a skill, recognition, or spatial memory can also load attention and motivation. [\[1\]](#ref-1)[\[2\]](#ref-2)
 
-## Apply it
+## Practice
 
-Apply the chapter’s learning objective to an example from the reading as part of the [course assessment](../README.md#assessment). Record the evidence you used.
+Design two outcomes for the same practice session to distinguish episode recall from skill acquisition.
+
+<details>
+<summary>Check your work</summary>
+
+Compare recall of training events with change in performance at the trained movement. Control baseline skill and the time available to acquire it.
+
+</details>
 
 ## References
 
@@ -29,8 +34,5 @@ Apply the chapter’s learning objective to an example from the reading as part 
 
 <a name="ref-2"></a>
 **[2]** MIT OpenCourseWare, “[9.13 The Human Brain](https://ocw.mit.edu/courses/9-13-the-human-brain-spring-2019/)”, 2019.
-
-<a name="ref-3"></a>
-**[3]** OpenStax, “[Introduction to Behavioral Neuroscience](https://openstax.org/details/books/introduction-behavioral-neuroscience)”, 2024.
 
 <!-- references:end -->

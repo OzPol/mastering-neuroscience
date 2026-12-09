@@ -1,32 +1,35 @@
 ---
-title: "AV presentation and future directions"
-status: "study-guide"
-references: ["uf-neuroscience-handbook", "mit-communication"]
+title: "Audiovisual presentation for a non-specialist audience"
+status: "lesson"
+references: ["mit-communication"]
 ---
 
-# AV presentation and future directions
+# Audiovisual presentation for a non-specialist audience
 
 ## Learning objective
 
-Explain key data, preceding work, and open questions to an audience outside the specialty.
+Present one clear message supported by a labeled figure and a concise explanation of prior work, current evidence, and future direction.
 
-## Assigned reading
+## Lesson
 
-- Online Biomedical Neuroscience Handbook [\[1\]](#ref-1)
-- Biological Engineering Communication Kit [\[2\]](#ref-2)
+Present one clear message supported by a labeled figure and a concise explanation of prior work, current evidence, and future direction. [\[1\]](#ref-1)
 
-## Apply it
+## Practice
 
-Apply the chapter’s learning objective to an example from the reading as part of the [course assessment](../README.md#assessment). Record the evidence you used.
+How would you introduce a complex neuroscience figure without assuming the audience understands the axes or model organism?
+
+<details>
+<summary>Check your work</summary>
+
+State the question and preparation, label the outcome and comparison in everyday words, then point to the evidence and limitation.
+
+</details>
 
 ## References
 
 <!-- references:start -->
 
 <a name="ref-1"></a>
-**[1]** University of Florida Department of Neuroscience, “[Online Biomedical Neuroscience Handbook](https://neuroscience.ufl.edu/programs/online-biomedical-neuroscience-handbook/)”.
-
-<a name="ref-2"></a>
-**[2]** MIT Biological Engineering Communication Lab, “[Biological Engineering Communication Kit](https://mitcommlab.mit.edu/be/commkit/)”.
+**[1]** MIT Biological Engineering Communication Lab, “[Biological Engineering Communication Kit](https://mitcommlab.mit.edu/be/commkit/)”.
 
 <!-- references:end -->

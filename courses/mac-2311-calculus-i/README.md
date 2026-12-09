@@ -3,7 +3,7 @@ code: "MAC 2311"
 title: "Calculus I"
 origin: "prerequisite"
 references: ["uf-mathematics", "mit-calculus"]
-modules: ["limits-and-derivatives", "applications-of-derivatives", "integrals-and-accumulation"]
+modules: ["limits-and-derivatives", "continuity-and-differentiability", "applications-of-derivatives", "linearization-and-error", "integrals-and-accumulation", "fundamental-theorem-of-calculus"]
 ---
 
 # MAC 2311 — Calculus I
@@ -24,8 +24,11 @@ Develop derivatives and integrals as tools for describing rates, accumulation, a
 ## Modules
 
 - [Limits and derivatives](modules/limits-and-derivatives.md)
+- [Continuity and differentiability](modules/continuity-and-differentiability.md)
 - [Applications of derivatives](modules/applications-of-derivatives.md)
+- [Linearization and error](modules/linearization-and-error.md)
 - [Integrals and accumulation](modules/integrals-and-accumulation.md)
+- [Fundamental theorem of calculus](modules/fundamental-theorem-of-calculus.md)
 
 ## Assessment
 

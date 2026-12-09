@@ -7,7 +7,7 @@ prerequisites: ["gms-6007-fundamentals-of-neuroscience"]
 ufPrerequisites: ["gms-6007-fundamentals-of-neuroscience"]
 related: ["phy-2054-physics-ii"]
 references: ["uf-neuroscience-handbook", "mit-imaging", "allen-atlas"]
-modules: ["histology-and-labeling", "microscopy-and-signal-formation", "clinical-imaging-physics", "modality-choice"]
+modules: ["history-of-brain-and-spinal-cord-imaging", "histology-and-labeling", "dilution-calculations", "microscopy-and-signal-formation", "clinical-imaging-physics", "image-reconstruction", "sampling-and-resolution", "modality-choice"]
 ---
 
 # GMS 6793 — Neuroimaging I
@@ -16,9 +16,9 @@ modules: ["histology-and-labeling", "microscopy-and-signal-formation", "clinical
 
 ## Course scope
 
-Compare the origins, physical signals, and practical tradeoffs of microscopy, histology, and clinical neuroimaging. [\[1\]](#ref-1)[\[2\]](#ref-2)[\[3\]](#ref-3)
+Follow the historical development of techniques for visualizing brain and spinal cord tissue, from microscopy and histology to research and clinical imaging. The roadmap covers microscope parts, basic staining and immunolabeling calculations, signal generation and collection, reconstruction, suitable specimens and molecular targets, and resolution limits. [\[1\]](#ref-1)[\[2\]](#ref-2)[\[3\]](#ref-3)
 
-**Basis** · Course outline and objectives supplied for the curriculum
+**Basis** · Supplied course description and objectives, organized into lessons with linked readings and original practice.
 
 ## Connections
 
@@ -29,20 +29,24 @@ Compare the origins, physical signals, and practical tradeoffs of microscopy, hi
 
 ## Learning objectives
 
-- Explain how signals are generated, collected, and reconstructed in representative techniques.
-- Select an imaging method by target, scale, specimen, and resolution.
-- Interpret staining calculations and basic optical instrumentation.
+- Explain how early methods addressed brain and spinal cord visualization and identify the limits of modern analogues. · [History of brain and spinal cord imaging](modules/history-of-brain-and-spinal-cord-imaging.md), [Choosing a modality and specimen](modules/modality-choice.md)
+- Calculate basic reagent dilutions and identify microscope and labeling components. · [Histology and immunolabeling](modules/histology-and-labeling.md), [Reagent and dilution calculations](modules/dilution-calculations.md), [Microscope components and signal collection](modules/microscopy-and-signal-formation.md)
+- Trace signal generation, collection, reconstruction, and the effect of resolution across methods. · [Clinical imaging signal generation](modules/clinical-imaging-physics.md), [Image reconstruction](modules/image-reconstruction.md), [Sampling and resolution limits](modules/sampling-and-resolution.md)
 
 ## Modules
 
-- [Histology and labeling](modules/histology-and-labeling.md)
-- [Microscopy and signal formation](modules/microscopy-and-signal-formation.md)
-- [Clinical imaging physics](modules/clinical-imaging-physics.md)
-- [Modality choice](modules/modality-choice.md)
+- [History of brain and spinal cord imaging](modules/history-of-brain-and-spinal-cord-imaging.md)
+- [Histology and immunolabeling](modules/histology-and-labeling.md)
+- [Reagent and dilution calculations](modules/dilution-calculations.md)
+- [Microscope components and signal collection](modules/microscopy-and-signal-formation.md)
+- [Clinical imaging signal generation](modules/clinical-imaging-physics.md)
+- [Image reconstruction](modules/image-reconstruction.md)
+- [Sampling and resolution limits](modules/sampling-and-resolution.md)
+- [Choosing a modality and specimen](modules/modality-choice.md)
 
 ## Assessment
 
-Create a modality selection matrix for cellular anatomy, tract inference, and an in vivo functional question.
+Build a selection matrix for microscopy, histology, and clinical imaging. For each, specify specimen, target, signal, detector, reconstruction, and limitations. Include one reagent calculation and a comparison of methods for brain versus spinal cord visualization.
 
 ## References
 

@@ -1,32 +1,38 @@
 ---
-title: "Clinical and experimental evidence"
-status: "study-guide"
-references: ["uf-neuroscience-handbook", "iasp-pain"]
+title: "Clinical and experimental management evidence"
+status: "lesson"
+references: ["iasp-pain", "harvard-studies"]
 ---
 
-# Clinical and experimental evidence
+# Clinical and experimental management evidence
 
 ## Learning objective
 
-Examine neuropathic, trigeminal, and chronic pain examples and compare evidence on management research.
+Compare physiological, pain, and functional outcomes.
 
-## Assigned reading
+## Lesson
 
-- Online Biomedical Neuroscience Handbook [\[1\]](#ref-1)
-- The revised IASP definition of pain: concepts, challenges, and compromises [\[2\]](#ref-2)
+Compare physiological, pain, and functional outcomes. A mechanism-focused experiment answers a different question from a controlled study of an intervention and lived function. [\[1\]](#ref-1)[\[2\]](#ref-2)
 
-## Apply it
+## Practice
 
-Apply the chapter’s learning objective to an example from the reading as part of the [course assessment](../README.md#assessment). Record the evidence you used.
+An intervention changes an evoked response but leaves daily function unchanged. How should its result be described?
+
+<details>
+<summary>Check your work</summary>
+
+Report the measured physiological effect and the outcome on daily function separately, with uncertainty and duration. Improvement in one does not establish improvement in the other.
+
+</details>
 
 ## References
 
 <!-- references:start -->
 
 <a name="ref-1"></a>
-**[1]** University of Florida Department of Neuroscience, “[Online Biomedical Neuroscience Handbook](https://neuroscience.ufl.edu/programs/online-biomedical-neuroscience-handbook/)”.
+**[1]** S. N. Raja et al, “[The revised IASP definition of pain: concepts, challenges, and compromises](https://pmc.ncbi.nlm.nih.gov/articles/PMC7680716/)”, Pain, vol. 161, pp. 1976–1982, 2020.
 
 <a name="ref-2"></a>
-**[2]** S. N. Raja et al, “[The revised IASP definition of pain: concepts, challenges, and compromises](https://pmc.ncbi.nlm.nih.gov/articles/PMC7680716/)”, Pain, vol. 161, pp. 1976–1982, 2020.
+**[2]** Harvard Catalyst, “[How to Design a Clinical Study](https://catalyst.harvard.edu/courses/ctd/syllabus/)”.
 
 <!-- references:end -->

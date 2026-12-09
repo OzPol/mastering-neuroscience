@@ -1,32 +1,35 @@
 ---
-title: "Reading current neuroscience"
-status: "study-guide"
-references: ["uf-neuroscience-handbook", "mit-brain-statistics"]
+title: "Interpreting emerging findings"
+status: "lesson"
+references: ["microns"]
 ---
 
-# Reading current neuroscience
+# Interpreting emerging findings
 
 ## Learning objective
 
-Extract a question, measurement, result, and limitation from a current paper.
+Read current neuroscience by matching each claim to the technique, organism, and measurement supporting it.
 
-## Assigned reading
+## Lesson
 
-- Online Biomedical Neuroscience Handbook [\[1\]](#ref-1)
-- 9.07 Statistics for Brain and Cognitive Science [\[2\]](#ref-2)
+Read current neuroscience by matching each claim to the technique, organism, and measurement supporting it. A result in a model can constrain a mechanism without resolving how it applies in people. [\[1\]](#ref-1)
 
-## Apply it
+## Practice
 
-Apply the chapter’s learning objective to an example from the reading as part of the [course assessment](../README.md#assessment). Record the evidence you used.
+From the linked visual-cortex study, identify one observation and one causal claim that would require a separate experiment.
+
+<details>
+<summary>Check your work</summary>
+
+Joint recordings and anatomical reconstruction support associations between wiring and responses. Establishing that a connection causes a response would require targeted perturbation or other causal evidence.
+
+</details>
 
 ## References
 
 <!-- references:start -->
 
 <a name="ref-1"></a>
-**[1]** University of Florida Department of Neuroscience, “[Online Biomedical Neuroscience Handbook](https://neuroscience.ufl.edu/programs/online-biomedical-neuroscience-handbook/)”.
-
-<a name="ref-2"></a>
-**[2]** MIT OpenCourseWare, “[9.07 Statistics for Brain and Cognitive Science](https://ocw.mit.edu/courses/9-07-statistics-for-brain-and-cognitive-science-fall-2016/pages/syllabus/)”, 2016.
+**[1]** MICrONS Consortium et al, “[Functional connectomics spanning multiple areas of mouse visual cortex](https://doi.org/10.1038/s41586-025-08790-w)”, 2025.
 
 <!-- references:end -->

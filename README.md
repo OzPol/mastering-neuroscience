@@ -1,5 +1,7 @@
 # Mastering Neuroscience
 
+[Open the Mastering Neuroscience course site](https://ozpol.github.io/mastering-neuroscience/)
+
 An independent neuroscience curriculum that connects molecular and cellular mechanisms to circuits, cognition, disease, and current research. It starts with undergraduate prerequisites and builds toward graduate-level analysis and a portfolio capstone. UF course codes identify the curriculum's academic anchors. The linked syllabi are the study plan for this project.
 
 ## Reading paths

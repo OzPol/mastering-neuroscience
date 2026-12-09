@@ -1,0 +1,604 @@
+{
+  "uf-neuroscience-handbook": {
+    "author": "University of Florida Department of Neuroscience",
+    "year": "",
+    "type": "Program handbook",
+    "url": "https://neuroscience.ufl.edu/programs/online-biomedical-neuroscience-handbook/",
+    "title": "Online Biomedical Neuroscience Handbook"
+  },
+  "uf-neuroscience-syllabi": {
+    "author": "University of Florida Department of Neuroscience",
+    "year": "",
+    "type": "Course syllabi",
+    "url": "https://neuroscience.ufl.edu/current-students/courses-syllabi/",
+    "title": "Neuroscience Courses & Syllabi"
+  },
+  "uf-neurophysiology": {
+    "author": "University of Florida Department of Neuroscience",
+    "year": "2025",
+    "type": "Course syllabus",
+    "url": "https://neuroscience.ufl.edu/wordpress/files/2026/03/GMS-6022-Neurophys-Fall2025-AlvinaMarciante.pdf",
+    "title": "GMS 6022 Principles of Neurophysiology"
+  },
+  "uf-hot-topics": {
+    "author": "University of Florida Department of Neuroscience",
+    "year": "2024",
+    "type": "Course syllabus",
+    "url": "https://neuroscience.ufl.edu/wordpress/files/2024/08/GMS-6029-Hot-Topics-in-Neuroscience-Fall-2024.pdf",
+    "title": "GMS 6029 Hot Topics in Neuroscience"
+  },
+  "uf-research": {
+    "author": "University of Florida Department of Neuroscience",
+    "year": "",
+    "type": "Research index",
+    "url": "https://neuroscience.ufl.edu/research-faculty/graduate-faculty/",
+    "title": "Graduate Faculty Mentors and Research Areas"
+  },
+  "uf-biology": {
+    "author": "University of Florida",
+    "year": "",
+    "type": "Undergraduate catalog",
+    "url": "https://catalog.ufl.edu/UGRD/colleges-schools/UGLAS/BIO_BA_UFO/",
+    "title": "Biology UF Online"
+  },
+  "uf-chemistry": {
+    "author": "University of Florida",
+    "year": "",
+    "type": "Undergraduate catalog",
+    "url": "https://catalog.ufl.edu/UGRD/courses/chemistry/",
+    "title": "Chemistry Courses"
+  },
+  "uf-biochemistry": {
+    "author": "University of Florida",
+    "year": "",
+    "type": "Undergraduate catalog",
+    "url": "https://catalog.ufl.edu/UGRD/courses/biochemistry-and-molecular-biology/",
+    "title": "Biochemistry and Molecular Biology Courses"
+  },
+  "uf-physiology": {
+    "author": "University of Florida",
+    "year": "",
+    "type": "Undergraduate catalog",
+    "url": "https://catalog.ufl.edu/UGRD/colleges-schools/UGHHU/APK_BSAP/",
+    "title": "Applied Physiology and Kinesiology"
+  },
+  "uf-clinical-psychology": {
+    "author": "University of Florida",
+    "year": "",
+    "type": "Undergraduate catalog",
+    "url": "https://catalog.ufl.edu/UGRD/courses/clinical_and_health_psychology/",
+    "title": "Clinical and Health Psychology Courses"
+  },
+  "uf-statistics-undergrad": {
+    "author": "University of Florida",
+    "year": "",
+    "type": "Undergraduate catalog",
+    "url": "https://catalog.ufl.edu/UGRD/courses/statistics/",
+    "title": "Undergraduate Statistics Courses"
+  },
+  "uf-mathematics": {
+    "author": "University of Florida",
+    "year": "",
+    "type": "Undergraduate catalog",
+    "url": "https://catalog.ufl.edu/UGRD/courses/mathematics/",
+    "title": "Mathematics Courses"
+  },
+  "uf-physics": {
+    "author": "University of Florida",
+    "year": "",
+    "type": "Undergraduate catalog",
+    "url": "https://catalog.ufl.edu/UGRD/courses/physics/",
+    "title": "Physics Courses"
+  },
+  "uf-ai": {
+    "author": "University of Florida",
+    "year": "",
+    "type": "Undergraduate catalog",
+    "url": "https://catalog.ufl.edu/UGRD/courses/AI/",
+    "title": "Artificial Intelligence Courses"
+  },
+  "uf-ai-neuroscience": {
+    "author": "University of Florida",
+    "year": "2025",
+    "type": "Course syllabus",
+    "url": "https://phhp.ufl.edu/wordpress/files/2025/01/PHC4796C_Syllabus_2025-edition-1.pdf",
+    "title": "PHC 4796C Artificial Intelligence in Psychological and Brain Sciences"
+  },
+  "uf-medical-sciences": {
+    "author": "University of Florida",
+    "year": "",
+    "type": "Graduate catalog",
+    "url": "https://gradcatalog.ufl.edu/graduate/colleges-departments/medicine/interdisciplinary-departments/medical/",
+    "title": "Medical Sciences"
+  },
+  "uf-biostatistics": {
+    "author": "University of Florida",
+    "year": "",
+    "type": "Graduate catalog",
+    "url": "https://gradcatalog.ufl.edu/graduate/courses-az/biostatistics/",
+    "title": "Biostatistics Courses"
+  },
+  "uf-statistics": {
+    "author": "University of Florida",
+    "year": "",
+    "type": "Graduate catalog",
+    "url": "https://gradcatalog.ufl.edu/graduate/courses-az/statistics/",
+    "title": "Graduate Statistics Courses"
+  },
+  "uf-biomedical-engineering": {
+    "author": "University of Florida",
+    "year": "",
+    "type": "Graduate catalog",
+    "url": "https://gradcatalog.ufl.edu/graduate/courses-az/biomedical_engineering/",
+    "title": "Biomedical Engineering Courses"
+  },
+  "mit-biology": {
+    "author": "MIT OpenCourseWare",
+    "year": "2018",
+    "type": "Open course",
+    "url": "https://ocw.mit.edu/courses/7-016-introductory-biology-fall-2018/",
+    "title": "7.016 Introductory Biology"
+  },
+  "mit-biology-lab": {
+    "author": "MIT OpenCourseWare",
+    "year": "2025",
+    "type": "Open course",
+    "url": "https://ocw.mit.edu/courses/7-002-fundamentals-of-experimental-molecular-biology-spring-2025/pages/syllabus/",
+    "title": "7.002 Fundamentals of Experimental Molecular Biology"
+  },
+  "mit-genetics": {
+    "author": "MIT OpenCourseWare",
+    "year": "2004",
+    "type": "Open course",
+    "url": "https://ocw.mit.edu/courses/7-03-genetics-fall-2004/",
+    "title": "7.03 Genetics"
+  },
+  "mit-cell": {
+    "author": "MIT Open Learning",
+    "year": "2024",
+    "type": "Course outline",
+    "url": "https://openlearning.mit.edu/courses-programs/mitx-courses/cell-biology-cell-cell-interactions",
+    "title": "Cell Biology: Cell-Cell Interactions"
+  },
+  "mit-biochemistry": {
+    "author": "MIT OpenCourseWare",
+    "year": "2020",
+    "type": "Open course",
+    "url": "https://ocw.mit.edu/courses/7-05-general-biochemistry-spring-2020/",
+    "title": "7.05 General Biochemistry"
+  },
+  "mit-molecular": {
+    "author": "MIT OpenCourseWare",
+    "year": "",
+    "type": "Open course",
+    "url": "https://ocw.mit.edu/courses/res-7-008-7-28x-molecular-biology/",
+    "title": "7.28x Molecular Biology"
+  },
+  "mit-immunology": {
+    "author": "MIT Department of Biology",
+    "year": "",
+    "type": "Course outline",
+    "url": "https://web.mit.edu/7.23/",
+    "title": "7.23 General Immunology"
+  },
+  "mit-human-disease": {
+    "author": "MIT Course Catalog",
+    "year": "",
+    "type": "Course outline",
+    "url": "https://catalog.mit.edu/subjects/7/",
+    "title": "Biology Subjects, Including 7.27 Principles of Human Disease and Aging"
+  },
+  "mit-chemistry": {
+    "author": "MIT OpenCourseWare",
+    "year": "2014",
+    "type": "Open course",
+    "url": "https://ocw.mit.edu/courses/5-111sc-principles-of-chemical-science-fall-2014/",
+    "title": "5.111SC Principles of Chemical Science"
+  },
+  "mit-chemistry-lab": {
+    "author": "MIT OpenCourseWare",
+    "year": "2019",
+    "type": "Open course",
+    "url": "https://ocw.mit.edu/courses/5-310-laboratory-chemistry-fall-2019/",
+    "title": "5.310 Laboratory Chemistry"
+  },
+  "mit-organic-one": {
+    "author": "MIT OpenCourseWare",
+    "year": "2005",
+    "type": "Open course",
+    "url": "https://ocw.mit.edu/courses/5-12-organic-chemistry-i-spring-2005/",
+    "title": "5.12 Organic Chemistry I"
+  },
+  "mit-organic-two": {
+    "author": "MIT OpenCourseWare",
+    "year": "2006",
+    "type": "Open course",
+    "url": "https://ocw.mit.edu/courses/5-13-organic-chemistry-ii-fall-2006/",
+    "title": "5.13 Organic Chemistry II"
+  },
+  "openstax-anatomy": {
+    "author": "OpenStax",
+    "year": "",
+    "type": "Open textbook",
+    "url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+    "title": "Anatomy and Physiology 2e"
+  },
+  "mit-calculus": {
+    "author": "MIT OpenCourseWare",
+    "year": "2010",
+    "type": "Open course",
+    "url": "https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/",
+    "title": "18.01SC Single Variable Calculus"
+  },
+  "mit-calculus-multi": {
+    "author": "MIT OpenCourseWare",
+    "year": "2010",
+    "type": "Open course",
+    "url": "https://ocw.mit.edu/courses/18-02sc-multivariable-calculus-fall-2010/",
+    "title": "18.02SC Multivariable Calculus"
+  },
+  "mit-linear-algebra": {
+    "author": "MIT OpenCourseWare",
+    "year": "2011",
+    "type": "Open course",
+    "url": "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/",
+    "title": "18.06SC Linear Algebra"
+  },
+  "mit-ode": {
+    "author": "MIT OpenCourseWare",
+    "year": "2011",
+    "type": "Open course",
+    "url": "https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/",
+    "title": "18.03SC Differential Equations"
+  },
+  "mit-probability": {
+    "author": "MIT OpenCourseWare",
+    "year": "2022",
+    "type": "Open course",
+    "url": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+    "title": "18.05 Introduction to Probability and Statistics"
+  },
+  "mit-statistics": {
+    "author": "MIT OpenCourseWare",
+    "year": "2016",
+    "type": "Open course",
+    "url": "https://ocw.mit.edu/courses/18-650-statistics-for-applications-fall-2016/",
+    "title": "18.650 Statistics for Applications"
+  },
+  "stanford-learning": {
+    "author": "G. James, D. Witten, T. Hastie, R. Tibshirani, and J. Taylor",
+    "year": "2023",
+    "type": "Open textbook and labs",
+    "url": "https://www.statlearning.com/",
+    "title": "An Introduction to Statistical Learning with Applications in Python"
+  },
+  "stanford-survival": {
+    "author": "Stanford University",
+    "year": "",
+    "type": "Course outline",
+    "url": "https://bulletin.stanford.edu/courses/stats-331",
+    "title": "STATS 331 Survival Analysis"
+  },
+  "mit-mechanics": {
+    "author": "MIT OpenCourseWare",
+    "year": "2016",
+    "type": "Open course",
+    "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/",
+    "title": "8.01SC Classical Mechanics"
+  },
+  "mit-electromagnetism": {
+    "author": "MIT OpenCourseWare",
+    "year": "2007",
+    "type": "Open course",
+    "url": "https://ocw.mit.edu/courses/8-02-physics-ii-electricity-and-magnetism-spring-2007/",
+    "title": "8.02 Physics II: Electricity and Magnetism"
+  },
+  "mit-psychology": {
+    "author": "MIT OpenCourseWare",
+    "year": "2011",
+    "type": "Open course",
+    "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/",
+    "title": "9.00SC Introduction to Psychology"
+  },
+  "mit-neuroscience": {
+    "author": "MIT OpenCourseWare",
+    "year": "2007",
+    "type": "Open course",
+    "url": "https://ocw.mit.edu/courses/9-01-introduction-to-neuroscience-fall-2007/pages/readings/",
+    "title": "9.01 Neuroscience Topics and Readings"
+  },
+  "mit-human-brain": {
+    "author": "MIT OpenCourseWare",
+    "year": "2019",
+    "type": "Open course",
+    "url": "https://ocw.mit.edu/courses/9-13-the-human-brain-spring-2019/",
+    "title": "9.13 The Human Brain"
+  },
+  "mit-brain-structure": {
+    "author": "MIT OpenCourseWare",
+    "year": "2014",
+    "type": "Open course",
+    "url": "https://ocw.mit.edu/courses/9-14-brain-structure-and-its-origins-spring-2014/",
+    "title": "9.14 Brain Structure and Its Origins"
+  },
+  "mit-neural-computation": {
+    "author": "MIT OpenCourseWare",
+    "year": "2018",
+    "type": "Open course",
+    "url": "https://ocw.mit.edu/courses/9-40-introduction-to-neural-computation-spring-2018/pages/syllabus/",
+    "title": "9.40 Introduction to Neural Computation"
+  },
+  "mit-computational-neuroscience": {
+    "author": "MIT OpenCourseWare",
+    "year": "2004",
+    "type": "Open course",
+    "url": "https://ocw.mit.edu/courses/9-29j-introduction-to-computational-neuroscience-spring-2004/pages/syllabus/",
+    "title": "9.29J Introduction to Computational Neuroscience"
+  },
+  "mit-brain-statistics": {
+    "author": "MIT OpenCourseWare",
+    "year": "2016",
+    "type": "Open course",
+    "url": "https://ocw.mit.edu/courses/9-07-statistics-for-brain-and-cognitive-science-fall-2016/pages/syllabus/",
+    "title": "9.07 Statistics for Brain and Cognitive Science"
+  },
+  "mit-pharmacology": {
+    "author": "MIT OpenCourseWare",
+    "year": "2005",
+    "type": "Open course",
+    "url": "https://ocw.mit.edu/courses/hst-151-principles-of-pharmacology-spring-2005/",
+    "title": "HST.151 Principles of Pharmacology"
+  },
+  "mit-imaging": {
+    "author": "MIT OpenCourseWare",
+    "year": "2008",
+    "type": "Open course",
+    "url": "https://ocw.mit.edu/courses/hst-583-functional-magnetic-resonance-imaging-data-acquisition-and-analysis-fall-2008/",
+    "title": "HST.583 Functional Magnetic Resonance Imaging"
+  },
+  "mit-communication": {
+    "author": "MIT Biological Engineering Communication Lab",
+    "year": "",
+    "type": "Writing guides",
+    "url": "https://mitcommlab.mit.edu/be/commkit/",
+    "title": "Biological Engineering Communication Kit"
+  },
+  "harvard-neuron": {
+    "author": "Harvard University",
+    "year": "",
+    "type": "Public course outline",
+    "url": "https://pll.harvard.edu/course/fundamentals-neuroscience-part-1-electrical-properties-neuron",
+    "title": "Fundamentals of Neuroscience, Part 1: The Electrical Properties of the Neuron"
+  },
+  "harvard-networks": {
+    "author": "Harvard University",
+    "year": "",
+    "type": "Public course outline",
+    "url": "https://pll.harvard.edu/course/fundamentals-neuroscience-part-2-neurons-and-networks",
+    "title": "Fundamentals of Neuroscience, Part 2: Neurons and Networks"
+  },
+  "harvard-studies": {
+    "author": "Harvard Catalyst",
+    "year": "",
+    "type": "Public course syllabus",
+    "url": "https://catalyst.harvard.edu/courses/ctd/syllabus/",
+    "title": "How to Design a Clinical Study"
+  },
+  "allen-atlas": {
+    "author": "Allen Institute for Brain Science",
+    "year": "",
+    "type": "Reference atlas",
+    "url": "https://brain-map.org/support/documentation/adult-mouse-brain-reference-atlas",
+    "title": "Adult Mouse Brain Reference Atlas"
+  },
+  "allen-aging": {
+    "author": "Allen Institute for Brain Science",
+    "year": "2025",
+    "type": "Dataset",
+    "url": "https://brain-map.org/our-research/cell-type-taxonomies/aging-mouse-brain-taxonomy",
+    "title": "Aging Mouse Brain Taxonomy"
+  },
+  "nida-addiction": {
+    "author": "National Institute on Drug Abuse",
+    "year": "",
+    "type": "Research primer",
+    "url": "https://nida.nih.gov/publications/drugs-brains-behavior-science-addiction/drugs-brain",
+    "title": "Drugs, Brains, and Behavior: Drugs and the Brain"
+  },
+  "iasp-pain": {
+    "author": "S. N. Raja et al.",
+    "title": "The revised IASP definition of pain: concepts, challenges, and compromises",
+    "year": "2020",
+    "type": "Open research article",
+    "publication": "Pain",
+    "volume": "161",
+    "pages": "1976–1982",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7680716/"
+  },
+  "openneuro": {
+    "author": "OpenNeuro",
+    "year": "",
+    "type": "Open data archive",
+    "url": "https://openneuro.org/",
+    "title": "OpenNeuro"
+  },
+  "microns": {
+    "author": "MICrONS Consortium et al.",
+    "year": "2025",
+    "type": "Primary research",
+    "url": "https://doi.org/10.1038/s41586-025-08790-w",
+    "title": "Functional connectomics spanning multiple areas of mouse visual cortex"
+  },
+  "cortical-lineage": {
+    "author": "M. G. Keefe et al.",
+    "year": "2025",
+    "type": "Primary research",
+    "url": "https://doi.org/10.1038/s41586-025-09033-8",
+    "title": "Lineage-resolved atlas of the developing human cortex",
+    "publication": "Nature",
+    "volume": "647",
+    "pages": "194–202"
+  },
+  "human-object-memory": {
+    "author": "R. Cao et al.",
+    "year": "2025",
+    "type": "Primary research",
+    "url": "https://doi.org/10.1038/s41467-025-56793-y",
+    "title": "A neuronal code for object representation and memory in the human amygdala and hippocampus",
+    "publication": "Nature communications",
+    "volume": "16",
+    "article": "1510"
+  },
+  "cortical-interoception": {
+    "author": "O. Rafael et al.",
+    "year": "2026",
+    "type": "Primary research",
+    "url": "https://doi.org/10.1038/s41586-026-11340-7",
+    "title": "A cortical basis for perception of internal gut sensations",
+    "publication": "Nature"
+  },
+  "dopamine-timing": {
+    "author": "A. E. Hamilos et al.",
+    "year": "2026",
+    "type": "Primary research",
+    "url": "https://doi.org/10.1038/s41586-026-11286-w",
+    "title": "Dopamine reward transients calibrate movement timing via next-trial updates",
+    "publication": "Nature"
+  },
+  "lifespan-pfc": {
+    "author": "H. Yang et al.",
+    "year": "2026",
+    "type": "Primary research",
+    "url": "https://doi.org/10.1038/s41586-026-10271-7",
+    "title": "Lifespan single-cell transcriptomic atlas of the human prefrontal cortex",
+    "publication": "Nature",
+    "volume": "657",
+    "pages": "1003–1015"
+  },
+  "astrocyte-plasticity": {
+    "author": "A. Fernández-Rodrigo et al.",
+    "year": "2026",
+    "type": "Primary research",
+    "url": "https://doi.org/10.1038/s41467-026-77319-0",
+    "title": "Astrocytic PI3Kα controls synaptic plasticity and cognitive function via serine metabolism",
+    "publication": "Nature communications",
+    "volume": "17"
+  },
+  "meningeal-t-cells": {
+    "author": "A. Fleming et al.",
+    "year": "2026",
+    "type": "Primary research",
+    "url": "https://doi.org/10.1038/s41593-026-02428-4",
+    "title": "Intestinal infections establish antigen-specific, long-lived memory CD4+ T cells in the brain and meninges",
+    "publication": "Nature neuroscience",
+    "volume": "29",
+    "pages": "2741–2752"
+  },
+  "sensory-scenes": {
+    "author": "P. Marcos-Manchón et al.",
+    "year": "2026",
+    "type": "Primary research",
+    "url": "https://doi.org/10.1038/s42003-026-10169-0",
+    "title": "Shared representations in brains and models reveal a two-route cortical organization during scene perception",
+    "publication": "Communications biology",
+    "volume": "9"
+  },
+  "openstax-python": {
+    "author": "OpenStax",
+    "year": "2024",
+    "type": "Textbook section",
+    "url": "https://openstax.org/books/introduction-python-programming/pages/1-1-background",
+    "title": "Python Programming, sec. 1.1, “Background”"
+  },
+  "openstax-neuroscience": {
+    "author": "OpenStax",
+    "year": "2024",
+    "type": "Open textbook",
+    "url": "https://openstax.org/details/books/introduction-behavioral-neuroscience",
+    "title": "Introduction to Behavioral Neuroscience"
+  },
+  "openstax-neural-cells": {
+    "author": "OpenStax",
+    "year": "2024",
+    "type": "Textbook section",
+    "url": "https://openstax.org/books/introduction-behavioral-neuroscience/pages/1-1-building-a-nervous-system",
+    "title": "Behavioral Neuroscience, sec. 1.1, “Building a Nervous System”"
+  },
+  "openstax-neural-communication": {
+    "author": "OpenStax",
+    "year": "2024",
+    "type": "Textbook section",
+    "url": "https://openstax.org/books/introduction-behavioral-neuroscience/pages/2-1-neural-communication",
+    "title": "Behavioral Neuroscience, sec. 2.1, “Neural Communication”"
+  },
+  "openstax-neural-circuits": {
+    "author": "OpenStax",
+    "year": "2024",
+    "type": "Textbook section",
+    "url": "https://openstax.org/books/introduction-behavioral-neuroscience/pages/2-2-neural-circuits",
+    "title": "Behavioral Neuroscience, sec. 2.2, “Neural Circuits”"
+  },
+  "openstax-bioelectricity": {
+    "author": "OpenStax",
+    "year": "2024",
+    "type": "Textbook section",
+    "url": "https://openstax.org/books/introduction-behavioral-neuroscience/pages/2-3-principles-of-bioelectricity",
+    "title": "Behavioral Neuroscience, sec. 2.3, “Principles of Bioelectricity”"
+  },
+  "openstax-neural-signaling": {
+    "author": "OpenStax",
+    "year": "2024",
+    "type": "Textbook section",
+    "url": "https://openstax.org/books/introduction-behavioral-neuroscience/pages/2-4-mechanisms-of-neural-signaling",
+    "title": "Behavioral Neuroscience, sec. 2.4, “Mechanisms of Neural Signaling”"
+  },
+  "openstax-development": {
+    "author": "OpenStax",
+    "year": "2024",
+    "type": "Textbook section",
+    "url": "https://openstax.org/books/introduction-behavioral-neuroscience/pages/5-key-terms",
+    "title": "Behavioral Neuroscience, ch. 5, “Key Terms”"
+  },
+  "openstax-synapses": {
+    "author": "OpenStax",
+    "year": "2022",
+    "type": "Textbook section",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-5-communication-between-neurons",
+    "title": "Anatomy and Physiology 2e, sec. 12.5, “Communication Between Neurons”"
+  },
+  "openstax-biology": {
+    "author": "OpenStax",
+    "year": "",
+    "type": "Open textbook",
+    "url": "https://openstax.org/details/books/biology-2e",
+    "title": "Biology 2e"
+  },
+  "openstax-chemistry": {
+    "author": "OpenStax",
+    "year": "",
+    "type": "Open textbook",
+    "url": "https://openstax.org/details/books/chemistry-2e",
+    "title": "Chemistry 2e"
+  },
+  "openstax-psychology": {
+    "author": "OpenStax",
+    "year": "",
+    "type": "Open textbook",
+    "url": "https://openstax.org/details/books/psychology-2e",
+    "title": "Psychology 2e"
+  },
+  "openstax-statistics": {
+    "author": "OpenStax",
+    "year": "",
+    "type": "Open textbook",
+    "url": "https://openstax.org/details/books/introductory-statistics-2e",
+    "title": "Introductory Statistics 2e"
+  },
+  "openstax-physics": {
+    "author": "OpenStax",
+    "year": "",
+    "type": "Open textbook",
+    "url": "https://openstax.org/details/books/college-physics-2e",
+    "title": "College Physics 2e"
+  }
+}

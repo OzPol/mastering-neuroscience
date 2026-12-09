@@ -165,6 +165,7 @@ This index connects the curriculum to catalog records, OpenStax textbooks and se
 | [Aberrant cerebellar Purkinje cell function repaired in vivo by fusion with infiltrating bone marrow-derived cells](https://pmc.ncbi.nlm.nih.gov/articles/PMC5954067/) | K. Kemp et al. | Primary research |
 | [Cell fusion in the brain: two cells forward, one cell back](https://pmc.ncbi.nlm.nih.gov/articles/PMC4201757/) | K. Kemp, A. Wilkins, and N. Scolding | Review |
 | [Lineage-resolved atlas of the developing human cortex](https://doi.org/10.1038/s41586-025-09033-8) | M. G. Keefe et al. | Primary research |
+| [Malfunctioning CD106-positive, short-term hematopoietic stem cells trigger diabetic neuropathy in mice by cell fusion](https://doi.org/10.1038/s42003-021-02082-5) | M. Katagi et al. | Primary research |
 | [Functional connectomics spanning multiple areas of mouse visual cortex](https://doi.org/10.1038/s41586-025-08790-w) | MICrONS Consortium et al. | Primary research |
 | [Biological Engineering Communication Kit](https://mitcommlab.mit.edu/be/commkit/) | MIT Biological Engineering Communication Lab | Writing guides |
 | [Biology Subjects, Including 7.27 Principles of Human Disease and Aging](https://catalog.mit.edu/subjects/7/) | MIT Course Catalog | Course outline |
@@ -200,6 +201,7 @@ This index connects the curriculum to catalog records, OpenStax textbooks and se
 | [Drugs, Brains, and Behavior: Drugs and the Brain](https://nida.nih.gov/publications/drugs-brains-behavior-science-addiction/drugs-brain) | National Institute on Drug Abuse | Research primer |
 | [Introduction to Fluorescence Microscopy](https://www.microscopyu.com/techniques/fluorescence/introduction-to-fluorescence-microscopy) | Nikon MicroscopyU | Technical reference |
 | [A cortical basis for perception of internal gut sensations](https://doi.org/10.1038/s41586-026-11340-7) | O. Rafael et al. | Primary research |
+| [Binucleated and Multinucleated Neurons are Formed by Fusion](https://doi.org/10.1007/s10517-021-05261-w) | O. S. Sotnikov | Primary research |
 | [OpenNeuro](https://openneuro.org/) | OpenNeuro | Open data archive |
 | [Anatomy and Physiology 2e](https://openstax.org/details/books/anatomy-and-physiology-2e) | OpenStax | Open textbook |
 | [Anatomy and Physiology 2e, sec. 1.7, “Medical Imaging”](https://openstax.org/books/anatomy-and-physiology-2e/pages/1-7-medical-imaging) | OpenStax | Textbook section |
@@ -224,6 +226,7 @@ This index connects the curriculum to catalog records, OpenStax textbooks and se
 | [SARS-CoV-2 infection and viral fusogens cause neuronal and glial fusion that compromises neuronal activity](https://doi.org/10.1126/sciadv.adg2248) | R. Martínez-Mármol et al. | Primary research |
 | [The revised IASP definition of pain: concepts, challenges, and compromises](https://pmc.ncbi.nlm.nih.gov/articles/PMC7680716/) | S. N. Raja et al. | Open research article |
 | [STATS 331 Survival Analysis](https://bulletin.stanford.edu/courses/stats-331) | Stanford University | Course outline |
+| [Neuronal-Hematopoietic Cell Fusion in Diabetic Neuropathy](https://pmc.ncbi.nlm.nih.gov/articles/PMC10108719/) | T. Terashima, M. Katagi, and N. Ohashi | Review |
 | [Applied Physiology and Kinesiology](https://catalog.ufl.edu/UGRD/colleges-schools/UGHHU/APK_BSAP/) | University of Florida | Undergraduate catalog |
 | [Artificial Intelligence Courses](https://catalog.ufl.edu/UGRD/courses/AI/) | University of Florida | Undergraduate catalog |
 | [Biochemistry and Molecular Biology Courses](https://catalog.ufl.edu/UGRD/courses/biochemistry-and-molecular-biology/) | University of Florida | Undergraduate catalog |

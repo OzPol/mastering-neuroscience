@@ -700,5 +700,35 @@
     "year": "2026",
     "publication": "Molecular Medicine",
     "type": "Primary research"
+  },
+  "sotnikov-2021-neuronal-fusion": {
+    "author": "O. S. Sotnikov",
+    "title": "Binucleated and Multinucleated Neurons are Formed by Fusion",
+    "url": "https://doi.org/10.1007/s10517-021-05261-w",
+    "year": "2021",
+    "publication": "Bulletin of Experimental Biology and Medicine",
+    "volume": "171",
+    "type": "Primary research",
+    "pages": "508–512"
+  },
+  "katagi-2021-diabetic-neuronal-fusion": {
+    "author": "M. Katagi et al.",
+    "title": "Malfunctioning CD106-positive, short-term hematopoietic stem cells trigger diabetic neuropathy in mice by cell fusion",
+    "url": "https://doi.org/10.1038/s42003-021-02082-5",
+    "year": "2021",
+    "publication": "Communications Biology",
+    "volume": "4",
+    "type": "Primary research",
+    "article": "575"
+  },
+  "terashima-2023-neuronal-fusion": {
+    "author": "T. Terashima, M. Katagi, and N. Ohashi",
+    "title": "Neuronal-Hematopoietic Cell Fusion in Diabetic Neuropathy",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10108719/",
+    "year": "2023",
+    "publication": "Stem Cells Translational Medicine",
+    "volume": "12",
+    "type": "Review",
+    "pages": "215–220"
   }
 }

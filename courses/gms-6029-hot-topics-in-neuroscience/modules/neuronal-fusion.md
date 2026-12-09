@@ -1,7 +1,7 @@
 ---
 title: "Neuronal Fusion"
 status: "lesson"
-references: ["kemp-2014-neuronal-fusion", "human-purkinje-donor-cells", "kemp-2018-purkinje-function", "bueno-2022-binucleation", "martinez-marmol-2023-neural-fusion", "meyer-2026-purkinje-fusion"]
+references: ["kemp-2014-neuronal-fusion", "human-purkinje-donor-cells", "kemp-2018-purkinje-function", "bueno-2022-binucleation", "martinez-marmol-2023-neural-fusion", "meyer-2026-purkinje-fusion", "sotnikov-2021-neuronal-fusion", "katagi-2021-diabetic-neuronal-fusion", "terashima-2023-neuronal-fusion"]
 ---
 
 # Neuronal Fusion
@@ -32,6 +32,12 @@ A human postmortem study found donor-associated chromosomes in some Purkinje neu
 A marker in a cell, a shared cytoplasm with distinct nuclear origins, persistence of donor expression, and a change in firing answer progressively different questions. Time-resolved observations and independent lineage markers strengthen the case for fusion. Electrophysiology or behavioral comparisons are needed to test consequences. For example, an observation that donor expression persists does not measure whether the same cells preserve circuit function. [\[2\]](#ref-2)[\[3\]](#ref-3)[\[4\]](#ref-4)[\[6\]](#ref-6)
 
 Whole-cell fusion is the focus of this chapter. Mechanisms that join separated sections of an axon, release vesicles at a synapse, or transfer a fluorescent marker address other processes. Use terms for these processes separately during literature screening.
+
+## Additional models and findings
+
+- **Live-cell observations in invertebrate neurons.** Sotnikov reported video and ultrastructural observations of multinucleated neurons in experimental preparations. Compare the recording and preparation with what is needed to establish spontaneous fusion in an intact mammalian brain. [\[7\]](#ref-7)
+- **A mouse model of peripheral neuropathy.** Katagi and colleagues linked a marrow-derived cell population to fusion and neuronal dysfunction in a diabetic neuropathy model. This provides an example in a different tissue and disease context from the Purkinje studies. [\[8\]](#ref-8)
+- **Evidence across diabetic-neuropathy studies.** Terashima, Katagi, and Ohashi review the neuronal–hematopoietic fusion hypothesis and its implications for the studied models. Trace each causal claim back to the relevant primary experiment. [\[9\]](#ref-9)
 
 ## Follow the recent literature
 
@@ -71,5 +77,14 @@ The 2018 study provides a functional comparison involving firing and morphology.
 
 <a name="ref-6"></a>
 **[6]** E. Meyer et al, “[Stable fusion of bone marrow-derived cells with Purkinje neurons enables long-term nuclear integration](https://doi.org/10.1186/s10020-026-01685-0)”, Molecular Medicine, 2026.
+
+<a name="ref-7"></a>
+**[7]** O. S. Sotnikov, “[Binucleated and Multinucleated Neurons are Formed by Fusion](https://doi.org/10.1007/s10517-021-05261-w)”, Bulletin of Experimental Biology and Medicine, vol. 171, pp. 508–512, 2021.
+
+<a name="ref-8"></a>
+**[8]** M. Katagi et al, “[Malfunctioning CD106-positive, short-term hematopoietic stem cells trigger diabetic neuropathy in mice by cell fusion](https://doi.org/10.1038/s42003-021-02082-5)”, Communications Biology, vol. 4, art. 575, 2021.
+
+<a name="ref-9"></a>
+**[9]** T. Terashima, M. Katagi, and N. Ohashi, “[Neuronal-Hematopoietic Cell Fusion in Diabetic Neuropathy](https://pmc.ncbi.nlm.nih.gov/articles/PMC10108719/)”, Stem Cells Translational Medicine, vol. 12, pp. 215–220, 2023.
 
 <!-- references:end -->

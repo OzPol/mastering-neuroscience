@@ -4,7 +4,7 @@ title: "Physics II"
 origin: "prerequisite"
 prerequisites: ["phy-2053-physics-i"]
 references: ["uf-physics", "mit-electromagnetism", "openstax-physics"]
-modules: ["electric-fields-and-circuits", "magnetic-fields-and-induction", "optics-and-resolution"]
+modules: ["electric-fields-and-circuits", "capacitors-and-transient-circuits", "magnetic-fields-and-induction", "induced-voltages-and-field-geometry", "optics-and-resolution", "optical-contrast-and-resolving-power"]
 ---
 
 # PHY 2054 — Physics II
@@ -31,8 +31,11 @@ Connect electricity, circuits, magnetism, and optics to bioelectric signals and 
 ## Modules
 
 - [Electric fields and circuits](modules/electric-fields-and-circuits.md)
+- [Capacitors and transient circuits](modules/capacitors-and-transient-circuits.md)
 - [Magnetic fields and induction](modules/magnetic-fields-and-induction.md)
+- [Induced voltages and field geometry](modules/induced-voltages-and-field-geometry.md)
 - [Optics and resolution](modules/optics-and-resolution.md)
+- [Optical contrast and resolving power](modules/optical-contrast-and-resolving-power.md)
 
 ## Assessment
 

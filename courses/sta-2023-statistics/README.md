@@ -3,7 +3,7 @@ code: "STA 2023"
 title: "Statistics"
 origin: "original"
 references: ["uf-statistics-undergrad", "mit-probability", "openstax-statistics"]
-modules: ["data-and-descriptive-statistics", "probability-and-sampling", "inference-and-relationships"]
+modules: ["data-and-descriptive-statistics", "variation-and-sampling-units", "probability-and-sampling", "sampling-distributions-and-intervals", "inference-and-relationships", "association-regression-and-interpretation"]
 ---
 
 # STA 2023 — Statistics
@@ -26,8 +26,11 @@ Develop statistical reasoning for describing data, quantifying uncertainty, and 
 ## Modules
 
 - [Data and descriptive statistics](modules/data-and-descriptive-statistics.md)
+- [Variation and sampling units](modules/variation-and-sampling-units.md)
 - [Probability and sampling](modules/probability-and-sampling.md)
+- [Sampling distributions and intervals](modules/sampling-distributions-and-intervals.md)
 - [Inference and relationships](modules/inference-and-relationships.md)
+- [Association, regression, and interpretation](modules/association-regression-and-interpretation.md)
 
 ## Assessment
 

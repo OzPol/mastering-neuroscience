@@ -6,7 +6,7 @@ prerequisites: ["sta-6327-theoretical-statistics-ii", "hsc-3057-research-methods
 ufPrerequisites: ["sta-6326-theoretical-statistics-i", "sta-6327-theoretical-statistics-ii"]
 related: ["sta-6177-applied-survival-analysis"]
 references: ["uf-biostatistics", "harvard-studies", "stanford-survival"]
-modules: ["trial-objectives-and-design", "sample-size-and-analysis", "monitoring-and-time-to-event-endpoints"]
+modules: ["trial-objectives-and-design", "estimands-randomization-and-adherence", "sample-size-and-analysis", "power-multiplicity-and-sensitivity", "monitoring-and-time-to-event-endpoints", "interim-analyses-and-endpoint-choice"]
 ---
 
 # PHC 6020 — Clinical Trial Methods
@@ -35,8 +35,11 @@ UF also lists the STA 6208/STA 6209 sequence or an equivalent as eligible prepar
 ## Modules
 
 - [Trial objectives and design](modules/trial-objectives-and-design.md)
+- [Estimands, randomization, and adherence](modules/estimands-randomization-and-adherence.md)
 - [Sample size and analysis](modules/sample-size-and-analysis.md)
+- [Power, multiplicity, and sensitivity](modules/power-multiplicity-and-sensitivity.md)
 - [Monitoring and time-to-event endpoints](modules/monitoring-and-time-to-event-endpoints.md)
+- [Interim analyses and endpoint choice](modules/interim-analyses-and-endpoint-choice.md)
 
 ## Assessment
 

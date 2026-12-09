@@ -1,24 +1,29 @@
 ---
-title: "Induction and biochemical mechanisms"
-status: "study-guide"
-references: ["mit-neuroscience", "astrocyte-plasticity", "openstax-synapses"]
+title: "Biochemical mechanisms of LTP and LTD"
+status: "lesson"
+references: ["mit-neuroscience", "astrocyte-plasticity"]
 ---
 
-# Induction and biochemical mechanisms
+# Biochemical mechanisms of LTP and LTD
 
 ## Learning objective
 
-Compare activity- and receptor-dependent induction evidence and discuss molecular mechanisms and controls.
+Compare how calcium-sensitive signaling and changes in receptor availability can contribute to persistent strengthening or weakening.
 
-## Assigned reading
+## Lesson
 
-- 9.01 Neuroscience Topics and Readings [\[1\]](#ref-1)
-- Astrocytic PI3Kα controls synaptic plasticity and cognitive function via serine metabolism [\[2\]](#ref-2)
-- Anatomy and Physiology 2e, sec. 12.5, “Communication Between Neurons” [\[3\]](#ref-3)
+Compare how calcium-sensitive signaling and changes in receptor availability can contribute to persistent strengthening or weakening. Induction and expression need separate evidence. [\[1\]](#ref-1)[\[2\]](#ref-2)
 
-## Apply it
+## Practice
 
-Apply the chapter’s learning objective to an example from the reading as part of the [course assessment](../README.md#assessment). Record the evidence you used.
+A receptor marker changes without a corresponding response change. What conclusion is supported most directly?
+
+<details>
+<summary>Check your work</summary>
+
+The marker changed in the assay. Establishing a functional consequence needs a response measurement, relevant localization, and controls.
+
+</details>
 
 ## References
 
@@ -29,8 +34,5 @@ Apply the chapter’s learning objective to an example from the reading as part 
 
 <a name="ref-2"></a>
 **[2]** A. Fernández-Rodrigo et al, “[Astrocytic PI3Kα controls synaptic plasticity and cognitive function via serine metabolism](https://doi.org/10.1038/s41467-026-77319-0)”, Nature communications, vol. 17, 2026.
-
-<a name="ref-3"></a>
-**[3]** OpenStax, “[Anatomy and Physiology 2e, sec. 12.5, “Communication Between Neurons”](https://openstax.org/books/anatomy-and-physiology-2e/pages/12-5-communication-between-neurons)”, 2022.
 
 <!-- references:end -->

@@ -1,32 +1,38 @@
 ---
-title: "Modality choice"
-status: "study-guide"
-references: ["mit-imaging", "uf-neuroscience-handbook"]
+title: "Choosing a modality and specimen"
+status: "lesson"
+references: ["allen-atlas", "mit-imaging"]
 ---
 
-# Modality choice
+# Choosing a modality and specimen
 
 ## Learning objective
 
-Weigh detection target, artifact, spatial and temporal resolution, and practical limits in sample imaging.
+Match a biological target to specimen compatibility, invasiveness, temporal scale, and resolution.
 
-## Assigned reading
+## Lesson
 
-- HST.583 Functional Magnetic Resonance Imaging [\[1\]](#ref-1)
-- Online Biomedical Neuroscience Handbook [\[2\]](#ref-2)
+Match a biological target to specimen compatibility, invasiveness, temporal scale, and resolution. Contrast identification of a labeled cellular target with an in vivo signal used to study larger structures. [\[1\]](#ref-1)[\[2\]](#ref-2)
 
-## Apply it
+## Practice
 
-Apply the chapter’s learning objective to an example from the reading as part of the [course assessment](../README.md#assessment). Record the evidence you used.
+Choose a method for identifying labeled nuclei and a different method for longitudinal brain structure in a living subject.
+
+<details>
+<summary>Check your work</summary>
+
+Target-associated histology can reveal labeled nuclei in prepared tissue. Repeated structural MRI can track anatomy in vivo at a different scale.
+
+</details>
 
 ## References
 
 <!-- references:start -->
 
 <a name="ref-1"></a>
-**[1]** MIT OpenCourseWare, “[HST.583 Functional Magnetic Resonance Imaging](https://ocw.mit.edu/courses/hst-583-functional-magnetic-resonance-imaging-data-acquisition-and-analysis-fall-2008/)”, 2008.
+**[1]** Allen Institute for Brain Science, “[Adult Mouse Brain Reference Atlas](https://brain-map.org/support/documentation/adult-mouse-brain-reference-atlas)”.
 
 <a name="ref-2"></a>
-**[2]** University of Florida Department of Neuroscience, “[Online Biomedical Neuroscience Handbook](https://neuroscience.ufl.edu/programs/online-biomedical-neuroscience-handbook/)”.
+**[2]** MIT OpenCourseWare, “[HST.583 Functional Magnetic Resonance Imaging](https://ocw.mit.edu/courses/hst-583-functional-magnetic-resonance-imaging-data-acquisition-and-analysis-fall-2008/)”, 2008.
 
 <!-- references:end -->

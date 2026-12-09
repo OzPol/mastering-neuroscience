@@ -1,24 +1,29 @@
 ---
-title: "Vision"
-status: "study-guide"
-references: ["mit-neuroscience", "mit-human-brain", "openstax-neuroscience"]
+title: "Visual pathways and cortical streams"
+status: "lesson"
+references: ["mit-neuroscience", "mit-human-brain"]
 ---
 
-# Vision
+# Visual pathways and cortical streams
 
 ## Learning objective
 
-Trace retinogeniculate and cortical streams and relate pathway disruption to field or recognition deficits.
+Trace retinal output through the chiasm, geniculate nucleus, radiations, and primary visual cortex.
 
-## Assigned reading
+## Lesson
 
-- 9.01 Neuroscience Topics and Readings [\[1\]](#ref-1)
-- 9.13 The Human Brain [\[2\]](#ref-2)
-- Introduction to Behavioral Neuroscience [\[3\]](#ref-3)
+Trace retinal output through the chiasm, geniculate nucleus, radiations, and primary visual cortex. Compare ventral object processing and dorsal visuospatial functions without treating the streams as isolated. [\[1\]](#ref-1)[\[2\]](#ref-2)
 
-## Apply it
+## Practice
 
-Apply the chapter’s learning objective to an example from the reading as part of the [course assessment](../README.md#assessment). Record the evidence you used.
+Where is the expected deficit after a right optic tract lesion and how does it differ from a right optic nerve lesion?
+
+<details>
+<summary>Check your work</summary>
+
+A right optic tract lesion produces loss of the left visual field in both eyes. A right optic nerve lesion affects vision in the right eye before the chiasm.
+
+</details>
 
 ## References
 
@@ -29,8 +34,5 @@ Apply the chapter’s learning objective to an example from the reading as part 
 
 <a name="ref-2"></a>
 **[2]** MIT OpenCourseWare, “[9.13 The Human Brain](https://ocw.mit.edu/courses/9-13-the-human-brain-spring-2019/)”, 2019.
-
-<a name="ref-3"></a>
-**[3]** OpenStax, “[Introduction to Behavioral Neuroscience](https://openstax.org/details/books/introduction-behavioral-neuroscience)”, 2024.
 
 <!-- references:end -->

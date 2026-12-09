@@ -5,7 +5,7 @@ origin: "attachment"
 prerequisites: ["hsc-3057-research-methods"]
 related: ["gms-6790-new-developments-in-neuroscience"]
 references: ["uf-neuroscience-handbook", "mit-communication"]
-modules: ["scientific-writing", "figures-and-poster-design", "talk-structure-and-delivery"]
+modules: ["reading-scientific-documents", "scientific-writing", "paragraph-structure-and-cohesion", "figures-and-poster-design", "publication-ready-figures", "poster-presentation", "slide-layout", "talk-structure-and-delivery"]
 ---
 
 # GMS 6797 — Neuroscience Professional Survival Skills
@@ -14,9 +14,9 @@ modules: ["scientific-writing", "figures-and-poster-design", "talk-structure-and
 
 ## Course scope
 
-Practice communicating scientific reasoning through writing, visual figures, talks, and posters. [\[1\]](#ref-1)[\[2\]](#ref-2)
+Practice the written, visual, poster, and oral forms used to communicate neuroscience. The sequence addresses reader expectations, word choice, cohesion, technical figure preparation, slide layout, poster design, and delivery. [\[1\]](#ref-1)[\[2\]](#ref-2)
 
-**Basis** · Course outline and objectives supplied for the curriculum
+**Basis** · Supplied course description and objectives, organized into lessons with linked readings and original practice.
 
 ## Connections
 
@@ -25,18 +25,24 @@ Practice communicating scientific reasoning through writing, visual figures, tal
 
 ## Learning objectives
 
-- Create scientific text, figures, and presentations matched to an audience.
-- Give feedback on narrative cohesion, evidence display, and clarity.
+- Revise scientific writing for reader expectations, precise language, and logical cohesion. · [Reader expectations](modules/reading-scientific-documents.md), [Word choice and scientific writing](modules/scientific-writing.md), [Paragraph structure and cohesion](modules/paragraph-structure-and-cohesion.md)
+- Build publication-ready figures and organize them in a poster or slides. · [Figures and visual argument](modules/figures-and-poster-design.md), [Publication-ready digital figures](modules/publication-ready-figures.md), [Scientific slide layout](modules/slide-layout.md)
+- Present the work orally or as a poster and give usable feedback about evidence and clarity. · [Poster layout and delivery](modules/poster-presentation.md), [Talk structure and delivery](modules/talk-structure-and-delivery.md)
 
 ## Modules
 
-- [Scientific writing](modules/scientific-writing.md)
-- [Figures and poster design](modules/figures-and-poster-design.md)
+- [Reader expectations](modules/reading-scientific-documents.md)
+- [Word choice and scientific writing](modules/scientific-writing.md)
+- [Paragraph structure and cohesion](modules/paragraph-structure-and-cohesion.md)
+- [Figures and visual argument](modules/figures-and-poster-design.md)
+- [Publication-ready digital figures](modules/publication-ready-figures.md)
+- [Poster layout and delivery](modules/poster-presentation.md)
+- [Scientific slide layout](modules/slide-layout.md)
 - [Talk structure and delivery](modules/talk-structure-and-delivery.md)
 
 ## Assessment
 
-Prepare a concise paper-style passage, editable figure, poster panel, and short oral explanation of a shared result.
+Use the same research result to submit a revised paragraph, an editable publication-ready figure, a poster with an oral opening, and a short scientific talk. Review each for audience fit, legibility, and what its evidence supports.
 
 ## References
 

@@ -1,24 +1,29 @@
 ---
-title: "Audition and vestibular processing"
-status: "study-guide"
-references: ["mit-neuroscience", "mit-brain-structure", "openstax-neuroscience"]
+title: "Auditory and vestibular pathways"
+status: "lesson"
+references: ["mit-neuroscience", "mit-brain-structure"]
 ---
 
-# Audition and vestibular processing
+# Auditory and vestibular pathways
 
 ## Learning objective
 
-Connect peripheral coding and central projections to sensation and orientation.
+Compare auditory frequency coding with vestibular sensing of head motion and orientation.
 
-## Assigned reading
+## Lesson
 
-- 9.01 Neuroscience Topics and Readings [\[1\]](#ref-1)
-- 9.14 Brain Structure and Its Origins [\[2\]](#ref-2)
-- Introduction to Behavioral Neuroscience [\[3\]](#ref-3)
+Compare auditory frequency coding with vestibular sensing of head motion and orientation. Their signals feed distinct central pathways even though both systems begin in the inner ear. [\[1\]](#ref-1)[\[2\]](#ref-2)
 
-## Apply it
+## Practice
 
-Apply the chapter’s learning objective to an example from the reading as part of the [course assessment](../README.md#assessment). Record the evidence you used.
+A vignette combines sound localization difficulty with intact basic hearing. Name a comparison to evaluate auditory processing and a different task to test vestibular function.
+
+<details>
+<summary>Check your work</summary>
+
+Compare binaural localization across controlled sound positions. Separately assess gaze stability during head movement or perception of body rotation.
+
+</details>
 
 ## References
 
@@ -29,8 +34,5 @@ Apply the chapter’s learning objective to an example from the reading as part 
 
 <a name="ref-2"></a>
 **[2]** MIT OpenCourseWare, “[9.14 Brain Structure and Its Origins](https://ocw.mit.edu/courses/9-14-brain-structure-and-its-origins-spring-2014/)”, 2014.
-
-<a name="ref-3"></a>
-**[3]** OpenStax, “[Introduction to Behavioral Neuroscience](https://openstax.org/details/books/introduction-behavioral-neuroscience)”, 2024.
 
 <!-- references:end -->

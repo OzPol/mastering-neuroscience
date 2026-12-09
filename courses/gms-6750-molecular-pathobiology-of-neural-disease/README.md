@@ -7,7 +7,7 @@ diseases: ["alzheimer-dementia", "parkinsons", "brain-cancer"]
 prerequisites: ["gms-6726-functional-human-neuroanatomy-ii", "bch-4024-biochemistry-and-molecular-biology"]
 ufPrerequisites: ["gms-6726-functional-human-neuroanatomy-ii"]
 references: ["uf-neuroscience-handbook", "mit-human-disease", "mit-biochemistry"]
-modules: ["alzheimer-s-disease", "parkinson-s-disease", "huntington-s-disease", "lysosomal-storage-disorders", "glioma"]
+modules: ["alzheimer-s-disease", "parkinson-s-disease", "huntington-s-disease", "lysosomal-storage-disorders", "glioma", "cross-disease-pathology-and-etiology", "evaluating-emerging-treatment-evidence"]
 ---
 
 # GMS 6750 — Molecular Pathobiology of Neural Disease
@@ -16,9 +16,9 @@ modules: ["alzheimer-s-disease", "parkinson-s-disease", "huntington-s-disease", 
 
 ## Course scope
 
-Compare phenotypes, pathology, molecular causes, and evidence on emerging therapies across five neural disease families. [\[1\]](#ref-1)[\[2\]](#ref-2)[\[3\]](#ref-3)
+Compare Alzheimer’s disease, Parkinson’s disease, Huntington’s disease, lysosomal storage diseases, and glioma. For each, connect symptoms and population prevalence with neuropathology, etiology, known molecular mechanisms, and research on emerging treatment strategies. The emphasis is the evidence connecting molecular pathology to the observed phenotype. [\[1\]](#ref-1)[\[2\]](#ref-2)[\[3\]](#ref-3)
 
-**Basis** · Course outline and objectives supplied for the curriculum
+**Basis** · Supplied course description and objectives, organized into lessons with linked readings and original practice.
 
 ## Connections
 
@@ -29,20 +29,23 @@ Compare phenotypes, pathology, molecular causes, and evidence on emerging therap
 
 ## Learning objectives
 
-- Connect neuropathology and molecular alterations to disease phenotypes.
-- Compare etiological evidence and distinguish a treatment hypothesis from demonstrated benefit.
+- Compare symptoms, prevalence, and neuropathology across five disease families. · [Alzheimer’s disease](modules/alzheimer-s-disease.md), [Parkinson’s disease](modules/parkinson-s-disease.md), [Huntington’s disease](modules/huntington-s-disease.md), [Lysosomal storage diseases](modules/lysosomal-storage-disorders.md), [Glioma](modules/glioma.md)
+- Relate molecular and pathological findings to phenotype, then distinguish shared phenomena from shared causes. · [Cross-disease pathology and etiology](modules/cross-disease-pathology-and-etiology.md)
+- Appraise potential interventions using target evidence, clinical comparators, and measured outcomes. · [Evaluating emerging treatment evidence](modules/evaluating-emerging-treatment-evidence.md)
 
 ## Modules
 
 - [Alzheimer’s disease](modules/alzheimer-s-disease.md)
 - [Parkinson’s disease](modules/parkinson-s-disease.md)
 - [Huntington’s disease](modules/huntington-s-disease.md)
-- [Lysosomal storage disorders](modules/lysosomal-storage-disorders.md)
+- [Lysosomal storage diseases](modules/lysosomal-storage-disorders.md)
 - [Glioma](modules/glioma.md)
+- [Cross-disease pathology and etiology](modules/cross-disease-pathology-and-etiology.md)
+- [Evaluating emerging treatment evidence](modules/evaluating-emerging-treatment-evidence.md)
 
 ## Assessment
 
-Compare two disorders using a table of pathology, phenotype, candidate mechanism, and evidence strength.
+For all five disease families, create an evidence table covering symptoms and prevalence, pathology, etiology, molecular mechanism, and investigated interventions. Defend how pathology could produce the phenotype and identify a limit for each proposed explanation.
 
 ## References
 

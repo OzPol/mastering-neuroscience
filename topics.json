@@ -1,0 +1,332 @@
+[
+  {
+    "id": "neural-signaling",
+    "label": "Neural signaling",
+    "subtopics": [
+      {
+        "id": "membrane-voltage",
+        "label": "Ion gradients and membrane voltage",
+        "chapters": [
+          "gms-6022-principles-of-neurophysiology/ion-gradients-and-passive-membranes"
+        ]
+      },
+      {
+        "id": "action-potentials",
+        "label": "Action potentials and conduction",
+        "chapters": [
+          "gms-6022-principles-of-neurophysiology/active-conductances-and-spike-propagation"
+        ]
+      },
+      {
+        "id": "synaptic-transmission",
+        "label": "Synaptic transmission",
+        "chapters": [
+          "gms-6022-principles-of-neurophysiology/synaptic-transmission-and-integration",
+          "gms-6007-fundamentals-of-neuroscience/neurons-glia-and-communication"
+        ]
+      },
+      {
+        "id": "plasticity",
+        "label": "Synaptic plasticity",
+        "chapters": [
+          "gms-6722-physiology-of-synaptic-plasticity/plasticity-and-memory",
+          "gms-6022-principles-of-neurophysiology/circuit-state-and-plasticity"
+        ]
+      },
+      {
+        "id": "receptors",
+        "label": "Receptors and neuromodulation",
+        "chapters": [
+          "gms-6023-molecular-neuroscience-and-neuropharmacology/binding-and-receptor-signaling"
+        ]
+      },
+      {
+        "id": "neuronal-fusion",
+        "label": "Neuronal Fusion",
+        "chapters": [
+          "gms-6029-hot-topics-in-neuroscience/neuronal-fusion"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "anatomy-systems",
+    "label": "Neuroanatomy and systems",
+    "subtopics": [
+      {
+        "id": "brainstem",
+        "label": "Brainstem and cranial nerves",
+        "chapters": [
+          "gms-6705-functional-human-neuroanatomy-i/cranial-nerves-and-cranial-motor-systems"
+        ]
+      },
+      {
+        "id": "spinal-pathways",
+        "label": "Spinal and somatosensory pathways",
+        "chapters": [
+          "gms-6705-functional-human-neuroanatomy-i/somatic-sensation"
+        ]
+      },
+      {
+        "id": "forebrain",
+        "label": "Forebrain and cortex",
+        "chapters": [
+          "gms-6726-functional-human-neuroanatomy-ii/higher-cortical-functions"
+        ]
+      },
+      {
+        "id": "motor-control",
+        "label": "Motor control",
+        "chapters": [
+          "gms-6726-functional-human-neuroanatomy-ii/basal-ganglia",
+          "gms-6726-functional-human-neuroanatomy-ii/cerebellar-and-higher-motor-control"
+        ]
+      },
+      {
+        "id": "special-senses",
+        "label": "Vision, hearing, and balance",
+        "chapters": [
+          "gms-6726-functional-human-neuroanatomy-ii/vision",
+          "gms-6726-functional-human-neuroanatomy-ii/audition-and-vestibular-processing"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "development",
+    "label": "Nervous system development",
+    "subtopics": [
+      {
+        "id": "neural-tube",
+        "label": "Patterning and neurulation",
+        "chapters": [
+          "gms-6021-organization-and-development-of-the-nervous-system/patterning-and-neurulation"
+        ]
+      },
+      {
+        "id": "neural-fates",
+        "label": "Progenitors and cell fate",
+        "chapters": [
+          "gms-6021-organization-and-development-of-the-nervous-system/progenitors-and-cell-identity"
+        ]
+      },
+      {
+        "id": "wiring",
+        "label": "Migration and axon guidance",
+        "chapters": [
+          "gms-6021-organization-and-development-of-the-nervous-system/migration-and-axon-guidance"
+        ]
+      },
+      {
+        "id": "refinement",
+        "label": "Activity-dependent refinement",
+        "chapters": [
+          "gms-6021-organization-and-development-of-the-nervous-system/synapse-formation-and-developmental-plasticity"
+        ]
+      },
+      {
+        "id": "developmental-disorders",
+        "label": "Developmental disorders",
+        "chapters": [
+          "gms-6073-disorders-of-the-developing-nervous-system/neural-tube-development"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "memory-cognition",
+    "label": "Cognition and memory",
+    "subtopics": [
+      {
+        "id": "memory-systems",
+        "label": "Memory systems and tasks",
+        "chapters": [
+          "gms-6720-neurobiology-of-learning-and-memory-i/memory-systems-and-tasks"
+        ]
+      },
+      {
+        "id": "hippocampal-networks",
+        "label": "Hippocampal and cortical networks",
+        "chapters": [
+          "gms-6720-neurobiology-of-learning-and-memory-i/hippocampal-and-cortical-networks"
+        ]
+      },
+      {
+        "id": "molecular-memory",
+        "label": "Molecular mechanisms of memory",
+        "chapters": [
+          "gms-6721-neurobiology-of-learning-and-memory-ii/molecular-maintenance"
+        ]
+      },
+      {
+        "id": "neuropsychology",
+        "label": "Neuropsychological assessment",
+        "chapters": [
+          "clp-4420-neuropsychology/cognitive-assessment"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "physiology-behavior",
+    "label": "Physiology and behavior",
+    "subtopics": [
+      {
+        "id": "temperature",
+        "label": "Thermoregulation",
+        "chapters": [
+          "gms-6758-homeostasis-and-the-brain/thermoregulation"
+        ]
+      },
+      {
+        "id": "thirst",
+        "label": "Thirst and fluid regulation",
+        "chapters": [
+          "gms-6758-homeostasis-and-the-brain/fluid-balance-and-thirst"
+        ]
+      },
+      {
+        "id": "feeding",
+        "label": "Energy balance and feeding",
+        "chapters": [
+          "gms-6758-homeostasis-and-the-brain/energy-balance-and-feeding"
+        ]
+      },
+      {
+        "id": "reward",
+        "label": "Reward and reinforcement",
+        "chapters": [
+          "gms-7795-foundations-of-addiction-science/reward-and-reinforcement"
+        ]
+      },
+      {
+        "id": "pain",
+        "label": "Nociception and pain",
+        "chapters": [
+          "gms-7795-neuroscience-of-pain/transduction-and-ascending-pathways"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "aging-disorders",
+    "label": "Aging and neural disease",
+    "subtopics": [
+      {
+        "id": "cognitive-aging",
+        "label": "Cognitive aging and reserve",
+        "chapters": [
+          "gms-6796-aging-and-the-brain/cognition-reserve-and-resilience"
+        ]
+      },
+      {
+        "id": "degeneration",
+        "label": "Molecular neurodegeneration",
+        "chapters": [
+          "gms-6750-molecular-pathobiology-of-neural-disease/alzheimer-s-disease",
+          "gms-6750-molecular-pathobiology-of-neural-disease/parkinson-s-disease"
+        ]
+      },
+      {
+        "id": "glia-immunity",
+        "label": "Glia and neuroimmunity",
+        "chapters": [
+          "gms-6029-hot-topics-in-neuroscience/neuroimmunity"
+        ]
+      },
+      {
+        "id": "behavioral-disorders",
+        "label": "Behavioral disorders",
+        "chapters": [
+          "gms-6713-neurobiology-of-behavioral-disorders/attention-deficit-hyperactivity-disorder"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "measurement-models",
+    "label": "Imaging and neural engineering",
+    "subtopics": [
+      {
+        "id": "histology",
+        "label": "Histology and fluorescence",
+        "chapters": [
+          "gms-6793-neuroimaging-i/histology-and-labeling",
+          "gms-6799-neuroimaging-ii/histology-and-fluorescence"
+        ]
+      },
+      {
+        "id": "mri",
+        "label": "MRI contrast and reconstruction",
+        "chapters": [
+          "gms-6799-neuroimaging-ii/mri-contrast"
+        ]
+      },
+      {
+        "id": "functional-measurement",
+        "label": "Calcium imaging and fMRI",
+        "chapters": [
+          "gms-6799-neuroimaging-ii/functional-calcium-and-fmri-signals"
+        ]
+      },
+      {
+        "id": "models",
+        "label": "Neural models and decoding",
+        "chapters": [
+          "bme-6360-neural-engineering/biophysical-and-dynamical-models",
+          "bme-6360-neural-engineering/neural-signals-and-inference"
+        ]
+      },
+      {
+        "id": "brain-ai",
+        "label": "AI in brain sciences",
+        "chapters": [
+          "phc-4796c-artificial-intelligence-in-psychological-and-brain-sciences/modeling-and-evaluation"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "research-evidence",
+    "label": "Research and statistics",
+    "subtopics": [
+      {
+        "id": "study-design",
+        "label": "Study design and measurement",
+        "chapters": [
+          "hsc-3057-research-methods/questions-designs-and-causal-claims"
+        ]
+      },
+      {
+        "id": "experimental-unit",
+        "label": "Experimental units",
+        "chapters": [
+          "gms-6025c-statistics-for-neuroscientists/experimental-units-and-sampling"
+        ]
+      },
+      {
+        "id": "clinical-trials",
+        "label": "Clinical trials and survival",
+        "chapters": [
+          "phc-6020-clinical-trial-methods/trial-objectives-and-design",
+          "sta-6177-applied-survival-analysis/censoring-and-nonparametric-estimation"
+        ]
+      },
+      {
+        "id": "reading-literature",
+        "label": "Primary literature and critique",
+        "chapters": [
+          "gms-6790-new-developments-in-neuroscience/methods-and-reliability"
+        ]
+      },
+      {
+        "id": "capstone",
+        "label": "Scientific communication and capstone",
+        "chapters": [
+          "gms-6797-neuroscience-professional-survival-skills/scientific-writing",
+          "gms-6910-neuroscience-capstone-project/written-synthesis-and-reflection"
+        ]
+      }
+    ]
+  }
+]

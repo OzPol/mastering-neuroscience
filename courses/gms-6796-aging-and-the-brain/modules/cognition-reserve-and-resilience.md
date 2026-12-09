@@ -1,32 +1,38 @@
 ---
-title: "Cognition, reserve, and resilience"
-status: "study-guide"
-references: ["uf-neuroscience-handbook", "lifespan-pfc"]
+title: "Cognitive reserve, resilience, and sex differences"
+status: "lesson"
+references: ["lifespan-pfc", "allen-aging"]
 ---
 
-# Cognition, reserve, and resilience
+# Cognitive reserve, resilience, and sex differences
 
 ## Learning objective
 
-Relate hippocampal memory and executive function with observable trajectories and variation across cohorts.
+Distinguish variation in exposures, cognitive performance, and compensatory activity.
 
-## Assigned reading
+## Lesson
 
-- Online Biomedical Neuroscience Handbook [\[1\]](#ref-1)
-- Lifespan single-cell transcriptomic atlas of the human prefrontal cortex [\[2\]](#ref-2)
+Distinguish variation in exposures, cognitive performance, and compensatory activity. Compare effects by sex where the study design can support such inference and report uncertainty. [\[1\]](#ref-1)[\[2\]](#ref-2)
 
-## Apply it
+## Practice
 
-Apply the chapter’s learning objective to an example from the reading as part of the [course assessment](../README.md#assessment). Record the evidence you used.
+Two groups show similar performance but different activity. What would support a compensation interpretation?
+
+<details>
+<summary>Check your work</summary>
+
+Evidence that the extra activity predicts preserved performance and is functionally relevant, with consideration of baseline group differences and alternative explanations.
+
+</details>
 
 ## References
 
 <!-- references:start -->
 
 <a name="ref-1"></a>
-**[1]** University of Florida Department of Neuroscience, “[Online Biomedical Neuroscience Handbook](https://neuroscience.ufl.edu/programs/online-biomedical-neuroscience-handbook/)”.
+**[1]** H. Yang et al, “[Lifespan single-cell transcriptomic atlas of the human prefrontal cortex](https://doi.org/10.1038/s41586-026-10271-7)”, Nature, vol. 657, pp. 1003–1015, 2026.
 
 <a name="ref-2"></a>
-**[2]** H. Yang et al, “[Lifespan single-cell transcriptomic atlas of the human prefrontal cortex](https://doi.org/10.1038/s41586-026-10271-7)”, Nature, vol. 657, pp. 1003–1015, 2026.
+**[2]** Allen Institute for Brain Science, “[Aging Mouse Brain Taxonomy](https://brain-map.org/our-research/cell-type-taxonomies/aging-mouse-brain-taxonomy)”, 2025.
 
 <!-- references:end -->

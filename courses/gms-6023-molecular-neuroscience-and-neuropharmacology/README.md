@@ -6,7 +6,7 @@ areas: ["excitability-synapses-glia", "motivation-emotion"]
 diseases: ["addiction", "psychiatric-disorders"]
 prerequisites: ["gms-6022-principles-of-neurophysiology", "bch-4024-biochemistry-and-molecular-biology"]
 references: ["uf-medical-sciences", "mit-pharmacology", "mit-neuroscience"]
-modules: ["binding-and-receptor-signaling", "neurotransmitter-systems", "exposure-adaptation-and-translation"]
+modules: ["binding-and-receptor-signaling", "dose-occupancy-and-functional-response", "neurotransmitter-systems", "receptor-classes-and-synaptic-timing", "exposure-adaptation-and-translation", "concentration-state-and-inference"]
 ---
 
 # GMS 6023 — Molecular Neuroscience and Neuropharmacology
@@ -33,8 +33,11 @@ Explain how molecular targets and drug exposure shape synaptic signaling, circui
 ## Modules
 
 - [Binding and receptor signaling](modules/binding-and-receptor-signaling.md)
+- [Dose, occupancy, and functional response](modules/dose-occupancy-and-functional-response.md)
 - [Neurotransmitter systems](modules/neurotransmitter-systems.md)
+- [Receptor classes and synaptic timing](modules/receptor-classes-and-synaptic-timing.md)
 - [Exposure, adaptation, and translation](modules/exposure-adaptation-and-translation.md)
+- [Concentration, state, and inference](modules/concentration-state-and-inference.md)
 
 ## Assessment
 

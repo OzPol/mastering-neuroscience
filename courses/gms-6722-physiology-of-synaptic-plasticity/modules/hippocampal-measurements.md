@@ -1,36 +1,38 @@
 ---
-title: "Hippocampal measurements"
-status: "study-guide"
-references: ["uf-neuroscience-handbook", "mit-neuroscience", "openstax-synapses"]
+title: "CA3–CA1 field recordings"
+status: "lesson"
+references: ["mit-neuroscience", "openstax-synapses"]
 ---
 
-# Hippocampal measurements
+# CA3–CA1 field recordings
 
 ## Learning objective
 
-Interpret published CA3–CA1 field-potential traces and distinguish slope, amplitude, and baseline stability.
+Read a field response in the context of a stimulated input, electrode location, and population-level signal.
 
-## Assigned reading
+## Lesson
 
-- Online Biomedical Neuroscience Handbook [\[1\]](#ref-1)
-- 9.01 Neuroscience Topics and Readings [\[2\]](#ref-2)
-- Anatomy and Physiology 2e, sec. 12.5, “Communication Between Neurons” [\[3\]](#ref-3)
+Read a field response in the context of a stimulated input, electrode location, and population-level signal. The initial field EPSP slope is often used as a measure of synaptic response across time. [\[1\]](#ref-1)[\[2\]](#ref-2)
 
-## Apply it
+## Practice
 
-Apply the chapter’s learning objective to an example from the reading as part of the [course assessment](../README.md#assessment). Record the evidence you used.
+A field EPSP slope rises, but the afferent fiber volley also rises. What comparison is needed before attributing the change only to synaptic efficacy?
+
+<details>
+<summary>Check your work</summary>
+
+Control or compare afferent recruitment and inspection of baseline responses. Increased input recruitment can enlarge the measured synaptic response.
+
+</details>
 
 ## References
 
 <!-- references:start -->
 
 <a name="ref-1"></a>
-**[1]** University of Florida Department of Neuroscience, “[Online Biomedical Neuroscience Handbook](https://neuroscience.ufl.edu/programs/online-biomedical-neuroscience-handbook/)”.
+**[1]** MIT OpenCourseWare, “[9.01 Neuroscience Topics and Readings](https://ocw.mit.edu/courses/9-01-introduction-to-neuroscience-fall-2007/pages/readings/)”, 2007.
 
 <a name="ref-2"></a>
-**[2]** MIT OpenCourseWare, “[9.01 Neuroscience Topics and Readings](https://ocw.mit.edu/courses/9-01-introduction-to-neuroscience-fall-2007/pages/readings/)”, 2007.
-
-<a name="ref-3"></a>
-**[3]** OpenStax, “[Anatomy and Physiology 2e, sec. 12.5, “Communication Between Neurons”](https://openstax.org/books/anatomy-and-physiology-2e/pages/12-5-communication-between-neurons)”, 2022.
+**[2]** OpenStax, “[Anatomy and Physiology 2e, sec. 12.5, “Communication Between Neurons”](https://openstax.org/books/anatomy-and-physiology-2e/pages/12-5-communication-between-neurons)”, 2022.
 
 <!-- references:end -->

@@ -88,7 +88,9 @@ for (const course of courses.values()) {
 checkGraph();
 
 const survey = courses.get(curriculum.researchCourse)!;
-assert(survey.chapters.length === Object.keys(curriculum.areas).length, 'The research survey must cover every research area');
+for (const id of Object.keys(curriculum.areas)) {
+  assert(markdownAnchors.get(coursePath(survey.id))?.has(`area-${id}`), `Missing research area ${id}`);
+}
 for (const id of Object.keys(curriculum.diseases)) {
   assert(markdownAnchors.get(coursePath(survey.id))?.has(`disease-${id}`), `Missing disease focus ${id}`);
 }

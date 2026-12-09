@@ -1,23 +1,29 @@
 ---
-title: "Synaptic and slice physiology"
-status: "study-guide"
-references: ["uf-neuroscience-handbook", "allen-aging"]
+title: "Hippocampal slice physiology"
+status: "lesson"
+references: ["uf-neuroscience-handbook", "mit-neuroscience"]
 ---
 
-# Synaptic and slice physiology
+# Hippocampal slice physiology
 
 ## Learning objective
 
-Compare age-associated changes in hippocampal recordings, LTP and LTD, and their interpretation.
+Interpret a field trace and distinguish pre-induction baseline, afferent recruitment, and change in synaptic responses when comparing age groups.
 
-## Assigned reading
+## Lesson
 
-- Online Biomedical Neuroscience Handbook [\[1\]](#ref-1)
-- Aging Mouse Brain Taxonomy [\[2\]](#ref-2)
+Interpret a field trace and distinguish pre-induction baseline, afferent recruitment, and change in synaptic responses when comparing age groups. [\[1\]](#ref-1)[\[2\]](#ref-2)
 
-## Apply it
+## Practice
 
-Apply the chapter’s learning objective to an example from the reading as part of the [course assessment](../README.md#assessment). Record the evidence you used.
+One group has larger fiber volleys for the same stimulation and a larger field EPSP. What needs comparison before assigning an age effect to synaptic efficacy?
+
+<details>
+<summary>Check your work</summary>
+
+Compare input recruitment against response and use matching or modeling to distinguish larger recruited input from a change in transmission.
+
+</details>
 
 ## References
 
@@ -27,6 +33,6 @@ Apply the chapter’s learning objective to an example from the reading as part 
 **[1]** University of Florida Department of Neuroscience, “[Online Biomedical Neuroscience Handbook](https://neuroscience.ufl.edu/programs/online-biomedical-neuroscience-handbook/)”.
 
 <a name="ref-2"></a>
-**[2]** Allen Institute for Brain Science, “[Aging Mouse Brain Taxonomy](https://brain-map.org/our-research/cell-type-taxonomies/aging-mouse-brain-taxonomy)”, 2025.
+**[2]** MIT OpenCourseWare, “[9.01 Neuroscience Topics and Readings](https://ocw.mit.edu/courses/9-01-introduction-to-neuroscience-fall-2007/pages/readings/)”, 2007.
 
 <!-- references:end -->

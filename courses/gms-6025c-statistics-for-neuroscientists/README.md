@@ -5,7 +5,7 @@ origin: "original"
 areas: ["cognition", "sensory-systems"]
 prerequisites: ["sta-2023-statistics", "hsc-3057-research-methods"]
 references: ["uf-medical-sciences", "mit-brain-statistics", "mit-neural-computation"]
-modules: ["experimental-units-and-sampling", "estimation-and-comparisons", "neural-data"]
+modules: ["experimental-units-and-sampling", "nested-designs-and-pseudoreplication", "estimation-and-comparisons", "resampling-and-multiplicity", "neural-data", "neural-time-series-and-dependence"]
 ---
 
 # GMS 6025C — Statistics for Neuroscientists
@@ -31,8 +31,11 @@ Design and analyze neuroscience experiments with explicitly defined measurements
 ## Modules
 
 - [Experimental units and sampling](modules/experimental-units-and-sampling.md)
+- [Nested designs and pseudoreplication](modules/nested-designs-and-pseudoreplication.md)
 - [Estimation and comparisons](modules/estimation-and-comparisons.md)
+- [Resampling and multiplicity](modules/resampling-and-multiplicity.md)
 - [Neural data](modules/neural-data.md)
+- [Neural time series and dependence](modules/neural-time-series-and-dependence.md)
 
 ## Assessment
 

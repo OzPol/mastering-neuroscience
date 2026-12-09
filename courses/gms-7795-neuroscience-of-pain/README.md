@@ -7,7 +7,7 @@ diseases: ["spinal-cord-injury"]
 prerequisites: ["gms-6705-functional-human-neuroanatomy-i"]
 ufPrerequisites: ["gms-6705-functional-human-neuroanatomy-i"]
 references: ["uf-neuroscience-handbook", "iasp-pain", "mit-neuroscience"]
-modules: ["transduction-and-ascending-pathways", "modulation-and-sensitization", "clinical-and-experimental-evidence"]
+modules: ["transduction-and-ascending-pathways", "spinal-and-supraspinal-processing", "modulation-and-sensitization", "acute-and-chronic-pain", "neuropathic-pain", "trigeminal-neuralgia", "clinical-and-experimental-evidence"]
 ---
 
 # GMS 7795 — Neuroscience of Pain
@@ -16,9 +16,9 @@ modules: ["transduction-and-ascending-pathways", "modulation-and-sensitization",
 
 ## Course scope
 
-Follow pain through transduction, ascending pathways, and modulation, with comparison of acute, chronic, and neuropathic conditions. [\[1\]](#ref-1)[\[2\]](#ref-2)[\[3\]](#ref-3)
+Study pain perception, transmission, and modulation across normal and pathological settings. The supplied topics include major pathways, relevant neural structures and molecular processes, acute and chronic pain, neuropathic pain and trigeminal neuralgia, and evidence on current and emerging management approaches. The course connects protective regulation to what can be measured in a person or a neural preparation. [\[1\]](#ref-1)[\[2\]](#ref-2)[\[3\]](#ref-3)
 
-**Basis** · Course outline and objectives supplied for the curriculum
+**Basis** · Supplied course description and objectives, organized into lessons with linked readings and original practice.
 
 ## Connections
 
@@ -29,18 +29,23 @@ Follow pain through transduction, ascending pathways, and modulation, with compa
 
 ## Learning objectives
 
-- Distinguish nociceptive signaling, pain perception, and modulation.
-- Trace candidate mechanisms underlying neuropathic and trigeminal pain cases.
+- Explain nociceptive transduction, transmission, pain perception, and modulation and their role in protective physiological behavior. · [Nociceptive transduction and ascending pathways](modules/transduction-and-ascending-pathways.md), [Spinal and supraspinal processing](modules/spinal-and-supraspinal-processing.md), [Descending modulation and sensitization](modules/modulation-and-sensitization.md)
+- Compare acute and chronic mechanisms, neuropathic pain, and trigeminal neuralgia. · [Acute and chronic pain mechanisms](modules/acute-and-chronic-pain.md), [Neuropathic pain](modules/neuropathic-pain.md), [Trigeminal neuralgia and facial pathways](modules/trigeminal-neuralgia.md)
+- Interpret experimental and clinical evidence for candidate management strategies. · [Clinical and experimental management evidence](modules/clinical-and-experimental-evidence.md)
 
 ## Modules
 
-- [Transduction and ascending pathways](modules/transduction-and-ascending-pathways.md)
-- [Modulation and sensitization](modules/modulation-and-sensitization.md)
-- [Clinical and experimental evidence](modules/clinical-and-experimental-evidence.md)
+- [Nociceptive transduction and ascending pathways](modules/transduction-and-ascending-pathways.md)
+- [Spinal and supraspinal processing](modules/spinal-and-supraspinal-processing.md)
+- [Descending modulation and sensitization](modules/modulation-and-sensitization.md)
+- [Acute and chronic pain mechanisms](modules/acute-and-chronic-pain.md)
+- [Neuropathic pain](modules/neuropathic-pain.md)
+- [Trigeminal neuralgia and facial pathways](modules/trigeminal-neuralgia.md)
+- [Clinical and experimental management evidence](modules/clinical-and-experimental-evidence.md)
 
 ## Assessment
 
-Map two pain vignettes to transduction, transmission, and modulation mechanisms and identify uncertainties in each.
+Map two teaching cases to peripheral signaling, central processing, perception, and modulation. Explain a proposed mechanism and compare the evidence needed for a physiological claim with the evidence needed for an intervention claim.
 
 ## References
 

@@ -1,32 +1,38 @@
 ---
-title: "Sensory and motor systems"
-status: "study-guide"
-references: ["mit-neuroscience", "openstax-neuroscience"]
+title: "Primary sensory and motor pathways"
+status: "lesson"
+references: ["openstax-neuroscience", "mit-neuroscience"]
 ---
 
-# Sensory and motor systems
+# Primary sensory and motor pathways
 
 ## Learning objective
 
-Trace a stimulus and a movement through representative inputs, central processing, and outputs.
+Trace the flow from stimulus to receptor, afferent axon, central integration, and efferent response.
 
-## Assigned reading
+## Lesson
 
-- 9.01 Neuroscience Topics and Readings [\[1\]](#ref-1)
-- Introduction to Behavioral Neuroscience [\[2\]](#ref-2)
+Trace the flow from stimulus to receptor, afferent axon, central integration, and efferent response. A withdrawal reflex can be organized in the spinal cord while information about the stimulus also ascends. [\[1\]](#ref-1)[\[2\]](#ref-2)
 
-## Apply it
+## Practice
 
-Apply the chapter’s learning objective to an example from the reading as part of the [course assessment](../README.md#assessment). Record the evidence you used.
+Draw a withdrawal reflex and mark one point at which a sensory signal can branch toward the brain.
+
+<details>
+<summary>Check your work</summary>
+
+Sensory afferents reach spinal circuitry, where interneurons can recruit motor neurons. Parallel ascending projections carry information toward the brain.
+
+</details>
 
 ## References
 
 <!-- references:start -->
 
 <a name="ref-1"></a>
-**[1]** MIT OpenCourseWare, “[9.01 Neuroscience Topics and Readings](https://ocw.mit.edu/courses/9-01-introduction-to-neuroscience-fall-2007/pages/readings/)”, 2007.
+**[1]** OpenStax, “[Introduction to Behavioral Neuroscience](https://openstax.org/details/books/introduction-behavioral-neuroscience)”, 2024.
 
 <a name="ref-2"></a>
-**[2]** OpenStax, “[Introduction to Behavioral Neuroscience](https://openstax.org/details/books/introduction-behavioral-neuroscience)”, 2024.
+**[2]** MIT OpenCourseWare, “[9.01 Neuroscience Topics and Readings](https://ocw.mit.edu/courses/9-01-introduction-to-neuroscience-fall-2007/pages/readings/)”, 2007.
 
 <!-- references:end -->

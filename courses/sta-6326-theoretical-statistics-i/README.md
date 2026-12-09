@@ -5,7 +5,7 @@ origin: "prerequisite"
 prerequisites: ["mac-2313-calculus-iii"]
 ufPrerequisites: ["mac-2313-calculus-iii"]
 references: ["uf-statistics", "mit-probability", "mit-statistics"]
-modules: ["probability-and-distributions", "transforms-and-sampling", "convergence-and-limits"]
+modules: ["probability-and-distributions", "conditional-laws-and-expectation", "transforms-and-sampling", "joint-transformations-and-distributions", "convergence-and-limits", "convergence-and-asymptotic-approximations"]
 ---
 
 # STA 6326 — Theoretical Statistics I
@@ -31,8 +31,11 @@ Build probability theory for inference through distributions, expectation, trans
 ## Modules
 
 - [Probability and distributions](modules/probability-and-distributions.md)
+- [Conditional laws and expectation](modules/conditional-laws-and-expectation.md)
 - [Transforms and sampling](modules/transforms-and-sampling.md)
+- [Joint transformations and distributions](modules/joint-transformations-and-distributions.md)
 - [Convergence and limits](modules/convergence-and-limits.md)
+- [Convergence and asymptotic approximations](modules/convergence-and-asymptotic-approximations.md)
 
 ## Assessment
 

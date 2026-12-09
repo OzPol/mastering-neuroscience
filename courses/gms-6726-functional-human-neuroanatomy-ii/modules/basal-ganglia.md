@@ -1,24 +1,29 @@
 ---
-title: "Basal ganglia"
-status: "study-guide"
-references: ["mit-neuroscience", "mit-brain-structure", "openstax-neuroscience"]
+title: "Basal ganglia and action selection"
+status: "lesson"
+references: ["mit-neuroscience", "mit-brain-structure"]
 ---
 
-# Basal ganglia
+# Basal ganglia and action selection
 
 ## Learning objective
 
-Trace major loops and describe how their disruption changes movement and action selection.
+Trace cortical input, striatum, pallidal output, thalamus, and return to cortex.
 
-## Assigned reading
+## Lesson
 
-- 9.01 Neuroscience Topics and Readings [\[1\]](#ref-1)
-- 9.14 Brain Structure and Its Origins [\[2\]](#ref-2)
-- Introduction to Behavioral Neuroscience [\[3\]](#ref-3)
+Trace cortical input, striatum, pallidal output, thalamus, and return to cortex. The loops shape selection and vigor across contexts, and a single pathway diagram is a simplified model. [\[1\]](#ref-1)[\[2\]](#ref-2)
 
-## Apply it
+## Practice
 
-Apply the chapter’s learning objective to an example from the reading as part of the [course assessment](../README.md#assessment). Record the evidence you used.
+Which cortical comparison would distinguish weak muscle force from an impaired ability to initiate a movement sequence?
+
+<details>
+<summary>Check your work</summary>
+
+Measure force in a cued isometric task separately from onset latency, sequence completion, and changes with external cues.
+
+</details>
 
 ## References
 
@@ -29,8 +34,5 @@ Apply the chapter’s learning objective to an example from the reading as part 
 
 <a name="ref-2"></a>
 **[2]** MIT OpenCourseWare, “[9.14 Brain Structure and Its Origins](https://ocw.mit.edu/courses/9-14-brain-structure-and-its-origins-spring-2014/)”, 2014.
-
-<a name="ref-3"></a>
-**[3]** OpenStax, “[Introduction to Behavioral Neuroscience](https://openstax.org/details/books/introduction-behavioral-neuroscience)”, 2024.
 
 <!-- references:end -->

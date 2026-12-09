@@ -7,7 +7,7 @@ prerequisites: ["gms-6705-functional-human-neuroanatomy-i", "apk-2105c-applied-h
 ufPrerequisites: ["gms-6705-functional-human-neuroanatomy-i"]
 ufSuggested: ["gms-6726-functional-human-neuroanatomy-ii"]
 references: ["uf-neuroscience-handbook", "openstax-anatomy", "openstax-neuroscience"]
-modules: ["thermoregulation", "fluid-balance-and-thirst", "energy-balance-and-feeding", "model-comparison"]
+modules: ["feedback-and-anticipation", "thermoregulation", "fluid-balance-and-thirst", "energy-balance-and-feeding", "endocrine-neural-integration", "model-comparison", "homeostatic-disruption"]
 ---
 
 # GMS 6758 — Homeostasis and the Brain
@@ -16,11 +16,9 @@ modules: ["thermoregulation", "fluid-balance-and-thirst", "energy-balance-and-fe
 
 ## Course scope
 
-Study how the brain integrates endocrine, neural, and behavioral responses to regulate body temperature, fluids, and energy. [\[1\]](#ref-1)[\[2\]](#ref-2)
+Explain the neural mechanisms behind thermoregulation, body-fluid regulation including drinking, and energy balance including feeding. For each system, connect brain circuits, endocrine signaling, physiological effectors, and behavior. Evaluate animal and human methods and apply the resulting models to health and disease research. [\[1\]](#ref-1)[\[2\]](#ref-2)[\[3\]](#ref-3)
 
-**Open textbook** · Introduction to Behavioral Neuroscience [\[3\]](#ref-3)
-
-**Basis** · Course outline and objectives supplied for the curriculum
+**Basis** · Supplied course description and objectives, organized into lessons with linked readings and original practice.
 
 ## Connections
 
@@ -31,19 +29,23 @@ Study how the brain integrates endocrine, neural, and behavioral responses to re
 
 ## Learning objectives
 
-- Trace physiological signals through homeostatic circuits to effector and behavioral outputs.
-- Evaluate methods that link neural activity to integrated regulation.
+- Trace the mechanisms that regulate temperature, body fluid, and energetic state. · [Thermoregulation](modules/thermoregulation.md), [Fluid balance and thirst](modules/fluid-balance-and-thirst.md), [Energy balance and feeding](modules/energy-balance-and-feeding.md)
+- Explain the interaction of neural, endocrine, physiological, and behavioral signals under perturbation. · [Feedback and anticipatory control](modules/feedback-and-anticipation.md), [Endocrine and neural integration](modules/endocrine-neural-integration.md)
+- Interpret experimental and clinical findings and evaluate competing models and measurement methods. · [Evaluating homeostatic models and methods](modules/model-comparison.md), [Homeostatic disruption in research](modules/homeostatic-disruption.md)
 
 ## Modules
 
+- [Feedback and anticipatory control](modules/feedback-and-anticipation.md)
 - [Thermoregulation](modules/thermoregulation.md)
 - [Fluid balance and thirst](modules/fluid-balance-and-thirst.md)
 - [Energy balance and feeding](modules/energy-balance-and-feeding.md)
-- [Model comparison](modules/model-comparison.md)
+- [Endocrine and neural integration](modules/endocrine-neural-integration.md)
+- [Evaluating homeostatic models and methods](modules/model-comparison.md)
+- [Homeostatic disruption in research](modules/homeostatic-disruption.md)
 
 ## Assessment
 
-Build a feedback model for one regulated variable and explain how a cited experiment tests its neural components.
+Draw and compare the temperature, fluid, and energy feedback systems. For one experimental or clinical paper, determine which components and timescales were measured and which parts of the proposed circuit remain inferred.
 
 ## References
 

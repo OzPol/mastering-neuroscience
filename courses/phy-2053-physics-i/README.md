@@ -3,7 +3,7 @@ code: "PHY 2053"
 title: "Physics I"
 origin: "prerequisite"
 references: ["uf-physics", "mit-mechanics", "openstax-physics"]
-modules: ["motion-force-and-energy", "rotation-and-fluids", "oscillations-and-waves"]
+modules: ["motion-force-and-energy", "momentum-and-impulses", "rotation-and-fluids", "pressure-flow-and-resistance", "oscillations-and-waves", "frequency-wavelength-and-wave-speed"]
 ---
 
 # PHY 2053 — Physics I
@@ -26,8 +26,11 @@ Use mechanics, energy, fluids, and waves to reason about biological systems and 
 ## Modules
 
 - [Motion, force, and energy](modules/motion-force-and-energy.md)
+- [Momentum and impulses](modules/momentum-and-impulses.md)
 - [Rotation and fluids](modules/rotation-and-fluids.md)
+- [Pressure, flow, and resistance](modules/pressure-flow-and-resistance.md)
 - [Oscillations and waves](modules/oscillations-and-waves.md)
+- [Frequency, wavelength, and wave speed](modules/frequency-wavelength-and-wave-speed.md)
 
 ## Assessment
 

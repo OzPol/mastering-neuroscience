@@ -16,10 +16,12 @@ An independent neuroscience curriculum that connects molecular and cellular mech
 
 ## How to study
 
-1. Start with the relevant prerequisite courses and use their assessments to check your preparation. Each course lists a project study order and published UF prerequisites where a specific route has been verified.
+1. Open [Fundamentals of Neuroscience](courses/gms-6007-fundamentals-of-neuroscience/README.md) for the core sequence. Use the relevant prerequisite courses and assessments when you need to check your preparation. The [General Chemistry I course test](courses/chm-2045-general-chemistry-i/README.md#assessment) has questions and a separate answer key.
 2. Work through the core chapters in order. Each course opens to a chapter list. The chapter pages include learning objectives, linked readings, and practice. Worked lessons also include examples and answer checks. Study guides identify the chapters still being expanded.
 3. Follow one or more depth paths. Analyze public or simulated data for computation and laboratory exercises, and keep assumptions, code, and interpretation with your results.
 4. Finish by reading across the eight research areas and assembling the capstone portfolio.
+
+Open the [topic graph](https://ozpol.github.io/mastering-neuroscience/graph/) to see topics and subtopics as nodes and open the chapters that cover them.
 
 The course set includes both GMS 7795 topics, each with its own directory. The research survey links the eight research areas to eleven disease focus areas.
 
@@ -151,11 +153,17 @@ This index connects the curriculum to catalog records, OpenStax textbooks and se
 | [Intestinal infections establish antigen-specific, long-lived memory CD4+ T cells in the brain and meninges](https://doi.org/10.1038/s41593-026-02428-4) | A. Fleming et al. | Primary research |
 | [Adult Mouse Brain Reference Atlas](https://brain-map.org/support/documentation/adult-mouse-brain-reference-atlas) | Allen Institute for Brain Science | Reference atlas |
 | [Aging Mouse Brain Taxonomy](https://brain-map.org/our-research/cell-type-taxonomies/aging-mouse-brain-taxonomy) | Allen Institute for Brain Science | Dataset |
+| [Binucleated human bone marrow-derived mesenchymal cells can be formed during neural-like differentiation with independence of any cell fusion events](https://doi.org/10.1038/s41598-022-24996-8) | C. Bueno et al. | Primary research |
+| [Stable fusion of bone marrow-derived cells with Purkinje neurons enables long-term nuclear integration](https://doi.org/10.1186/s10020-026-01685-0) | E. Meyer et al. | Primary research |
 | [An Introduction to Statistical Learning with Applications in Python](https://www.statlearning.com/) | G. James, D. Witten, T. Hastie, R. Tibshirani, and J. Taylor | Open textbook and labs |
 | [Lifespan single-cell transcriptomic atlas of the human prefrontal cortex](https://doi.org/10.1038/s41586-026-10271-7) | H. Yang et al. | Primary research |
 | [How to Design a Clinical Study](https://catalyst.harvard.edu/courses/ctd/syllabus/) | Harvard Catalyst | Public course syllabus |
 | [Fundamentals of Neuroscience, Part 1: The Electrical Properties of the Neuron](https://pll.harvard.edu/course/fundamentals-neuroscience-part-1-electrical-properties-neuron) | Harvard University | Public course outline |
 | [Fundamentals of Neuroscience, Part 2: Neurons and Networks](https://pll.harvard.edu/course/fundamentals-neuroscience-part-2-neurons-and-networks) | Harvard University | Public course outline |
+| [Contribution of transplanted bone marrow cells to Purkinje neurons in human adult brains](https://pmc.ncbi.nlm.nih.gov/articles/PMC149963/) | J. M. Weimann et al. | Primary research |
+| [Organic Chemistry: A Tenth Edition](https://openstax.org/details/books/organic-chemistry) | John McMurry | Open textbook |
+| [Aberrant cerebellar Purkinje cell function repaired in vivo by fusion with infiltrating bone marrow-derived cells](https://pmc.ncbi.nlm.nih.gov/articles/PMC5954067/) | K. Kemp et al. | Primary research |
+| [Cell fusion in the brain: two cells forward, one cell back](https://pmc.ncbi.nlm.nih.gov/articles/PMC4201757/) | K. Kemp, A. Wilkins, and N. Scolding | Review |
 | [Lineage-resolved atlas of the developing human cortex](https://doi.org/10.1038/s41586-025-09033-8) | M. G. Keefe et al. | Primary research |
 | [Functional connectomics spanning multiple areas of mouse visual cortex](https://doi.org/10.1038/s41586-025-08790-w) | MICrONS Consortium et al. | Primary research |
 | [Biological Engineering Communication Kit](https://mitcommlab.mit.edu/be/commkit/) | MIT Biological Engineering Communication Lab | Writing guides |
@@ -188,10 +196,13 @@ This index connects the curriculum to catalog records, OpenStax textbooks and se
 | [9.40 Introduction to Neural Computation](https://ocw.mit.edu/courses/9-40-introduction-to-neural-computation-spring-2018/pages/syllabus/) | MIT OpenCourseWare | Open course |
 | [HST.151 Principles of Pharmacology](https://ocw.mit.edu/courses/hst-151-principles-of-pharmacology-spring-2005/) | MIT OpenCourseWare | Open course |
 | [HST.583 Functional Magnetic Resonance Imaging](https://ocw.mit.edu/courses/hst-583-functional-magnetic-resonance-imaging-data-acquisition-and-analysis-fall-2008/) | MIT OpenCourseWare | Open course |
+| [Nuclear Medicine](https://www.nibib.nih.gov/sites/default/files/Nuclear%20Medicine%20Fact%20Sheet%202016-english_FINAL.pdf) | National Institute of Biomedical Imaging and Bioengineering | Technical reference |
 | [Drugs, Brains, and Behavior: Drugs and the Brain](https://nida.nih.gov/publications/drugs-brains-behavior-science-addiction/drugs-brain) | National Institute on Drug Abuse | Research primer |
+| [Introduction to Fluorescence Microscopy](https://www.microscopyu.com/techniques/fluorescence/introduction-to-fluorescence-microscopy) | Nikon MicroscopyU | Technical reference |
 | [A cortical basis for perception of internal gut sensations](https://doi.org/10.1038/s41586-026-11340-7) | O. Rafael et al. | Primary research |
 | [OpenNeuro](https://openneuro.org/) | OpenNeuro | Open data archive |
 | [Anatomy and Physiology 2e](https://openstax.org/details/books/anatomy-and-physiology-2e) | OpenStax | Open textbook |
+| [Anatomy and Physiology 2e, sec. 1.7, “Medical Imaging”](https://openstax.org/books/anatomy-and-physiology-2e/pages/1-7-medical-imaging) | OpenStax | Textbook section |
 | [Anatomy and Physiology 2e, sec. 12.5, “Communication Between Neurons”](https://openstax.org/books/anatomy-and-physiology-2e/pages/12-5-communication-between-neurons) | OpenStax | Textbook section |
 | [Behavioral Neuroscience, ch. 5, “Key Terms”](https://openstax.org/books/introduction-behavioral-neuroscience/pages/5-key-terms) | OpenStax | Textbook section |
 | [Behavioral Neuroscience, sec. 1.1, “Building a Nervous System”](https://openstax.org/books/introduction-behavioral-neuroscience/pages/1-1-building-a-nervous-system) | OpenStax | Textbook section |
@@ -201,6 +212,8 @@ This index connects the curriculum to catalog records, OpenStax textbooks and se
 | [Behavioral Neuroscience, sec. 2.4, “Mechanisms of Neural Signaling”](https://openstax.org/books/introduction-behavioral-neuroscience/pages/2-4-mechanisms-of-neural-signaling) | OpenStax | Textbook section |
 | [Biology 2e](https://openstax.org/details/books/biology-2e) | OpenStax | Open textbook |
 | [Chemistry 2e](https://openstax.org/details/books/chemistry-2e) | OpenStax | Open textbook |
+| [Chemistry 2e, ch. 17, “Electrochemistry”](https://openstax.org/books/chemistry-2e/pages/17-introduction) | OpenStax | Textbook chapter |
+| [Chemistry 2e, sec. 4.3, “Reaction Stoichiometry”](https://openstax.org/books/chemistry-2e/pages/4-3-reaction-stoichiometry) | OpenStax | Textbook section |
 | [College Physics 2e](https://openstax.org/details/books/college-physics-2e) | OpenStax | Open textbook |
 | [Introduction to Behavioral Neuroscience](https://openstax.org/details/books/introduction-behavioral-neuroscience) | OpenStax | Open textbook |
 | [Introductory Statistics 2e](https://openstax.org/details/books/introductory-statistics-2e) | OpenStax | Open textbook |
@@ -208,6 +221,7 @@ This index connects the curriculum to catalog records, OpenStax textbooks and se
 | [Python Programming, sec. 1.1, “Background”](https://openstax.org/books/introduction-python-programming/pages/1-1-background) | OpenStax | Textbook section |
 | [Shared representations in brains and models reveal a two-route cortical organization during scene perception](https://doi.org/10.1038/s42003-026-10169-0) | P. Marcos-Manchón et al. | Primary research |
 | [A neuronal code for object representation and memory in the human amygdala and hippocampus](https://doi.org/10.1038/s41467-025-56793-y) | R. Cao et al. | Primary research |
+| [SARS-CoV-2 infection and viral fusogens cause neuronal and glial fusion that compromises neuronal activity](https://doi.org/10.1126/sciadv.adg2248) | R. Martínez-Mármol et al. | Primary research |
 | [The revised IASP definition of pain: concepts, challenges, and compromises](https://pmc.ncbi.nlm.nih.gov/articles/PMC7680716/) | S. N. Raja et al. | Open research article |
 | [STATS 331 Survival Analysis](https://bulletin.stanford.edu/courses/stats-331) | Stanford University | Course outline |
 | [Applied Physiology and Kinesiology](https://catalog.ufl.edu/UGRD/colleges-schools/UGHHU/APK_BSAP/) | University of Florida | Undergraduate catalog |
@@ -235,6 +249,8 @@ This index connects the curriculum to catalog records, OpenStax textbooks and se
 ## Developing the curriculum
 
 The same Markdown serves GitHub and the website. A course directory includes its UF code and title slug. The course README holds its scope, preparation, outcomes, chapter links, assessment, and citations. The course’s `modules/` directory holds the chapter pages. The build derives the table of contents, chapter navigation, search, and graph from these files and `curriculum.json`.
+
+The topic graph’s editable hierarchy and chapter connections live in `topics.json`. Each subtopic references one or more chapters by course ID and chapter ID.
 
 Add each source to `references.json` using a stable ID and its canonical publisher, institution, or DOI URL. List source IDs under `references` in each document’s front matter in citation order. Link in-text numbers to `#ref-N`, for example `[\[1\]](#ref-1)`. Place each citation beside the finding, worked example, or assigned reading it supports. End each chapter with practice and a way to check the answer when the material supports one.
 

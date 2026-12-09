@@ -1,23 +1,29 @@
 ---
 title: "Orientation and sectional anatomy"
-status: "study-guide"
-references: ["mit-brain-structure", "openstax-neuroscience"]
+status: "lesson"
+references: ["mit-brain-structure"]
 ---
 
 # Orientation and sectional anatomy
 
 ## Learning objective
 
-Identify planes, landmarks, and the changing layout from spinal cord to midbrain.
+Recognize spinal cord, medulla, pons, and midbrain on sections using cavities, surface landmarks, and surrounding pathways.
 
-## Assigned reading
+## Lesson
 
-- 9.14 Brain Structure and Its Origins [\[1\]](#ref-1)
-- Introduction to Behavioral Neuroscience [\[2\]](#ref-2)
+Recognize spinal cord, medulla, pons, and midbrain on sections using cavities, surface landmarks, and surrounding pathways. Orientation before tract identification keeps laterality and level consistent. [\[1\]](#ref-1)
 
-## Apply it
+## Practice
 
-Apply the chapter’s learning objective to an example from the reading as part of the [course assessment](../README.md#assessment). Record the evidence you used.
+Label the dorsal and ventral directions in a pons section and identify which cavity separates its dorsal surface from the cerebellum.
+
+<details>
+<summary>Check your work</summary>
+
+The fourth ventricle lies dorsally to the pons and ventrally to the cerebellum. Use surrounding landmarks to set left and right before naming a tract.
+
+</details>
 
 ## References
 
@@ -25,8 +31,5 @@ Apply the chapter’s learning objective to an example from the reading as part 
 
 <a name="ref-1"></a>
 **[1]** MIT OpenCourseWare, “[9.14 Brain Structure and Its Origins](https://ocw.mit.edu/courses/9-14-brain-structure-and-its-origins-spring-2014/)”, 2014.
-
-<a name="ref-2"></a>
-**[2]** OpenStax, “[Introduction to Behavioral Neuroscience](https://openstax.org/details/books/introduction-behavioral-neuroscience)”, 2024.
 
 <!-- references:end -->

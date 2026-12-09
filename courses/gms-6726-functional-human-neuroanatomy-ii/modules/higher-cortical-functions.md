@@ -1,23 +1,29 @@
 ---
-title: "Higher cortical functions"
-status: "study-guide"
-references: ["mit-human-brain", "openstax-neuroscience"]
+title: "Higher cortical function"
+status: "lesson"
+references: ["mit-human-brain"]
 ---
 
-# Higher cortical functions
+# Higher cortical function
 
 ## Learning objective
 
-Use network organization and lesion evidence to analyze language, attention, and executive behavior.
+Connect language, attention, and executive control with distributed cortical systems and their long-range connections.
 
-## Assigned reading
+## Lesson
 
-- 9.13 The Human Brain [\[1\]](#ref-1)
-- Introduction to Behavioral Neuroscience [\[2\]](#ref-2)
+Connect language, attention, and executive control with distributed cortical systems and their long-range connections. Use behavioral dissociation and anatomy together. [\[1\]](#ref-1)
 
-## Apply it
+## Practice
 
-Apply the chapter’s learning objective to an example from the reading as part of the [course assessment](../README.md#assessment). Record the evidence you used.
+A person omits targets on the left during a cancellation task. How would a field test help distinguish neglect from a primary visual field deficit?
+
+<details>
+<summary>Check your work</summary>
+
+Compare awareness and detection across tasks, including controlled field testing and tests with competing stimuli. Neglect can persist across multiple modalities and vary with attentional context.
+
+</details>
 
 ## References
 
@@ -25,8 +31,5 @@ Apply the chapter’s learning objective to an example from the reading as part 
 
 <a name="ref-1"></a>
 **[1]** MIT OpenCourseWare, “[9.13 The Human Brain](https://ocw.mit.edu/courses/9-13-the-human-brain-spring-2019/)”, 2019.
-
-<a name="ref-2"></a>
-**[2]** OpenStax, “[Introduction to Behavioral Neuroscience](https://openstax.org/details/books/introduction-behavioral-neuroscience)”, 2024.
 
 <!-- references:end -->

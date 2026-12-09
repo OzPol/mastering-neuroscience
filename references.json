@@ -600,5 +600,105 @@
     "type": "Open textbook",
     "url": "https://openstax.org/details/books/college-physics-2e",
     "title": "College Physics 2e"
+  },
+  "openstax-organic": {
+    "author": "John McMurry",
+    "year": "2023",
+    "type": "Open textbook",
+    "url": "https://openstax.org/details/books/organic-chemistry",
+    "title": "Organic Chemistry: A Tenth Edition"
+  },
+  "openstax-stoichiometry": {
+    "author": "OpenStax",
+    "year": "2019",
+    "type": "Textbook section",
+    "url": "https://openstax.org/books/chemistry-2e/pages/4-3-reaction-stoichiometry",
+    "title": "Chemistry 2e, sec. 4.3, “Reaction Stoichiometry”"
+  },
+  "openstax-electrochemistry": {
+    "author": "OpenStax",
+    "year": "2019",
+    "type": "Textbook chapter",
+    "url": "https://openstax.org/books/chemistry-2e/pages/17-introduction",
+    "title": "Chemistry 2e, ch. 17, “Electrochemistry”"
+  },
+  "openstax-medical-imaging": {
+    "author": "OpenStax",
+    "year": "2022",
+    "type": "Textbook section",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/1-7-medical-imaging",
+    "title": "Anatomy and Physiology 2e, sec. 1.7, “Medical Imaging”"
+  },
+  "nikon-fluorescence": {
+    "author": "Nikon MicroscopyU",
+    "year": "",
+    "type": "Technical reference",
+    "url": "https://www.microscopyu.com/techniques/fluorescence/introduction-to-fluorescence-microscopy",
+    "title": "Introduction to Fluorescence Microscopy"
+  },
+  "nibib-nuclear": {
+    "author": "National Institute of Biomedical Imaging and Bioengineering",
+    "year": "2016",
+    "type": "Technical reference",
+    "url": "https://www.nibib.nih.gov/sites/default/files/Nuclear%20Medicine%20Fact%20Sheet%202016-english_FINAL.pdf",
+    "title": "Nuclear Medicine"
+  },
+  "kemp-2014-neuronal-fusion": {
+    "author": "K. Kemp, A. Wilkins, and N. Scolding",
+    "title": "Cell fusion in the brain: two cells forward, one cell back",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4201757/",
+    "year": "2014",
+    "publication": "Acta Neuropathologica",
+    "type": "Review",
+    "volume": "128",
+    "pages": "629–638"
+  },
+  "human-purkinje-donor-cells": {
+    "author": "J. M. Weimann et al.",
+    "title": "Contribution of transplanted bone marrow cells to Purkinje neurons in human adult brains",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC149963/",
+    "year": "2003",
+    "publication": "Proceedings of the National Academy of Sciences",
+    "type": "Primary research",
+    "volume": "100",
+    "pages": "2088–2093"
+  },
+  "kemp-2018-purkinje-function": {
+    "author": "K. Kemp et al.",
+    "title": "Aberrant cerebellar Purkinje cell function repaired in vivo by fusion with infiltrating bone marrow-derived cells",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5954067/",
+    "year": "2018",
+    "publication": "Acta Neuropathologica",
+    "type": "Primary research",
+    "volume": "135",
+    "pages": "907–921"
+  },
+  "bueno-2022-binucleation": {
+    "author": "C. Bueno et al.",
+    "title": "Binucleated human bone marrow-derived mesenchymal cells can be formed during neural-like differentiation with independence of any cell fusion events",
+    "url": "https://doi.org/10.1038/s41598-022-24996-8",
+    "year": "2022",
+    "publication": "Scientific Reports",
+    "type": "Primary research",
+    "volume": "12",
+    "article": "20615"
+  },
+  "martinez-marmol-2023-neural-fusion": {
+    "author": "R. Martínez-Mármol et al.",
+    "title": "SARS-CoV-2 infection and viral fusogens cause neuronal and glial fusion that compromises neuronal activity",
+    "url": "https://doi.org/10.1126/sciadv.adg2248",
+    "year": "2023",
+    "publication": "Science Advances",
+    "type": "Primary research",
+    "volume": "9",
+    "article": "eadg2248"
+  },
+  "meyer-2026-purkinje-fusion": {
+    "author": "E. Meyer et al.",
+    "title": "Stable fusion of bone marrow-derived cells with Purkinje neurons enables long-term nuclear integration",
+    "url": "https://doi.org/10.1186/s10020-026-01685-0",
+    "year": "2026",
+    "publication": "Molecular Medicine",
+    "type": "Primary research"
   }
 }

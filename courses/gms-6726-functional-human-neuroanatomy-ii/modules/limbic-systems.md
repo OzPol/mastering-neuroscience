@@ -1,24 +1,29 @@
 ---
-title: "Limbic systems"
-status: "study-guide"
-references: ["mit-human-brain", "mit-neuroscience", "openstax-neuroscience"]
+title: "Limbic networks"
+status: "lesson"
+references: ["mit-human-brain", "mit-neuroscience"]
 ---
 
-# Limbic systems
+# Limbic networks
 
 ## Learning objective
 
-Connect hippocampal and amygdalar systems to memory and emotion.
+Distinguish hippocampal contributions to relational memory from amygdala contributions to emotional learning and salience.
 
-## Assigned reading
+## Lesson
 
-- 9.13 The Human Brain [\[1\]](#ref-1)
-- 9.01 Neuroscience Topics and Readings [\[2\]](#ref-2)
-- Introduction to Behavioral Neuroscience [\[3\]](#ref-3)
+Distinguish hippocampal contributions to relational memory from amygdala contributions to emotional learning and salience. The regions interact with cortex and other subcortical systems. [\[1\]](#ref-1)[\[2\]](#ref-2)
 
-## Apply it
+## Practice
 
-Apply the chapter’s learning objective to an example from the reading as part of the [course assessment](../README.md#assessment). Record the evidence you used.
+Design one task to examine episode memory and one to measure learning about emotionally salient cues.
+
+<details>
+<summary>Check your work</summary>
+
+Test recall or recognition of item–context associations for episode memory. Compare learned responses to cues paired with outcomes for emotional learning.
+
+</details>
 
 ## References
 
@@ -29,8 +34,5 @@ Apply the chapter’s learning objective to an example from the reading as part 
 
 <a name="ref-2"></a>
 **[2]** MIT OpenCourseWare, “[9.01 Neuroscience Topics and Readings](https://ocw.mit.edu/courses/9-01-introduction-to-neuroscience-fall-2007/pages/readings/)”, 2007.
-
-<a name="ref-3"></a>
-**[3]** OpenStax, “[Introduction to Behavioral Neuroscience](https://openstax.org/details/books/introduction-behavioral-neuroscience)”, 2024.
 
 <!-- references:end -->

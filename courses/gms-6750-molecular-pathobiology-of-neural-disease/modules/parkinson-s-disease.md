@@ -1,30 +1,36 @@
 ---
 title: "Parkinson’s disease"
-status: "study-guide"
-references: ["uf-neuroscience-handbook", "mit-neuroscience"]
+status: "lesson"
+references: ["mit-human-disease", "mit-neuroscience"]
 ---
 
 # Parkinson’s disease
 
 ## Learning objective
 
-Relate movement and nonmotor findings to circuitry and pathology.
+Connect dopaminergic pathway changes and other neuropathology to motor and nonmotor symptoms.
 
-## Assigned reading
+## Lesson
 
-- Online Biomedical Neuroscience Handbook [\[1\]](#ref-1)
-- 9.01 Neuroscience Topics and Readings [\[2\]](#ref-2)
+Connect dopaminergic pathway changes and other neuropathology to motor and nonmotor symptoms. A proposed molecular mechanism and an observed clinical feature need distinct measurements. [\[1\]](#ref-1)[\[2\]](#ref-2)
 
-## Apply it
+## Practice
 
-Apply the chapter’s learning objective to an example from the reading as part of the [course assessment](../README.md#assessment). Record the evidence you used.
+Why can a motor outcome improve without demonstration that neurodegeneration has slowed?
+
+<details>
+<summary>Check your work</summary>
+
+A change can reflect improved circuit performance or symptom control. Progression requires evidence from suitable longitudinal outcomes and comparators.
+
+</details>
 
 ## References
 
 <!-- references:start -->
 
 <a name="ref-1"></a>
-**[1]** University of Florida Department of Neuroscience, “[Online Biomedical Neuroscience Handbook](https://neuroscience.ufl.edu/programs/online-biomedical-neuroscience-handbook/)”.
+**[1]** MIT Course Catalog, “[Biology Subjects, Including 7.27 Principles of Human Disease and Aging](https://catalog.mit.edu/subjects/7/)”.
 
 <a name="ref-2"></a>
 **[2]** MIT OpenCourseWare, “[9.01 Neuroscience Topics and Readings](https://ocw.mit.edu/courses/9-01-introduction-to-neuroscience-fall-2007/pages/readings/)”, 2007.

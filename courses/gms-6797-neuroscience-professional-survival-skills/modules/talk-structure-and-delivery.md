@@ -1,6 +1,6 @@
 ---
 title: "Talk structure and delivery"
-status: "study-guide"
+status: "lesson"
 references: ["mit-communication"]
 ---
 
@@ -8,15 +8,22 @@ references: ["mit-communication"]
 
 ## Learning objective
 
-Design oral presentations and slides that connect the question, evidence, and interpretation.
+Connect the research question to a method and result before giving the interpretation.
 
-## Assigned reading
+## Lesson
 
-- Biological Engineering Communication Kit [\[1\]](#ref-1)
+Connect the research question to a method and result before giving the interpretation. Practice transition sentences and a short answer for likely questions about limitations. [\[1\]](#ref-1)
 
-## Apply it
+## Practice
 
-Apply the chapter’s learning objective to an example from the reading as part of the [course assessment](../README.md#assessment). Record the evidence you used.
+Write a transition from a methods slide to a results slide that tells listeners which comparison to watch.
+
+<details>
+<summary>Check your work</summary>
+
+Name the control and experimental groups, their shared outcome measure, and the predicted direction before presenting the result.
+
+</details>
 
 ## References
 

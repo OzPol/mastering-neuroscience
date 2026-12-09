@@ -4,7 +4,7 @@ title: "Integrated Principles of Biology I"
 origin: "original"
 corequisites: ["bsc-2010l-integrated-principles-of-biology-laboratory-i"]
 references: ["uf-biology", "mit-biology", "openstax-biology"]
-modules: ["cells-and-macromolecules", "energy-and-metabolism", "genetic-information"]
+modules: ["cells-and-macromolecules", "membranes-osmosis-and-transport", "energy-and-metabolism", "photosynthesis-and-cellular-respiration", "genetic-information", "cell-division-and-inheritance"]
 ---
 
 # BSC 2010 — Integrated Principles of Biology I
@@ -31,8 +31,11 @@ Study molecular and cellular organization, energy handling, inheritance, and the
 ## Modules
 
 - [Cells and macromolecules](modules/cells-and-macromolecules.md)
+- [Membranes, osmosis, and transport](modules/membranes-osmosis-and-transport.md)
 - [Energy and metabolism](modules/energy-and-metabolism.md)
+- [Photosynthesis and cellular respiration](modules/photosynthesis-and-cellular-respiration.md)
 - [Genetic information](modules/genetic-information.md)
+- [Cell division and inheritance](modules/cell-division-and-inheritance.md)
 
 ## Assessment
 

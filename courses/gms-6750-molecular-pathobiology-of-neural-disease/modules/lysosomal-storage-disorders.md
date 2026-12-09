@@ -1,24 +1,29 @@
 ---
-title: "Lysosomal storage disorders"
-status: "study-guide"
-references: ["mit-cell", "mit-biochemistry", "uf-neuroscience-handbook"]
+title: "Lysosomal storage diseases"
+status: "lesson"
+references: ["mit-cell", "mit-biochemistry", "mit-human-disease"]
 ---
 
-# Lysosomal storage disorders
+# Lysosomal storage diseases
 
 ## Learning objective
 
-Relate defects in cellular degradation to tissue and neural consequences.
+Explain how impaired degradation or trafficking can produce substrate accumulation and affects cells differently across tissues and developmental stages.
 
-## Assigned reading
+## Lesson
 
-- Cell Biology: Cell-Cell Interactions [\[1\]](#ref-1)
-- 7.05 General Biochemistry [\[2\]](#ref-2)
-- Online Biomedical Neuroscience Handbook [\[3\]](#ref-3)
+Explain how impaired degradation or trafficking can produce substrate accumulation and affects cells differently across tissues and developmental stages. [\[1\]](#ref-1)[\[2\]](#ref-2)[\[3\]](#ref-3)
 
-## Apply it
+## Practice
 
-Apply the chapter’s learning objective to an example from the reading as part of the [course assessment](../README.md#assessment). Record the evidence you used.
+Why does abnormal storage in two cell types not establish equal functional consequences?
+
+<details>
+<summary>Check your work</summary>
+
+Cell-specific turnover, demand, compensatory pathways, and developmental timing can differ. Compare measured dysfunction and target engagement by cell or tissue.
+
+</details>
 
 ## References
 
@@ -31,6 +36,6 @@ Apply the chapter’s learning objective to an example from the reading as part 
 **[2]** MIT OpenCourseWare, “[7.05 General Biochemistry](https://ocw.mit.edu/courses/7-05-general-biochemistry-spring-2020/)”, 2020.
 
 <a name="ref-3"></a>
-**[3]** University of Florida Department of Neuroscience, “[Online Biomedical Neuroscience Handbook](https://neuroscience.ufl.edu/programs/online-biomedical-neuroscience-handbook/)”.
+**[3]** MIT Course Catalog, “[Biology Subjects, Including 7.27 Principles of Human Disease and Aging](https://catalog.mit.edu/subjects/7/)”.
 
 <!-- references:end -->

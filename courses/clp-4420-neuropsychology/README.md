@@ -6,7 +6,7 @@ areas: ["cognition"]
 diseases: ["alzheimer-dementia", "stroke", "traumatic-brain-injury", "psychiatric-disorders"]
 prerequisites: ["psy-2012-general-psychology"]
 references: ["uf-clinical-psychology", "mit-human-brain", "mit-psychology", "openstax-neuroscience"]
-modules: ["cognitive-assessment", "brain-behavior-mapping", "clinical-reasoning"]
+modules: ["cognitive-assessment", "assessment-reliability-and-validity", "brain-behavior-mapping", "memory-systems-and-lesion-evidence", "attention-language-and-executive-tasks", "clinical-reasoning"]
 ---
 
 # CLP 4420 — Neuropsychology
@@ -35,7 +35,10 @@ Connect distributed neural systems to behavioral performance and interpret patte
 ## Modules
 
 - [Cognitive assessment](modules/cognitive-assessment.md)
+- [Assessment reliability and validity](modules/assessment-reliability-and-validity.md)
 - [Brain–behavior mapping](modules/brain-behavior-mapping.md)
+- [Memory systems and lesion evidence](modules/memory-systems-and-lesion-evidence.md)
+- [Attention, language, and executive tasks](modules/attention-language-and-executive-tasks.md)
 - [Clinical reasoning](modules/clinical-reasoning.md)
 
 ## Assessment

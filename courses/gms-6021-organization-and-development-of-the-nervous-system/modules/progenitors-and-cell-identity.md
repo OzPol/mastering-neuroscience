@@ -1,24 +1,29 @@
 ---
-title: "Progenitors and cell identity"
-status: "study-guide"
-references: ["cortical-lineage", "uf-neuroscience-handbook", "openstax-development"]
+title: "Generation of neuronal and glial cell types"
+status: "lesson"
+references: ["cortical-lineage", "openstax-development"]
 ---
 
-# Progenitors and cell identity
+# Generation of neuronal and glial cell types
 
 ## Learning objective
 
-Distinguish cell generation, fate specification, and lineage tracing.
+Distinguish progenitor expansion, neurogenesis, and gliogenesis.
 
-## Assigned reading
+## Lesson
 
-- Lineage-resolved atlas of the developing human cortex [\[1\]](#ref-1)
-- Online Biomedical Neuroscience Handbook [\[2\]](#ref-2)
-- Behavioral Neuroscience, ch. 5, “Key Terms” [\[3\]](#ref-3)
+Distinguish progenitor expansion, neurogenesis, and gliogenesis. Lineage observations link descendants to progenitors and allow hypotheses about how developmental timing shapes output. [\[1\]](#ref-1)[\[2\]](#ref-2)
 
-## Apply it
+## Practice
 
-Apply the chapter’s learning objective to an example from the reading as part of the [course assessment](../README.md#assessment). Record the evidence you used.
+A progenitor lineage has fewer neurons but normal survival among the neurons produced. Name one process to examine before attributing the difference to migration.
+
+<details>
+<summary>Check your work</summary>
+
+Test division, cell-cycle exit, and differentiation. A reduction in neuron production can precede and be independent of migration.
+
+</details>
 
 ## References
 
@@ -28,9 +33,6 @@ Apply the chapter’s learning objective to an example from the reading as part 
 **[1]** M. G. Keefe et al, “[Lineage-resolved atlas of the developing human cortex](https://doi.org/10.1038/s41586-025-09033-8)”, Nature, vol. 647, pp. 194–202, 2025.
 
 <a name="ref-2"></a>
-**[2]** University of Florida Department of Neuroscience, “[Online Biomedical Neuroscience Handbook](https://neuroscience.ufl.edu/programs/online-biomedical-neuroscience-handbook/)”.
-
-<a name="ref-3"></a>
-**[3]** OpenStax, “[Behavioral Neuroscience, ch. 5, “Key Terms”](https://openstax.org/books/introduction-behavioral-neuroscience/pages/5-key-terms)”, 2024.
+**[2]** OpenStax, “[Behavioral Neuroscience, ch. 5, “Key Terms”](https://openstax.org/books/introduction-behavioral-neuroscience/pages/5-key-terms)”, 2024.
 
 <!-- references:end -->

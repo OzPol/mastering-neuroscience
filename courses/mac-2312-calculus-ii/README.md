@@ -4,7 +4,7 @@ title: "Calculus II"
 origin: "prerequisite"
 prerequisites: ["mac-2311-calculus-i"]
 references: ["uf-mathematics", "mit-calculus"]
-modules: ["integration-methods", "improper-integrals-and-sequences", "power-series"]
+modules: ["integration-methods", "integration-by-parts-and-substitution", "improper-integrals-and-sequences", "convergence-tests-and-bounds", "power-series", "taylor-approximation-and-remainder"]
 ---
 
 # MAC 2312 — Calculus II
@@ -29,8 +29,11 @@ Expand integration techniques and study series used to approximate time-varying 
 ## Modules
 
 - [Integration methods](modules/integration-methods.md)
+- [Integration by parts and substitution](modules/integration-by-parts-and-substitution.md)
 - [Improper integrals and sequences](modules/improper-integrals-and-sequences.md)
+- [Convergence tests and bounds](modules/convergence-tests-and-bounds.md)
 - [Power series](modules/power-series.md)
+- [Taylor approximation and remainder](modules/taylor-approximation-and-remainder.md)
 
 ## Assessment
 

@@ -4,7 +4,7 @@ title: "Research Methods"
 origin: "original"
 prerequisites: ["sta-2023-statistics"]
 references: ["harvard-studies", "mit-brain-statistics"]
-modules: ["questions-designs-and-causal-claims", "measurement-and-samples", "ethics-reporting-and-reproducibility"]
+modules: ["questions-designs-and-causal-claims", "experiments-cohorts-and-causal-assumptions", "measurement-and-samples", "construct-validity-and-missing-data", "ethics-reporting-and-reproducibility", "protocol-and-analysis-plans"]
 ---
 
 # HSC 3057 — Research Methods
@@ -29,8 +29,11 @@ Plan and appraise health-science studies from question formulation through measu
 ## Modules
 
 - [Questions, designs, and causal claims](modules/questions-designs-and-causal-claims.md)
+- [Experiments, cohorts, and causal assumptions](modules/experiments-cohorts-and-causal-assumptions.md)
 - [Measurement and samples](modules/measurement-and-samples.md)
+- [Construct validity and missing data](modules/construct-validity-and-missing-data.md)
 - [Ethics, reporting, and reproducibility](modules/ethics-reporting-and-reproducibility.md)
+- [Protocol and analysis plans](modules/protocol-and-analysis-plans.md)
 
 ## Assessment
 

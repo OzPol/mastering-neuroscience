@@ -1,32 +1,38 @@
 ---
-title: "Histology and labeling"
-status: "study-guide"
-references: ["uf-neuroscience-handbook", "allen-atlas"]
+title: "Histology and immunolabeling"
+status: "lesson"
+references: ["allen-atlas", "nikon-fluorescence"]
 ---
 
-# Histology and labeling
+# Histology and immunolabeling
 
 ## Learning objective
 
-Compare stain and immunolabel targets and interpret supplied reagent and preparation calculations.
+Distinguish contrast from general stains and target-associated labeling.
 
-## Assigned reading
+## Lesson
 
-- Online Biomedical Neuroscience Handbook [\[1\]](#ref-1)
-- Adult Mouse Brain Reference Atlas [\[2\]](#ref-2)
+Distinguish contrast from general stains and target-associated labeling. Interpret the controls needed to connect a spatial signal to a molecule or cell class. [\[1\]](#ref-1)[\[2\]](#ref-2)
 
-## Apply it
+## Practice
 
-Apply the chapter’s learning objective to an example from the reading as part of the [course assessment](../README.md#assessment). Record the evidence you used.
+A fluorescent pattern is also present in a no-primary control. What possible contributions need evaluation?
+
+<details>
+<summary>Check your work</summary>
+
+Nonspecific signal from other steps, autofluorescence, and instrument background need assessment before the pattern is attributed to target recognition.
+
+</details>
 
 ## References
 
 <!-- references:start -->
 
 <a name="ref-1"></a>
-**[1]** University of Florida Department of Neuroscience, “[Online Biomedical Neuroscience Handbook](https://neuroscience.ufl.edu/programs/online-biomedical-neuroscience-handbook/)”.
+**[1]** Allen Institute for Brain Science, “[Adult Mouse Brain Reference Atlas](https://brain-map.org/support/documentation/adult-mouse-brain-reference-atlas)”.
 
 <a name="ref-2"></a>
-**[2]** Allen Institute for Brain Science, “[Adult Mouse Brain Reference Atlas](https://brain-map.org/support/documentation/adult-mouse-brain-reference-atlas)”.
+**[2]** Nikon MicroscopyU, “[Introduction to Fluorescence Microscopy](https://www.microscopyu.com/techniques/fluorescence/introduction-to-fluorescence-microscopy)”.
 
 <!-- references:end -->

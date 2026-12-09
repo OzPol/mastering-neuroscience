@@ -16,11 +16,9 @@ modules: ["vision", "audition-and-vestibular-processing", "basal-ganglia", "cere
 
 ## Course scope
 
-Continue the neuroanatomy sequence with six forebrain modules that connect anatomical detail to perception, movement, affect, and cognition. [\[1\]](#ref-1)[\[2\]](#ref-2)[\[3\]](#ref-3)
+This six-module continuation of GMS 6705 applies forebrain and connected systems anatomy to behavior and cognition. It covers visual, auditory, and vestibular pathways, higher motor modulation, limbic systems, and higher cortical function. Each module connects structures and pathway organization to the effects of disruption. [\[1\]](#ref-1)[\[2\]](#ref-2)[\[3\]](#ref-3)[\[4\]](#ref-4)
 
-**Open textbook** · Introduction to Behavioral Neuroscience [\[4\]](#ref-4)
-
-**Basis** · Course outline and objectives supplied for the curriculum
+**Basis** · Supplied course description and objectives, organized into lessons with linked readings and original practice.
 
 ## Connections
 
@@ -31,21 +29,22 @@ Continue the neuroanatomy sequence with six forebrain modules that connect anato
 
 ## Learning objectives
 
-- Identify forebrain structures and explain their roles within functional pathways.
-- Interpret how injury to a forebrain system changes behavior or cognition.
+- Trace visual, auditory, and vestibular information through central pathways and identify deficits from disruption. · [Visual pathways and cortical streams](modules/vision.md), [Auditory and vestibular pathways](modules/audition-and-vestibular-processing.md)
+- Explain how basal ganglia and cerebellar loops modulate higher motor behavior. · [Basal ganglia and action selection](modules/basal-ganglia.md), [Cerebellum and higher motor modulation](modules/cerebellar-and-higher-motor-control.md)
+- Relate limbic and higher cortical networks to memory, emotion, language, attention, and executive function. · [Limbic networks](modules/limbic-systems.md), [Higher cortical function](modules/higher-cortical-functions.md)
 
 ## Modules
 
-- [Vision](modules/vision.md)
-- [Audition and vestibular processing](modules/audition-and-vestibular-processing.md)
-- [Basal ganglia](modules/basal-ganglia.md)
-- [Cerebellar and higher motor control](modules/cerebellar-and-higher-motor-control.md)
-- [Limbic systems](modules/limbic-systems.md)
-- [Higher cortical functions](modules/higher-cortical-functions.md)
+- [Visual pathways and cortical streams](modules/vision.md)
+- [Auditory and vestibular pathways](modules/audition-and-vestibular-processing.md)
+- [Basal ganglia and action selection](modules/basal-ganglia.md)
+- [Cerebellum and higher motor modulation](modules/cerebellar-and-higher-motor-control.md)
+- [Limbic networks](modules/limbic-systems.md)
+- [Higher cortical function](modules/higher-cortical-functions.md)
 
 ## Assessment
 
-Use annotated sections and two cases to argue how distinct forebrain disruptions lead to different behavioral profiles.
+Submit annotated diagrams for all six systems and two detailed lesion cases. In each case, connect observed behavior to the likely pathway disruption and test a competing location with additional evidence.
 
 ## References
 

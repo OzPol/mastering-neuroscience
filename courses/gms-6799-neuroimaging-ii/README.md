@@ -6,7 +6,7 @@ areas: ["sensory-systems", "excitability-synapses-glia"]
 prerequisites: ["gms-6793-neuroimaging-i"]
 ufPrerequisites: ["gms-6793-neuroimaging-i"]
 references: ["uf-neuroscience-handbook", "mit-imaging", "openneuro"]
-modules: ["mri-contrast", "histology-and-fluorescence", "x-ray-ct-pet-spect-and-ultrasound", "functional-calcium-and-fmri-signals"]
+modules: ["mri-contrast", "histology-and-fluorescence", "choosing-in-vitro-ex-vivo-and-in-vivo-contrast", "protein-targets-and-reporters", "fluorophore-spectra-and-filter-choice", "x-ray-ct-pet-spect-and-ultrasound", "pet-and-spect-tracer-imaging", "ultrasound-of-neural-structures", "functional-calcium-and-fmri-signals"]
 ---
 
 # GMS 6799 — Neuroimaging II
@@ -15,9 +15,9 @@ modules: ["mri-contrast", "histology-and-fluorescence", "x-ray-ct-pet-spect-and-
 
 ## Course scope
 
-Interpret contrast and signal in neural images and decide what each observation supports about the underlying tissue or physiology. [\[1\]](#ref-1)[\[2\]](#ref-2)[\[3\]](#ref-3)
+Build on Neuroimaging I by explaining why images have different contrast and what can be inferred from a signal. The roadmap treats MRI contrast, histological cell identification and specimen context, protein targets and reporters, fluorophore spectra, X-ray and CT density metrics, SPECT and PET, ultrasound, and calcium-based imaging separately. [\[1\]](#ref-1)[\[2\]](#ref-2)[\[3\]](#ref-3)
 
-**Basis** · Course outline and objectives supplied for the curriculum
+**Basis** · Supplied course description and objectives, organized into lessons with linked readings and original practice.
 
 ## Connections
 
@@ -27,19 +27,25 @@ Interpret contrast and signal in neural images and decide what each observation 
 
 ## Learning objectives
 
-- Explain why contrast varies across preparations and acquisition protocols.
-- Distinguish signal proxies and quantify limits on inference across imaging methods.
+- Interpret MRI contrast and identify biological components in histology and ultrasound. · [MRI contrast and tissue interpretation](modules/mri-contrast.md), [Histological identification of neural tissue](modules/histology-and-fluorescence.md), [Ultrasound of neural structures](modules/ultrasound-of-neural-structures.md)
+- Choose labeling and contrast approaches for in vitro, ex vivo, or in vivo work and relate target reporters to fluorophore spectra. · [Choosing contrast for in vitro, ex vivo, and in vivo imaging](modules/choosing-in-vitro-ex-vivo-and-in-vivo-contrast.md), [Protein targets and reporters](modules/protein-targets-and-reporters.md), [Fluorophore excitation and emission](modules/fluorophore-spectra-and-filter-choice.md)
+- Explain X-ray and CT density, SPECT and PET tracer contrast, and calcium signals as distinct evidence sources. · [X-ray and CT attenuation metrics](modules/x-ray-ct-pet-spect-and-ultrasound.md), [PET and SPECT tracer imaging](modules/pet-and-spect-tracer-imaging.md), [Calcium-based signals and functional imaging](modules/functional-calcium-and-fmri-signals.md)
 
 ## Modules
 
-- [MRI contrast](modules/mri-contrast.md)
-- [Histology and fluorescence](modules/histology-and-fluorescence.md)
-- [X-ray, CT, PET, SPECT, and ultrasound](modules/x-ray-ct-pet-spect-and-ultrasound.md)
-- [Functional calcium and fMRI signals](modules/functional-calcium-and-fmri-signals.md)
+- [MRI contrast and tissue interpretation](modules/mri-contrast.md)
+- [Histological identification of neural tissue](modules/histology-and-fluorescence.md)
+- [Choosing contrast for in vitro, ex vivo, and in vivo imaging](modules/choosing-in-vitro-ex-vivo-and-in-vivo-contrast.md)
+- [Protein targets and reporters](modules/protein-targets-and-reporters.md)
+- [Fluorophore excitation and emission](modules/fluorophore-spectra-and-filter-choice.md)
+- [X-ray and CT attenuation metrics](modules/x-ray-ct-pet-spect-and-ultrasound.md)
+- [PET and SPECT tracer imaging](modules/pet-and-spect-tracer-imaging.md)
+- [Ultrasound of neural structures](modules/ultrasound-of-neural-structures.md)
+- [Calcium-based signals and functional imaging](modules/functional-calcium-and-fmri-signals.md)
 
 ## Assessment
 
-Annotate public or supplied samples from two modalities and separate observations from the biological inferences they support.
+Annotate an image in each of the listed modalities using its acquisition, contrast, and potential artifacts. For one contrast, defend a specific biological inference and give a control, comparison, or complementary measurement that would establish it more directly.
 
 ## References
 

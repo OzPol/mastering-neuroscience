@@ -6,7 +6,7 @@ areas: ["excitability-synapses-glia", "cognition"]
 prerequisites: ["gms-6007-fundamentals-of-neuroscience", "gms-6022-principles-of-neurophysiology"]
 ufPrerequisites: ["gms-6007-fundamentals-of-neuroscience"]
 references: ["uf-neuroscience-handbook", "mit-neuroscience", "harvard-networks", "openstax-synapses"]
-modules: ["plasticity-and-memory", "hippocampal-measurements", "induction-and-biochemical-mechanisms"]
+modules: ["plasticity-and-memory", "short-and-long-term-plasticity", "hippocampal-measurements", "electrical-induction-of-ltp-and-ltd", "chemical-induction-and-controls", "induction-and-biochemical-mechanisms", "interpreting-plasticity-time-courses"]
 ---
 
 # GMS 6722 — Physiology of Synaptic Plasticity
@@ -15,11 +15,9 @@ modules: ["plasticity-and-memory", "hippocampal-measurements", "induction-and-bi
 
 ## Course scope
 
-Analyze how synaptic efficacy changes and how such changes may contribute to learning and memory, with emphasis on hippocampal evidence. [\[1\]](#ref-1)[\[2\]](#ref-2)[\[3\]](#ref-3)
+Study the molecular, cellular, and systems-level physiology of synaptic plasticity and its relation to memory formation and retrieval. The supplied outline specifies CA3–CA1 hippocampal field recordings, electrical and chemical induction, long-term potentiation and depression, and biochemical mechanisms. Exercises use recorded or published traces. [\[1\]](#ref-1)[\[2\]](#ref-2)[\[3\]](#ref-3)[\[4\]](#ref-4)
 
-**Open textbook** · Anatomy and Physiology 2e, sec. 12.5, “Communication Between Neurons” [\[4\]](#ref-4)
-
-**Basis** · Course outline and objectives supplied for the curriculum
+**Basis** · Supplied course description and objectives, organized into lessons with linked readings and original practice.
 
 ## Connections
 
@@ -29,18 +27,23 @@ Analyze how synaptic efficacy changes and how such changes may contribute to lea
 
 ## Learning objectives
 
-- Distinguish short- and long-term plasticity and explain how LTP and LTD are studied.
-- Interpret hippocampal field potentials, experimental controls, and mechanisms of plasticity.
+- Define different forms of plasticity and assess the evidence linking LTP and LTD to memory. · [Plasticity and memory](modules/plasticity-and-memory.md), [Short- and long-term plasticity](modules/short-and-long-term-plasticity.md)
+- Explain what CA3–CA1 field potentials report and compare electrical and chemical ways of inducing persistent changes. · [CA3–CA1 field recordings](modules/hippocampal-measurements.md), [Electrical induction of LTP and LTD](modules/electrical-induction-of-ltp-and-ltd.md), [Chemical induction and controls](modules/chemical-induction-and-controls.md)
+- Compare biochemical contributions to strengthening and weakening and interpret results with appropriate controls. · [Biochemical mechanisms of LTP and LTD](modules/induction-and-biochemical-mechanisms.md), [Interpreting plasticity time courses](modules/interpreting-plasticity-time-courses.md)
 
 ## Modules
 
 - [Plasticity and memory](modules/plasticity-and-memory.md)
-- [Hippocampal measurements](modules/hippocampal-measurements.md)
-- [Induction and biochemical mechanisms](modules/induction-and-biochemical-mechanisms.md)
+- [Short- and long-term plasticity](modules/short-and-long-term-plasticity.md)
+- [CA3–CA1 field recordings](modules/hippocampal-measurements.md)
+- [Electrical induction of LTP and LTD](modules/electrical-induction-of-ltp-and-ltd.md)
+- [Chemical induction and controls](modules/chemical-induction-and-controls.md)
+- [Biochemical mechanisms of LTP and LTD](modules/induction-and-biochemical-mechanisms.md)
+- [Interpreting plasticity time courses](modules/interpreting-plasticity-time-courses.md)
 
 ## Assessment
 
-Analyze supplied hippocampal field traces and defend a conclusion about plasticity with baseline and control checks.
+Interpret a paired set of CA3–CA1 traces, label the measured field response, identify LTP or LTD using baseline and controls, and explain what the data support about the induction method and biochemical mechanism.
 
 ## References
 

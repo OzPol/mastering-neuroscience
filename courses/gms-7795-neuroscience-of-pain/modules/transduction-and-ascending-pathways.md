@@ -1,23 +1,29 @@
 ---
-title: "Transduction and ascending pathways"
-status: "study-guide"
+title: "Nociceptive transduction and ascending pathways"
+status: "lesson"
 references: ["mit-neuroscience", "iasp-pain"]
 ---
 
-# Transduction and ascending pathways
+# Nociceptive transduction and ascending pathways
 
 ## Learning objective
 
-Compare peripheral nociception, spinal pathways, and supraspinal processing.
+Trace peripheral transduction, primary afferent input, spinal processing, and brain projection.
 
-## Assigned reading
+## Lesson
 
-- 9.01 Neuroscience Topics and Readings [\[1\]](#ref-1)
-- The revised IASP definition of pain: concepts, challenges, and compromises [\[2\]](#ref-2)
+Trace peripheral transduction, primary afferent input, spinal processing, and brain projection. Nociceptive activity and an experienced pain report provide different observations. [\[1\]](#ref-1)[\[2\]](#ref-2)
 
-## Apply it
+## Practice
 
-Apply the chapter’s learning objective to an example from the reading as part of the [course assessment](../README.md#assessment). Record the evidence you used.
+A stimulus triggers an afferent recording, but no pain report is collected. What conclusion is directly supported?
+
+<details>
+<summary>Check your work</summary>
+
+The recording supports an afferent response under the stated conditions. It cannot establish the individual’s subjective experience by itself.
+
+</details>
 
 ## References
 

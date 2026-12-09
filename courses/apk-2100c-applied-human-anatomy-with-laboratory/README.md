@@ -4,7 +4,7 @@ title: "Applied Human Anatomy with Laboratory"
 origin: "prerequisite"
 prerequisites: ["bsc-2010-integrated-principles-of-biology-i"]
 references: ["uf-physiology", "openstax-anatomy"]
-modules: ["orientation-and-musculoskeletal-anatomy", "viscera-and-vessels", "peripheral-and-central-anatomy"]
+modules: ["orientation-and-musculoskeletal-anatomy", "anatomical-planes-and-landmarks", "skeletal-and-muscular-organization", "viscera-and-vessels", "vascular-routes-and-regional-relationships", "peripheral-and-central-anatomy"]
 ---
 
 # APK 2100C — Applied Human Anatomy with Laboratory
@@ -29,7 +29,10 @@ Learn anatomical orientation and major body systems using an atlas, labeled mode
 ## Modules
 
 - [Orientation and musculoskeletal anatomy](modules/orientation-and-musculoskeletal-anatomy.md)
+- [Anatomical planes and landmarks](modules/anatomical-planes-and-landmarks.md)
+- [Skeletal and muscular organization](modules/skeletal-and-muscular-organization.md)
 - [Viscera and vessels](modules/viscera-and-vessels.md)
+- [Vascular routes and regional relationships](modules/vascular-routes-and-regional-relationships.md)
 - [Peripheral and central anatomy](modules/peripheral-and-central-anatomy.md)
 
 ## Assessment

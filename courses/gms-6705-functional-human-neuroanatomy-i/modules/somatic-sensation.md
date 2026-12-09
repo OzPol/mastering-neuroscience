@@ -1,24 +1,29 @@
 ---
 title: "Somatic sensation"
-status: "study-guide"
-references: ["mit-neuroscience", "mit-brain-structure", "openstax-neuroscience"]
+status: "lesson"
+references: ["mit-neuroscience", "mit-brain-structure"]
 ---
 
 # Somatic sensation
 
 ## Learning objective
 
-Trace dorsal column and anterolateral systems and defend a localization from a sensory deficit.
+Compare large-fiber dorsal column–medial lemniscal and anterolateral pathways and identify where each crosses.
 
-## Assigned reading
+## Lesson
 
-- 9.01 Neuroscience Topics and Readings [\[1\]](#ref-1)
-- 9.14 Brain Structure and Its Origins [\[2\]](#ref-2)
-- Introduction to Behavioral Neuroscience [\[3\]](#ref-3)
+Compare large-fiber dorsal column–medial lemniscal and anterolateral pathways and identify where each crosses. Differences in decussation explain modality-specific patterns. [\[1\]](#ref-1)[\[2\]](#ref-2)
 
-## Apply it
+## Practice
 
-Apply the chapter’s learning objective to an example from the reading as part of the [course assessment](../README.md#assessment). Record the evidence you used.
+Focus Case 1. A right spinal hemicord vignette loses right vibration and left pain below the injury. Trace the two pathways and propose one second sensory test.
+
+<details>
+<summary>Check your work</summary>
+
+The right dorsal columns carry vibration before medullary crossing. The right anterolateral tract carries pain information that entered on the left and crossed in the cord. Joint position or temperature can test the respective pathway predictions.
+
+</details>
 
 ## References
 
@@ -29,8 +34,5 @@ Apply the chapter’s learning objective to an example from the reading as part 
 
 <a name="ref-2"></a>
 **[2]** MIT OpenCourseWare, “[9.14 Brain Structure and Its Origins](https://ocw.mit.edu/courses/9-14-brain-structure-and-its-origins-spring-2014/)”, 2014.
-
-<a name="ref-3"></a>
-**[3]** OpenStax, “[Introduction to Behavioral Neuroscience](https://openstax.org/details/books/introduction-behavioral-neuroscience)”, 2024.
 
 <!-- references:end -->

@@ -5,7 +5,7 @@ origin: "prerequisite"
 prerequisites: ["chm-2211-organic-chemistry-ii", "bsc-2010-integrated-principles-of-biology-i"]
 ufPrerequisites: ["chm-2211-organic-chemistry-ii"]
 references: ["uf-biochemistry", "mit-biochemistry", "mit-molecular"]
-modules: ["protein-and-lipid-structure", "enzymes-and-metabolism", "gene-expression-and-control"]
+modules: ["protein-and-lipid-structure", "protein-binding-and-folding", "enzymes-and-metabolism", "enzyme-kinetics-and-energy-coupling", "gene-expression-and-control", "metabolic-pathway-regulation"]
 ---
 
 # BCH 4024 — Biochemistry and Molecular Biology
@@ -31,8 +31,11 @@ Connect protein structure, catalysis, metabolism, and genome expression to cellu
 ## Modules
 
 - [Protein and lipid structure](modules/protein-and-lipid-structure.md)
+- [Protein binding and folding](modules/protein-binding-and-folding.md)
 - [Enzymes and metabolism](modules/enzymes-and-metabolism.md)
+- [Enzyme kinetics and energy coupling](modules/enzyme-kinetics-and-energy-coupling.md)
 - [Gene expression and control](modules/gene-expression-and-control.md)
+- [Metabolic pathway regulation](modules/metabolic-pathway-regulation.md)
 
 ## Assessment
 

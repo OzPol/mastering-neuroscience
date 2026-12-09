@@ -5,7 +5,7 @@ origin: "prerequisite"
 prerequisites: ["sta-6326-theoretical-statistics-i"]
 ufPrerequisites: ["sta-6326-theoretical-statistics-i"]
 references: ["uf-statistics", "mit-statistics"]
-modules: ["estimation-and-sufficient-statistics", "likelihood-and-inference", "decisions-and-operating-characteristics"]
+modules: ["estimation-and-sufficient-statistics", "information-and-estimator-properties", "likelihood-and-inference", "likelihood-ratios-and-uncertainty-intervals", "decisions-and-operating-characteristics", "risk-loss-and-operating-curves"]
 ---
 
 # STA 6327 — Theoretical Statistics II
@@ -31,8 +31,11 @@ Study estimation, likelihood, testing, and decision criteria needed by advanced 
 ## Modules
 
 - [Estimation and sufficient statistics](modules/estimation-and-sufficient-statistics.md)
+- [Information and estimator properties](modules/information-and-estimator-properties.md)
 - [Likelihood and inference](modules/likelihood-and-inference.md)
+- [Likelihood ratios and uncertainty intervals](modules/likelihood-ratios-and-uncertainty-intervals.md)
 - [Decisions and operating characteristics](modules/decisions-and-operating-characteristics.md)
+- [Risk, loss, and operating curves](modules/risk-loss-and-operating-curves.md)
 
 ## Assessment
 

@@ -5,7 +5,7 @@ origin: "prerequisite"
 prerequisites: ["bsc-2010-integrated-principles-of-biology-i"]
 corequisites: ["bsc-2011l-integrated-principles-of-biology-laboratory-ii"]
 references: ["uf-biology", "mit-biology", "openstax-biology"]
-modules: ["variation-and-inheritance", "evolution-and-diversity", "organism-and-environment"]
+modules: ["variation-and-inheritance", "population-genetics-and-drift", "evolution-and-diversity", "phylogeny-and-comparative-evidence", "organism-and-environment", "ecology-populations-and-energy-flow"]
 ---
 
 # BSC 2011 — Integrated Principles of Biology II
@@ -33,8 +33,11 @@ Connect inheritance, evolution, regulation, and interactions across biological l
 ## Modules
 
 - [Variation and inheritance](modules/variation-and-inheritance.md)
+- [Population genetics and drift](modules/population-genetics-and-drift.md)
 - [Evolution and diversity](modules/evolution-and-diversity.md)
+- [Phylogeny and comparative evidence](modules/phylogeny-and-comparative-evidence.md)
 - [Organism and environment](modules/organism-and-environment.md)
+- [Ecology, populations, and energy flow](modules/ecology-populations-and-energy-flow.md)
 
 ## Assessment
 

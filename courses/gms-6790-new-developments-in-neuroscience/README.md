@@ -4,7 +4,7 @@ title: "New Developments in Neuroscience"
 origin: "attachment"
 prerequisites: ["gms-6007-fundamentals-of-neuroscience", "hsc-3057-research-methods"]
 references: ["uf-neuroscience-handbook", "mit-brain-statistics"]
-modules: ["reading-across-the-paper", "methods-and-reliability", "synthesis-and-critique"]
+modules: ["reading-across-the-paper", "figure-first-reading", "methods-and-reliability", "reliability-and-reproducibility", "searching-an-unfamiliar-literature", "synthesis-and-critique"]
 ---
 
 # GMS 6790 — New Developments in Neuroscience
@@ -13,9 +13,9 @@ modules: ["reading-across-the-paper", "methods-and-reliability", "synthesis-and-
 
 ## Course scope
 
-Develop the habits needed to read, interpret, and synthesize peer-reviewed neuroscience papers. [\[1\]](#ref-1)[\[2\]](#ref-2)
+Learn a repeatable method for reading and understanding peer-reviewed neuroscience papers. Work from the question and figure-level evidence to the experimental methods, reliability, field context, and synthesis of an unfamiliar topic. [\[1\]](#ref-1)[\[2\]](#ref-2)
 
-**Basis** · Course outline and objectives supplied for the curriculum
+**Basis** · Supplied course description and objectives, organized into lessons with linked readings and original practice.
 
 ## Connections
 
@@ -23,18 +23,22 @@ Develop the habits needed to read, interpret, and synthesize peer-reviewed neuro
 
 ## Learning objectives
 
-- Evaluate whether methods and results support a scientific claim.
-- Synthesize new literature and explain what remains uncertain.
+- Read and interpret primary papers systematically, including their strongest figures and measurements. · [Reading across the paper](modules/reading-across-the-paper.md), [Figure-first reading](modules/figure-first-reading.md)
+- Evaluate whether the experimental methods fit the scientific question and assess reliability and limitations. · [Choosing and evaluating methods](modules/methods-and-reliability.md), [Reliability and limitations](modules/reliability-and-reproducibility.md)
+- Research an unfamiliar topic and place evidence in its wider scientific context. · [Searching an unfamiliar literature](modules/searching-an-unfamiliar-literature.md), [Synthesis and critique](modules/synthesis-and-critique.md)
 
 ## Modules
 
 - [Reading across the paper](modules/reading-across-the-paper.md)
-- [Methods and reliability](modules/methods-and-reliability.md)
+- [Figure-first reading](modules/figure-first-reading.md)
+- [Choosing and evaluating methods](modules/methods-and-reliability.md)
+- [Reliability and limitations](modules/reliability-and-reproducibility.md)
+- [Searching an unfamiliar literature](modules/searching-an-unfamiliar-literature.md)
 - [Synthesis and critique](modules/synthesis-and-critique.md)
 
 ## Assessment
 
-Produce a two-paper evidence map, annotated figures, and a brief critique.
+Select two primary papers on an unfamiliar neuroscience question. Annotate one figure from each, audit method fit and reliability, and synthesize the results in their field context with a question the two papers leave open.
 
 ## References
 

@@ -9,7 +9,7 @@ ufPrerequisites: ["gms-6007-fundamentals-of-neuroscience"]
 ufSuggested: ["gms-6705-functional-human-neuroanatomy-i"]
 related: ["gms-6722-physiology-of-synaptic-plasticity", "pcb-4233-immunology"]
 references: ["uf-neuroscience-handbook", "allen-aging", "lifespan-pfc"]
-modules: ["theories-biomarkers-and-lifespan-evidence", "cognition-reserve-and-resilience", "synaptic-and-slice-physiology", "mitochondria-and-neuroinflammation"]
+modules: ["theories-biomarkers-and-lifespan-evidence", "hippocampal-and-prefrontal-cognition", "cognition-reserve-and-resilience", "synaptic-and-slice-physiology", "age-related-ltp-and-ltd", "mitochondria-and-neuroinflammation", "redox-and-epigenetic-regulation", "intervention-and-reserve-evidence"]
 ---
 
 # GMS 6796 — Aging and the Brain
@@ -18,9 +18,9 @@ modules: ["theories-biomarkers-and-lifespan-evidence", "cognition-reserve-and-re
 
 ## Course scope
 
-Relate cellular and molecular changes in aging to synaptic function, cognitive trajectories, and differences in resilience. [\[1\]](#ref-1)[\[2\]](#ref-2)[\[3\]](#ref-3)
+Study the history, theories, and biological hallmarks of aging and apply them to the brain. Follow cellular and molecular changes, biomarkers, hippocampal memory, prefrontal executive function, and age-related synaptic physiology. Compare human and animal studies, sex differences, resilience and cognitive reserve, neuroinflammation, oxidative stress, redox regulation, epigenetics, mitochondrial dysfunction, and the evidence behind exercise and supplement research. [\[1\]](#ref-1)[\[2\]](#ref-2)[\[3\]](#ref-3)
 
-**Basis** · Course outline and objectives supplied for the curriculum
+**Basis** · Supplied course description and objectives, organized into lessons with linked readings and original practice.
 
 ## Connections
 
@@ -33,20 +33,24 @@ Relate cellular and molecular changes in aging to synaptic function, cognitive t
 
 ## Learning objectives
 
-- Compare theories and molecular markers of brain aging.
-- Interpret behavioral and physiological evidence from human and animal studies.
-- Distinguish normal aging, compensatory processes, and disease-associated change.
+- Explain aging theories and hallmarks and relate them to biological and behavioral measures of cognitive change. · [Theories, history, and biomarkers of aging](modules/theories-biomarkers-and-lifespan-evidence.md), [Hippocampal memory and prefrontal executive function](modules/hippocampal-and-prefrontal-cognition.md), [Cognitive reserve, resilience, and sex differences](modules/cognition-reserve-and-resilience.md)
+- Interpret basic hippocampal slice physiology and compare age-related changes in LTP and LTD. · [Hippocampal slice physiology](modules/synaptic-and-slice-physiology.md), [Age-related LTP and LTD](modules/age-related-ltp-and-ltd.md)
+- Compare neuroinflammation, oxidative stress, redox regulation, epigenetics, and mitochondrial mechanisms and evaluate what intervention studies support. · [Mitochondria and neuroinflammation](modules/mitochondria-and-neuroinflammation.md), [Redox regulation and epigenetics](modules/redox-and-epigenetic-regulation.md), [Evidence on exercise and other interventions](modules/intervention-and-reserve-evidence.md)
 
 ## Modules
 
-- [Theories, biomarkers, and lifespan evidence](modules/theories-biomarkers-and-lifespan-evidence.md)
-- [Cognition, reserve, and resilience](modules/cognition-reserve-and-resilience.md)
-- [Synaptic and slice physiology](modules/synaptic-and-slice-physiology.md)
+- [Theories, history, and biomarkers of aging](modules/theories-biomarkers-and-lifespan-evidence.md)
+- [Hippocampal memory and prefrontal executive function](modules/hippocampal-and-prefrontal-cognition.md)
+- [Cognitive reserve, resilience, and sex differences](modules/cognition-reserve-and-resilience.md)
+- [Hippocampal slice physiology](modules/synaptic-and-slice-physiology.md)
+- [Age-related LTP and LTD](modules/age-related-ltp-and-ltd.md)
 - [Mitochondria and neuroinflammation](modules/mitochondria-and-neuroinflammation.md)
+- [Redox regulation and epigenetics](modules/redox-and-epigenetic-regulation.md)
+- [Evidence on exercise and other interventions](modules/intervention-and-reserve-evidence.md)
 
 ## Assessment
 
-Compare human and model-organism aging evidence and identify which conclusions require longitudinal data.
+Compare an animal and a human aging study. Identify the theory or hallmark, early behavioral measure, biological readout, comparator, and plausible roles of sex, reserve, and resilience. Explain how a mitochondrial or inflammatory observation might be tested for causality.
 
 ## References
 

@@ -1,32 +1,38 @@
 ---
-title: "Theories, biomarkers, and lifespan evidence"
-status: "study-guide"
-references: ["uf-neuroscience-handbook", "lifespan-pfc"]
+title: "Theories, history, and biomarkers of aging"
+status: "lesson"
+references: ["lifespan-pfc", "allen-aging"]
 ---
 
-# Theories, biomarkers, and lifespan evidence
+# Theories, history, and biomarkers of aging
 
 ## Learning objective
 
-Compare cellular senescence, redox stress, epigenetic change, and age-associated biomarkers.
+Distinguish theories about why aging occurs from biomarkers that track changes in measured populations.
 
-## Assigned reading
+## Lesson
 
-- Online Biomedical Neuroscience Handbook [\[1\]](#ref-1)
-- Lifespan single-cell transcriptomic atlas of the human prefrontal cortex [\[2\]](#ref-2)
+Distinguish theories about why aging occurs from biomarkers that track changes in measured populations. Lifespan atlases help compare trajectories across cell types. [\[1\]](#ref-1)[\[2\]](#ref-2)
 
-## Apply it
+## Practice
 
-Apply the chapter’s learning objective to an example from the reading as part of the [course assessment](../README.md#assessment). Record the evidence you used.
+A marker rises with age in an atlas. Which extra observation would help establish that it tracks a process within individuals?
+
+<details>
+<summary>Check your work</summary>
+
+Repeated measurements over time or independent evidence from designs that distinguish cohort effects and changes in cell composition.
+
+</details>
 
 ## References
 
 <!-- references:start -->
 
 <a name="ref-1"></a>
-**[1]** University of Florida Department of Neuroscience, “[Online Biomedical Neuroscience Handbook](https://neuroscience.ufl.edu/programs/online-biomedical-neuroscience-handbook/)”.
+**[1]** H. Yang et al, “[Lifespan single-cell transcriptomic atlas of the human prefrontal cortex](https://doi.org/10.1038/s41586-026-10271-7)”, Nature, vol. 657, pp. 1003–1015, 2026.
 
 <a name="ref-2"></a>
-**[2]** H. Yang et al, “[Lifespan single-cell transcriptomic atlas of the human prefrontal cortex](https://doi.org/10.1038/s41586-026-10271-7)”, Nature, vol. 657, pp. 1003–1015, 2026.
+**[2]** Allen Institute for Brain Science, “[Aging Mouse Brain Taxonomy](https://brain-map.org/our-research/cell-type-taxonomies/aging-mouse-brain-taxonomy)”, 2025.
 
 <!-- references:end -->

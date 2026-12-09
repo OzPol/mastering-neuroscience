@@ -8,7 +8,7 @@ prerequisites: ["gms-6007-fundamentals-of-neuroscience", "clp-4420-neuropsycholo
 ufPrerequisites: ["gms-6007-fundamentals-of-neuroscience"]
 ufSuggested: ["gms-6021-organization-and-development-of-the-nervous-system", "gms-6726-functional-human-neuroanatomy-ii"]
 references: ["uf-neuroscience-handbook", "mit-human-brain", "mit-psychology"]
-modules: ["evidence-from-behavior-to-biology", "autism-spectrum-disorder", "obsessive-compulsive-disorder", "attention-deficit-hyperactivity-disorder"]
+modules: ["evidence-from-behavior-to-biology", "autism-spectrum-disorder", "autism-mechanisms-and-translation", "obsessive-compulsive-disorder", "ocd-mechanisms-and-translation", "attention-deficit-hyperactivity-disorder", "adhd-mechanisms-and-translation", "comparing-treatment-evidence"]
 ---
 
 # GMS 6713 — Neurobiology of Behavioral Disorders
@@ -17,9 +17,9 @@ modules: ["evidence-from-behavior-to-biology", "autism-spectrum-disorder", "obse
 
 ## Course scope
 
-Compare the clinical and biological evidence for autism spectrum disorder, obsessive-compulsive disorder, and ADHD across levels of analysis. [\[1\]](#ref-1)[\[2\]](#ref-2)[\[3\]](#ref-3)
+Compare autism spectrum disorder, obsessive-compulsive disorder, and attention deficit hyperactivity disorder using the five recurring dimensions in the supplied outline. For each, examine clinical presentation, genetic and environmental risk, clinical neuroscience including neuropathology, neuroimaging and neurochemistry, relevant animal models, and evidence on biomedical treatments. The course integrates preclinical and clinical literature from cellular mechanisms to reported behavior. [\[1\]](#ref-1)[\[2\]](#ref-2)[\[3\]](#ref-3)
 
-**Basis** · Course outline and objectives supplied for the curriculum
+**Basis** · Supplied course description and objectives, organized into lessons with linked readings and original practice.
 
 ## Connections
 
@@ -31,20 +31,24 @@ Compare the clinical and biological evidence for autism spectrum disorder, obses
 
 ## Learning objectives
 
-- Distinguish core clinical features and compare genetic and environmental risk evidence.
-- Analyze neuroimaging, pathology, biomarkers, and animal-model findings as distinct lines of evidence.
-- Evaluate the strength and limits of claims about biomedical treatments.
+- Distinguish clinical features and appraise genetic and environmental risk evidence for each condition. · [Autism spectrum disorder and heterogeneity](modules/autism-spectrum-disorder.md), [OCD and repetitive behavior](modules/obsessive-compulsive-disorder.md), [ADHD and developmental phenotype](modules/attention-deficit-hyperactivity-disorder.md)
+- Evaluate neuropathology, imaging, and neurochemical evidence and connect models to what they measure. · [Evidence from behavior to biology](modules/evidence-from-behavior-to-biology.md), [Autism mechanisms and translation](modules/autism-mechanisms-and-translation.md), [OCD mechanisms and translation](modules/ocd-mechanisms-and-translation.md), [ADHD mechanisms and translation](modules/adhd-mechanisms-and-translation.md)
+- Compare strengths and limits of intervention evidence with claims about mechanism or translation. · [Comparing treatment evidence across disorders](modules/comparing-treatment-evidence.md)
 
 ## Modules
 
 - [Evidence from behavior to biology](modules/evidence-from-behavior-to-biology.md)
-- [Autism spectrum disorder](modules/autism-spectrum-disorder.md)
-- [Obsessive-compulsive disorder](modules/obsessive-compulsive-disorder.md)
-- [Attention deficit hyperactivity disorder](modules/attention-deficit-hyperactivity-disorder.md)
+- [Autism spectrum disorder and heterogeneity](modules/autism-spectrum-disorder.md)
+- [Autism mechanisms and translation](modules/autism-mechanisms-and-translation.md)
+- [OCD and repetitive behavior](modules/obsessive-compulsive-disorder.md)
+- [OCD mechanisms and translation](modules/ocd-mechanisms-and-translation.md)
+- [ADHD and developmental phenotype](modules/attention-deficit-hyperactivity-disorder.md)
+- [ADHD mechanisms and translation](modules/adhd-mechanisms-and-translation.md)
+- [Comparing treatment evidence across disorders](modules/comparing-treatment-evidence.md)
 
 ## Assessment
 
-Build an evidence table across the three disorders and defend one narrow claim with appropriate limitations.
+Complete a five-column comparison for each of the three conditions. Use clinical presentation, risk, clinical neuroscience, model evidence, and intervention evidence. Defend one bounded translational claim for each and explain what the studies leave uncertain.
 
 ## References
 
